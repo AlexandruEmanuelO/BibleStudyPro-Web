@@ -2,91 +2,1618 @@
   {
     "book": "Geneza",
     "chapter": 1,
-    "title": "Creația – începutul tuturor lucrurilor",
-    "introduction": "Geneza 1 prezintă începutul creației și puterea lui Dumnezeu. Dumnezeu creează toate lucrurile prin Cuvântul Său și arată că lumea are un Creator, un scop și o ordine.",
-    "historical_context": "Geneza este prima carte a Bibliei. Capitolul 1 introduce relatarea creației, înainte de istoria patriarhilor și a poporului Israel.",
+    "title": "Dumnezeu creează cerurile, pământul și viața",
+    "introduction": "Relatarea deschide Biblia prezentându-L pe Dumnezeu ca Creator și Stăpân al tuturor lucrurilor. Lumea este adusă la ordine prin cuvântul Său.",
+    "historical_context": "Textul are forma unei prezentări ordonate a creației. Repetarea expresiei «Dumnezeu a zis» subliniază puterea cuvântului divin, iar evaluarea «era bun» arată valoarea creației.",
     "explanation": [
       {
-        "verses": "1-2",
-        "title": "Dumnezeu este începutul",
-        "text": "Dumnezeu creează cerurile și pământul. Pământul este descris ca fiind fără formă și gol, iar Duhul lui Dumnezeu Se mișcă deasupra apelor. Textul Îl prezintă pe Dumnezeu ca sursa existenței."
-      },
-      {
-        "verses": "3-5",
-        "title": "Lumina",
-        "text": "Dumnezeu poruncește să fie lumină. Lumina este despărțită de întuneric, iar Dumnezeu numește lumina zi și întunericul noapte."
-      },
-      {
-        "verses": "6-8",
-        "title": "Cerul",
-        "text": "Dumnezeu face întinderea cerului și desparte apele. Creația primește o ordine stabilită de Creator."
-      },
-      {
-        "verses": "9-13",
-        "title": "Pământul și vegetația",
-        "text": "Apele se adună și apare uscatul. Dumnezeu poruncește pământului să producă vegetație, plante și pomi roditori."
-      },
-      {
-        "verses": "14-19",
-        "title": "Soarele, luna și stelele",
-        "text": "Dumnezeu așază luminătorii pe cer pentru a despărți ziua de noapte și pentru a marca zilele, anii și anotimpurile."
-      },
-      {
-        "verses": "20-23",
-        "title": "Viețuitoarele apelor și păsările",
-        "text": "Dumnezeu creează viețuitoarele apelor și păsările cerului. Le binecuvântează și le poruncește să se înmulțească."
-      },
-      {
-        "verses": "24-25",
-        "title": "Animalele pământului",
-        "text": "Dumnezeu creează animalele domestice, târâtoarele și fiarele pământului, fiecare după felul său."
-      },
-      {
-        "verses": "26-28",
-        "title": "Omul după chipul lui Dumnezeu",
-        "text": "Dumnezeu creează omul după chipul Său, bărbat și femeie. Le încredințează responsabilitatea de a stăpâni și îngriji creația."
-      },
-      {
-        "verses": "29-31",
-        "title": "Creația este foarte bună",
-        "text": "Dumnezeu oferă hrană oamenilor și animalelor. Privind întreaga creație, Dumnezeu vede că toate sunt foarte bune."
+        "reference": "Geneza 1",
+        "text": "Textul are forma unei prezentări ordonate a creației. Repetarea expresiei «Dumnezeu a zis» subliniază puterea cuvântului divin, iar evaluarea «era bun» arată valoarea creației."
       }
     ],
-    "main_themes": [
-      "Dumnezeu este Creatorul tuturor lucrurilor.",
-      "Cuvântul lui Dumnezeu are putere.",
-      "Creația are ordine și scop.",
-      "Omul este creat după chipul lui Dumnezeu.",
-      "Omul are responsabilitatea de a îngriji creația.",
-      "Tot ceea ce a creat Dumnezeu era foarte bun."
+    "themes": [
+      "Dumnezeu este Creatorul",
+      "Cuvântul lui Dumnezeu are putere",
+      "Omul poartă chipul lui Dumnezeu",
+      "Creația are valoare și ordine"
     ],
-    "practical_application": [
-      "Recunoaște-L pe Dumnezeu ca autor al vieții tale.",
-      "Privește viața ca pe un dar primit de la Dumnezeu.",
-      "Tratează fiecare om cu demnitate, fiind creat după chipul lui Dumnezeu.",
-      "Îngrijește responsabil lumea și lucrurile încredințate ție.",
-      "Începe fiecare zi cu recunoștință față de Creator."
-    ],
+    "application": "Privește lumea ca pe darul lui Dumnezeu și tratează oamenii cu demnitate, fiind creați după chipul Său. Începe-ți munca și responsabilitățile cu recunoștință.",
     "key_verses": [
+      "Geneza 1:1",
+      "Geneza 1:27",
+      "Geneza 1:31"
+    ],
+    "questions": [
+      "Ce înseamnă că omul este creat după chipul lui Dumnezeu?",
+      "Cum pot îngriji mai bine creația?"
+    ],
+    "prayer": "Doamne Creatorule, Îți mulțumesc pentru viață și pentru lumea pe care ai făcut-o. Ajută-mă să respect creația și să reflect caracterul Tău. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 2,
+    "title": "Dumnezeu îl așază pe om în grădina Eden",
+    "introduction": "Capitolul apropie relatarea de viața omului: Dumnezeu îl formează pe Adam, îi oferă un loc de locuit și îi încredințează o responsabilitate.",
+    "historical_context": "Omul este format din țărână și primește suflare de viață. Grădina este un dar, dar și un loc al responsabilității. Porunca privind pomul cunoștinței stabilește o limită care cere încredere și ascultare.",
+    "explanation": [
       {
-        "reference": "Geneza 1:1",
-        "text": "La început, Dumnezeu a făcut cerurile și pământul."
-      },
-      {
-        "reference": "Geneza 1:27",
-        "text": "Dumnezeu a făcut pe om după chipul Său, l-a făcut după chipul lui Dumnezeu; parte bărbătească și parte femeiască i-a făcut."
-      },
-      {
-        "reference": "Geneza 1:31",
-        "text": "Dumnezeu S-a uitat la tot ce făcuse; și iată că erau foarte bune."
+        "reference": "Geneza 2",
+        "text": "Omul este format din țărână și primește suflare de viață. Grădina este un dar, dar și un loc al responsabilității. Porunca privind pomul cunoștinței stabilește o limită care cere încredere și ascultare."
       }
     ],
-    "reflection_questions": [
-      "Ce învăț despre Dumnezeu din relatarea creației?",
-      "Ce înseamnă pentru mine că omul este creat după chipul lui Dumnezeu?",
-      "Cum pot să-mi arăt recunoștința față de Creator?",
-      "Ce responsabilitate am față de creația lui Dumnezeu?"
+    "themes": [
+      "Viața este darul lui Dumnezeu",
+      "Munca are demnitate",
+      "Libertatea are limite",
+      "Omul este chemat la relație cu Dumnezeu"
     ],
-    "prayer": "Doamne Dumnezeule, Îți mulțumesc că Tu ești Creatorul tuturor lucrurilor și că viața mea este în mâinile Tale. Ajută-mă să respect chipul Tău în fiecare om, să fiu recunoscător și să trăiesc după voia Ta. Amin."
+    "application": "Primește cu recunoștință darurile lui Dumnezeu și împlinește-ți responsabilitățile. Nu confunda libertatea cu dreptul de a ignora îndrumarea Lui.",
+    "key_verses": [
+      "Geneza 2:7",
+      "Geneza 2:15",
+      "Geneza 2:16-17"
+    ],
+    "questions": [
+      "Ce responsabilități mi-a încredințat Dumnezeu?",
+      "De ce este important să respect limitele bune?"
+    ],
+    "prayer": "Doamne, Îți mulțumesc că viața mea vine de la Tine. Învață-mă să trăiesc cu ascultare, recunoștință și responsabilitate. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 3,
+    "title": "Neascultarea aduce rușine și ruptură",
+    "introduction": "Șarpele o ispitește pe femeie să pună la îndoială cuvântul lui Dumnezeu. Adam și Eva aleg neascultarea, iar relațiile lor sunt afectate.",
+    "historical_context": "Ispita răstălmăcește porunca și prezintă neascultarea ca pe o cale spre autonomie. După cădere apar rușinea, ascunderea, învinuirea și consecințele dureroase. Totuși, Dumnezeu îi caută pe oameni și anunță conflictul dintre șarpe și urmașii femeii.",
+    "explanation": [
+      {
+        "reference": "Geneza 3",
+        "text": "Ispita răstălmăcește porunca și prezintă neascultarea ca pe o cale spre autonomie. După cădere apar rușinea, ascunderea, învinuirea și consecințele dureroase. Totuși, Dumnezeu îi caută pe oameni și anunță conflictul dintre șarpe și urmașii femeii."
+      }
+    ],
+    "themes": [
+      "Ispita distorsionează adevărul",
+      "Neascultarea rupe relații",
+      "Păcatul aduce consecințe",
+      "Dumnezeu caută omul căzut"
+    ],
+    "application": "Verifică orice sfat prin adevărul lui Dumnezeu. Când greșești, nu te ascunde și nu da vina pe alții; recunoaște-ți fapta și caută restaurarea.",
+    "key_verses": [
+      "Geneza 3:1",
+      "Geneza 3:9",
+      "Geneza 3:15"
+    ],
+    "questions": [
+      "Cum încearcă ispita să schimbe felul în care văd porunca lui Dumnezeu?",
+      "Cum răspund când sunt confruntat cu greșeala mea?"
+    ],
+    "prayer": "Doamne, păzește-mi inima de înșelăciune. Dă-mi curaj să recunosc păcatul și încredere în promisiunea Ta de restaurare. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 4,
+    "title": "Cain îl ucide pe Abel",
+    "introduction": "Primii frați aduc daruri lui Dumnezeu. Gelozia lui Cain crește până la violență, iar Dumnezeu îl confruntă și îi arată gravitatea faptei.",
+    "historical_context": "Dumnezeu îl avertizează pe Cain că păcatul pândește, dar el nu stăpânește impulsul. Întrebarea despre locul lui Abel scoate la lumină responsabilitatea față de aproapele. Urmașii lui Cain dezvoltă meșteșuguri, dar violența continuă să se răspândească.",
+    "explanation": [
+      {
+        "reference": "Geneza 4",
+        "text": "Dumnezeu îl avertizează pe Cain că păcatul pândește, dar el nu stăpânește impulsul. Întrebarea despre locul lui Abel scoate la lumină responsabilitatea față de aproapele. Urmașii lui Cain dezvoltă meșteșuguri, dar violența continuă să se răspândească."
+      }
+    ],
+    "themes": [
+      "Gelozia poate deveni distrugătoare",
+      "Păcatul trebuie confruntat devreme",
+      "Suntem responsabili unii pentru alții",
+      "Dumnezeu judecă și limitează răul"
+    ],
+    "application": "Nu hrăni comparația și resentimentul. Caută împăcarea înainte ca mânia să se transforme în cuvinte sau fapte care rănesc.",
+    "key_verses": [
+      "Geneza 4:7",
+      "Geneza 4:9",
+      "Geneza 4:10"
+    ],
+    "questions": [
+      "Ce resentiment trebuie să rezolv?",
+      "Cum pot arăta că sunt responsabil față de aproapele meu?"
+    ],
+    "prayer": "Doamne, eliberează-mă de gelozie și mânie. Ajută-mă să caut pacea și să-mi iubesc aproapele în mod concret. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 5,
+    "title": "Urmașii lui Adam și speranța lui Set",
+    "introduction": "Genealogia prezintă generațiile de la Adam la Noe. În mijlocul repetării morții apare exemplul lui Enoh, care a umblat cu Dumnezeu.",
+    "historical_context": "Genealogia leagă istoria omenirii de promisiunile lui Dumnezeu. Formula repetată despre moarte amintește de urmările căderii, în timp ce Enoh arată că o viață apropiată de Dumnezeu este posibilă chiar într-o lume fragilă.",
+    "explanation": [
+      {
+        "reference": "Geneza 5",
+        "text": "Genealogia leagă istoria omenirii de promisiunile lui Dumnezeu. Formula repetată despre moarte amintește de urmările căderii, în timp ce Enoh arată că o viață apropiată de Dumnezeu este posibilă chiar într-o lume fragilă."
+      }
+    ],
+    "themes": [
+      "Viața omului este trecătoare",
+      "Dumnezeu lucrează prin generații",
+      "Umblarea cu Dumnezeu contează",
+      "Speranța continuă în istorie"
+    ],
+    "application": "Investește în credința și caracterul care pot fi transmise mai departe. Caută o relație zilnică și sinceră cu Dumnezeu.",
+    "key_verses": [
+      "Geneza 5:1-2",
+      "Geneza 5:24",
+      "Geneza 5:29"
+    ],
+    "questions": [
+      "Ce fel de moștenire spirituală las în urmă?",
+      "Cum pot umbla cu Dumnezeu în rutina zilnică?"
+    ],
+    "prayer": "Doamne, ajută-mă să trăiesc aproape de Tine și să las o moștenire de credință, adevăr și dragoste. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 6,
+    "title": "Răutatea omenirii și chemarea lui Noe",
+    "introduction": "Răutatea oamenilor se înmulțește, iar Dumnezeu hotărăște judecata prin potop. Noe găsește bunăvoință înaintea Domnului și primește o misiune.",
+    "historical_context": "Textul descrie degradarea profundă a gândurilor și faptelor omenirii. Durerea lui Dumnezeu arată că răul nu este indiferent pentru El. Noe este prezentat ca om drept în generația sa și primește instrucțiuni pentru construirea corabiei.",
+    "explanation": [
+      {
+        "reference": "Geneza 6",
+        "text": "Textul descrie degradarea profundă a gândurilor și faptelor omenirii. Durerea lui Dumnezeu arată că răul nu este indiferent pentru El. Noe este prezentat ca om drept în generația sa și primește instrucțiuni pentru construirea corabiei."
+      }
+    ],
+    "themes": [
+      "Dumnezeu ia în serios răul",
+      "Credincioșia este posibilă într-o generație coruptă",
+      "Harul precedă salvarea",
+      "Ascultarea cere perseverență"
+    ],
+    "application": "Nu considera răul ceva normal doar fiindcă este răspândit. Rămâi credincios și împlinește cu răbdare ceea ce Dumnezeu îți încredințează.",
+    "key_verses": [
+      "Geneza 6:5",
+      "Geneza 6:8",
+      "Geneza 6:22"
+    ],
+    "questions": [
+      "În ce domeniu trebuie să aleg integritatea?",
+      "Ce înseamnă să ascult chiar înainte să văd rezultatul?"
+    ],
+    "prayer": "Doamne, dă-mi o inimă curată și puterea de a rămâne credincios într-o lume dificilă. Învață-mă să ascult de Tine. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 7,
+    "title": "Noe intră în corabie și Potopul acoperă pământul",
+    "introduction": "Dumnezeu îi spune lui Noe să intre în corabie împreună cu familia și animalele. Noe împlinește întocmai porunca, iar potopul începe. Apele cresc și acoperă pământul, iar viața din afara corabiei piere. Noe și cei aflați cu el sunt păstrați în siguranță.",
+    "historical_context": "Relatarea subliniază precizia instrucțiunilor și ascultarea lui Noe. Intrarea în corabie marchează atât judecata asupra lumii vechi, cât și păstrarea vieții pentru un nou început. Potopul este prezentat ca judecată asupra violenței și corupției. În același timp, textul repetă că Dumnezeu Își amintește de Noe, pregătind întoarcerea apelor și restaurarea.",
+    "explanation": [
+      {
+        "reference": "Geneza 7",
+        "text": "Relatarea subliniază precizia instrucțiunilor și ascultarea lui Noe. Intrarea în corabie marchează atât judecata asupra lumii vechi, cât și păstrarea vieții pentru un nou început. Potopul este prezentat ca judecată asupra violenței și corupției. În același timp, textul repetă că Dumnezeu Își amintește de Noe, pregătind întoarcerea apelor și restaurarea."
+      }
+    ],
+    "themes": [
+      "Ascultarea protejează viața",
+      "Dumnezeu oferă o cale de salvare",
+      "Credința se vede în fapte",
+      "Familia poate participa la ascultare",
+      "Dreptatea lui Dumnezeu este reală",
+      "Dumnezeu nu-Și uită promisiunile",
+      "Salvarea este dar",
+      "Răul are urmări serioase"
+    ],
+    "application": "Pregătește-te din timp pentru responsabilitățile importante. Nu amâna ascultarea până când circumstanțele devin urgente. Ia în serios alegerile morale și nu te baza pe aparențe. În perioadele grele, amintește-ți că Dumnezeu nu-Și uită oamenii.",
+    "key_verses": [
+      "Geneza 7:1",
+      "Geneza 7:5",
+      "Geneza 7:16",
+      "Geneza 7:17",
+      "Geneza 7:23",
+      "Geneza 8:1"
+    ],
+    "questions": [
+      "Unde am nevoie de ascultare concretă?",
+      "Cum pot conduce familia spre încredere în Dumnezeu?",
+      "Ce mă învață acest capitol despre dreptatea lui Dumnezeu?",
+      "Cum pot rămâne statornic în încercare?"
+    ],
+    "prayer": "Doamne, ajută-mă să ascult fără amânare și să-mi încredințez familia în grija Ta. Amin. Doamne, fii sprijinul meu în încercări. Ajută-mă să iau în serios dreptatea Ta și să mă încred în credincioșia Ta. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 8,
+    "title": "Apele se retrag și Noe aduce jertfă",
+    "introduction": "Dumnezeu face să se retragă apele. Noe iese din corabie, construiește un altar și aduce o jertfă de mulțumire.",
+    "historical_context": "Dumnezeu Își amintește de Noe și conduce procesul de uscare a pământului. După ieșire, primul gest al lui Noe este închinarea. Dumnezeu promite să susțină ritmul anotimpurilor și să nu mai lovească orice făptură în același fel.",
+    "explanation": [
+      {
+        "reference": "Geneza 8",
+        "text": "Dumnezeu Își amintește de Noe și conduce procesul de uscare a pământului. După ieșire, primul gest al lui Noe este închinarea. Dumnezeu promite să susțină ritmul anotimpurilor și să nu mai lovească orice făptură în același fel."
+      }
+    ],
+    "themes": [
+      "Dumnezeu poartă de grijă",
+      "Recunoștința urmează salvării",
+      "Închinarea are prioritate",
+      "Dumnezeu susține ordinea creației"
+    ],
+    "application": "După ce treci printr-o perioadă grea, oprește-te să mulțumești. Pune închinarea înaintea revenirii la activitățile obișnuite.",
+    "key_verses": [
+      "Geneza 8:1",
+      "Geneza 8:20",
+      "Geneza 8:22"
+    ],
+    "questions": [
+      "Pentru ce salvare sau ajutor trebuie să mulțumesc?",
+      "Cum pot pune recunoștința în practică?"
+    ],
+    "prayer": "Doamne, Îți mulțumesc că nu mă uiți. Ajută-mă să răspund bunătății Tale prin recunoștință și închinare. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 9,
+    "title": "Legământul lui Dumnezeu cu Noe",
+    "introduction": "Dumnezeu binecuvântează familia lui Noe, stabilește reguli pentru protejarea vieții și încheie un legământ al cărui semn este curcubeul.",
+    "historical_context": "Legământul cuprinde toate făpturile și promite stabilitatea anotimpurilor. Interdicția vărsării sângelui subliniază valoarea vieții omenești, iar curcubeul devine semnul vizibil al promisiunii divine.",
+    "explanation": [
+      {
+        "reference": "Geneza 9",
+        "text": "Legământul cuprinde toate făpturile și promite stabilitatea anotimpurilor. Interdicția vărsării sângelui subliniază valoarea vieții omenești, iar curcubeul devine semnul vizibil al promisiunii divine."
+      }
+    ],
+    "themes": [
+      "Viața omenească are valoare",
+      "Dumnezeu face legăminte",
+      "Promisiunile Lui aduc speranță",
+      "Binecuvântarea implică responsabilitate"
+    ],
+    "application": "Apără demnitatea și viața oamenilor. Când vezi curcubeul, lasă-l să-ți amintească de credincioșia și promisiunile lui Dumnezeu.",
+    "key_verses": [
+      "Geneza 9:6",
+      "Geneza 9:11",
+      "Geneza 9:13"
+    ],
+    "questions": [
+      "Cum pot respecta mai mult demnitatea celorlalți?",
+      "Ce promisiune a lui Dumnezeu îmi dă speranță?"
+    ],
+    "prayer": "Doamne, Îți mulțumesc pentru legământul și răbdarea Ta. Ajută-mă să prețuiesc viața și să mă încred în promisiunile Tale. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 10,
+    "title": "Neamurile descind din fiii lui Noe",
+    "introduction": "Capitolul enumeră urmașii lui Sem, Ham și Iafet și prezintă răspândirea familiilor și popoarelor după potop.",
+    "historical_context": "Genealogia oferă o hartă a lumii cunoscute de autor și arată unitatea omenirii printr-o origine comună. Numele și teritoriile pregătesc relatarea despre Babel și despre chemarea lui Avraam.",
+    "explanation": [
+      {
+        "reference": "Geneza 10",
+        "text": "Genealogia oferă o hartă a lumii cunoscute de autor și arată unitatea omenirii printr-o origine comună. Numele și teritoriile pregătesc relatarea despre Babel și despre chemarea lui Avraam."
+      }
+    ],
+    "themes": [
+      "Omenirea are o origine comună",
+      "Dumnezeu lucrează prin generații",
+      "Popoarele au loc în istoria biblică",
+      "Istoria pregătește planul lui Dumnezeu"
+    ],
+    "application": "Privește oamenii din alte popoare cu respect. Amintește-ți că diferențele dintre națiuni nu anulează demnitatea comună a oamenilor.",
+    "key_verses": [
+      "Geneza 10:1",
+      "Geneza 10:5",
+      "Geneza 10:32"
+    ],
+    "questions": [
+      "Cum pot manifesta respect față de oameni din alte culturi?",
+      "Ce învăț despre unitatea omenirii?"
+    ],
+    "prayer": "Doamne, ajută-mă să văd fiecare popor și fiecare om cu respect și să înțeleg locul meu în planul Tău. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 11,
+    "title": "Turnul Babel și împrăștierea oamenilor și Genealogia lui Sem și familia lui Terah",
+    "introduction": "Oamenii se unesc pentru a-și construi un oraș și un turn care să le facă un nume. Dumnezeu le încurcă limbile și îi împrăștie. Lista urmașilor lui Sem conduce spre Terah și fiii săi: Avram, Nahor și Haran. Familia pornește din Ur spre țara Canaan.",
+    "historical_context": "Proiectul Babel exprimă mândrie și dorința de autonomie colectivă. Dumnezeu intervine pentru a opri concentrarea puterii în jurul unei ambiții egoiste. Diversitatea limbilor explică răspândirea popoarelor. Genealogia restrânge perspectiva de la popoarele lumii la familia prin care va continua relatarea promisiunii. Moartea lui Haran și plecarea familiei pregătesc chemarea lui Avram.",
+    "explanation": [
+      {
+        "reference": "Geneza 11",
+        "text": "Proiectul Babel exprimă mândrie și dorința de autonomie colectivă. Dumnezeu intervine pentru a opri concentrarea puterii în jurul unei ambiții egoiste. Diversitatea limbilor explică răspândirea popoarelor. Genealogia restrânge perspectiva de la popoarele lumii la familia prin care va continua relatarea promisiunii. Moartea lui Haran și plecarea familiei pregătesc chemarea lui Avram."
+      }
+    ],
+    "themes": [
+      "Mândria colectivă poate deveni periculoasă",
+      "Dumnezeu vede motivațiile",
+      "Unitatea fără adevăr nu este virtute",
+      "Planurile omului sunt sub autoritatea lui Dumnezeu",
+      "Dumnezeu lucrează în istoria familiilor",
+      "Genealogiile păstrează memoria",
+      "Drumul credinței începe uneori cu o plecare",
+      "Promisiunea se desfășoară în timp"
+    ],
+    "application": "Caută unitatea bazată pe adevăr și slujire, nu pe dorința de faimă. Verifică motivațiile din spatele proiectelor tale. Nu disprețui începuturile mici sau etapele de pregătire. Fii credincios în responsabilitățile familiei și în pașii pe care îi ai înainte.",
+    "key_verses": [
+      "Geneza 11:4",
+      "Geneza 11:7-8",
+      "Geneza 11:9",
+      "Geneza 11:26",
+      "Geneza 11:27",
+      "Geneza 11:31"
+    ],
+    "questions": [
+      "Unde caut să-mi fac un nume în loc să-L onorez pe Dumnezeu?",
+      "Cum pot folosi influența pentru a sluji?",
+      "Ce etapă de pregătire traversez?",
+      "Cum pot fi credincios în viața familiei?"
+    ],
+    "prayer": "Doamne, păzește-mă de mândrie. Curăță-mi motivațiile și învață-mă să folosesc darurile mele pentru binele altora. Amin. Doamne, condu-mi pașii și ajută-mă să fiu credincios în lucrurile mici, chiar când nu văd încă întregul plan. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 12,
+    "title": "Chemarea lui Avram și Avram și Sarai în Egipt",
+    "introduction": "Dumnezeu îl cheamă pe Avram să-și lase țara și rudele și îi promite o țară, un neam și binecuvântare pentru toate familiile pământului. Foametea îl duce pe Avram în Egipt. De teamă pentru viața lui, el o prezintă pe Sarai drept sora sa, iar situația provoacă necazuri casei lui Faraon.",
+    "historical_context": "Chemarea este însoțită de promisiuni și de o misiune care depășește viața lui Avram. El pleacă prin credință, ajunge în Canaan și ridică altare Domnului. Frica îl face pe Avram să recurgă la înșelăciune. Dumnezeu intervine și o protejează pe Sarai, arătând că promisiunea Sa nu depinde de perfecțiunea patriarhului.",
+    "explanation": [
+      {
+        "reference": "Geneza 12",
+        "text": "Chemarea este însoțită de promisiuni și de o misiune care depășește viața lui Avram. El pleacă prin credință, ajunge în Canaan și ridică altare Domnului. Frica îl face pe Avram să recurgă la înșelăciune. Dumnezeu intervine și o protejează pe Sarai, arătând că promisiunea Sa nu depinde de perfecțiunea patriarhului."
+      }
+    ],
+    "themes": [
+      "Credința răspunde chemării",
+      "Dumnezeu promite și conduce",
+      "Binecuvântarea este menită să ajungă la alții",
+      "Închinarea însoțește călătoria",
+      "Frica poate compromite adevărul",
+      "Minciuna îi rănește și pe alții",
+      "Dumnezeu rămâne credincios",
+      "Harul nu justifică greșeala"
+    ],
+    "application": "Când înțelegi direcția lui Dumnezeu, fă pasul de ascultare chiar dacă nu cunoști toate detaliile. Fii o binecuvântare pentru cei din jur. Nu încerca să te protejezi prin minciună. Spune adevărul și încredințează-I lui Dumnezeu consecințele pe care nu le poți controla.",
+    "key_verses": [
+      "Geneza 12:1-3",
+      "Geneza 12:7",
+      "Geneza 12:8",
+      "Geneza 12:10",
+      "Geneza 12:13",
+      "Geneza 12:17"
+    ],
+    "questions": [
+      "Ce pas de credință amân?",
+      "Cum pot deveni o binecuvântare pentru familia mea și pentru alții?",
+      "Când sunt tentat să ascund adevărul?",
+      "Cum pot repara o situație în care frica m-a făcut să greșesc?"
+    ],
+    "prayer": "Doamne, dă-mi credința lui Avram pentru a răspunde chemării Tale. Condu-mă și fă-mă o binecuvântare pentru cei din jur. Amin. Doamne, iartă-mi momentele în care frica m-a condus. Dă-mi curaj să spun adevărul și să mă încred în protecția Ta. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 13,
+    "title": "Avram și Lot se despart",
+    "introduction": "Avram și Lot au turme și averi atât de mari încât păstorii lor se ceartă. Avram propune o despărțire pașnică, iar Lot alege câmpia Iordanului.",
+    "historical_context": "Avram renunță la dreptul de a alege primul și caută pacea. Lot judecă mai ales după înfățișarea ținutului, fără să țină seama de caracterul locuitorilor Sodomei.",
+    "explanation": [
+      {
+        "reference": "Geneza 13",
+        "text": "Avram renunță la dreptul de a alege primul și caută pacea. Lot judecă mai ales după înfățișarea ținutului, fără să țină seama de caracterul locuitorilor Sodomei."
+      }
+    ],
+    "themes": [
+      "Pacea cere generozitate",
+      "Lăcomia afectează relațiile",
+      "Aparențele pot înșela",
+      "Dumnezeu își reafirmă promisiunea"
+    ],
+    "application": "Caută împăcarea înaintea avantajului personal. Nu lua decizii importante doar după câștigul imediat; privește și consecințele morale.",
+    "key_verses": [
+      "Geneza 13:8-9",
+      "Geneza 13:10",
+      "Geneza 13:14-15"
+    ],
+    "questions": [
+      "Unde pot ceda pentru a păstra pacea?",
+      "Ce criterii folosesc când iau decizii?"
+    ],
+    "prayer": "Doamne, dă-mi o inimă generoasă și înțelepciune să aleg bine. Ajută-mă să caut pacea fără să pierd din vedere adevărul. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 14,
+    "title": "Avram îl salvează pe Lot",
+    "introduction": "Regii din regiune intră în conflict, iar Lot este luat prizonier. Avram pornește cu oamenii săi, îl eliberează și refuză răsplata regelui Sodomei.",
+    "historical_context": "Avram acționează pentru salvarea rudei sale și apoi Îi dă lui Dumnezeu gloria victoriei. Întâlnirea cu Melhisedec introduce imaginea unui rege-preot care Îl binecuvântează pe Avram.",
+    "explanation": [
+      {
+        "reference": "Geneza 14",
+        "text": "Avram acționează pentru salvarea rudei sale și apoi Îi dă lui Dumnezeu gloria victoriei. Întâlnirea cu Melhisedec introduce imaginea unui rege-preot care Îl binecuvântează pe Avram."
+      }
+    ],
+    "themes": [
+      "Dragostea se arată prin acțiune",
+      "Curajul poate apăra pe cel vulnerabil",
+      "Victoria vine sub providența lui Dumnezeu",
+      "Integritatea refuză câștigul compromis"
+    ],
+    "application": "Ajută-i pe cei aflați în primejdie, dar păstrează integritatea în felul în care obții și accepți câștigurile.",
+    "key_verses": [
+      "Geneza 14:14-16",
+      "Geneza 14:18-20",
+      "Geneza 14:22-23"
+    ],
+    "questions": [
+      "Pe cine pot ajuta concret?",
+      "Ce câștig ar trebui să refuz pentru a-mi păstra integritatea?"
+    ],
+    "prayer": "Doamne, dă-mi curaj să-i apăr pe cei vulnerabili și integritate să nu-mi vând convingerile pentru câștig. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 15,
+    "title": "Dumnezeu încheie legământ cu Avram",
+    "introduction": "Dumnezeu îi promite lui Avram un urmaș și o descendență numeroasă. Avram crede promisiunea, iar Dumnezeu încheie un legământ cu el.",
+    "historical_context": "Îndoiala lui Avram este adusă înaintea lui Dumnezeu, care îi oferă un semn și reafirmă promisiunea. Credința lui Avram este socotită dreptate, iar legământul include atât darul țării, cât și perspectiva suferinței urmașilor.",
+    "explanation": [
+      {
+        "reference": "Geneza 15",
+        "text": "Îndoiala lui Avram este adusă înaintea lui Dumnezeu, care îi oferă un semn și reafirmă promisiunea. Credința lui Avram este socotită dreptate, iar legământul include atât darul țării, cât și perspectiva suferinței urmașilor."
+      }
+    ],
+    "themes": [
+      "Credința se sprijină pe promisiunea lui Dumnezeu",
+      "Dumnezeu primește întrebările sincere",
+      "Legământul este inițiativa lui Dumnezeu",
+      "Planul divin se desfășoară în timp"
+    ],
+    "application": "Adu-I lui Dumnezeu întrebările tale fără să abandonezi încrederea. Ține-te de promisiunile Lui chiar când împlinirea pare îndepărtată.",
+    "key_verses": [
+      "Geneza 15:1",
+      "Geneza 15:6",
+      "Geneza 15:18"
+    ],
+    "questions": [
+      "Ce promisiune îmi este greu să aștept?",
+      "Cum pot exprima credința prin alegeri zilnice?"
+    ],
+    "prayer": "Doamne, întărește-mi credința când aștept. Ajută-mă să mă sprijin pe cuvântul Tău și să nu-mi pierd speranța. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 16,
+    "title": "Agar și nașterea lui Ismael",
+    "introduction": "Sarai, descurajată de așteptare, îi dă lui Avram pe Agar. După conflictul dintre cele două femei, Agar fuge, iar Dumnezeu o întâlnește în pustiu.",
+    "historical_context": "Încercarea de a grăbi promisiunea produce durere și tensiune. Dumnezeu o vede pe Agar, îi vorbește și îi promite un viitor fiului ei. Numele Ismael amintește că Dumnezeu a auzit suferința.",
+    "explanation": [
+      {
+        "reference": "Geneza 16",
+        "text": "Încercarea de a grăbi promisiunea produce durere și tensiune. Dumnezeu o vede pe Agar, îi vorbește și îi promite un viitor fiului ei. Numele Ismael amintește că Dumnezeu a auzit suferința."
+      }
+    ],
+    "themes": [
+      "Nerăbdarea poate răni",
+      "Dumnezeu vede persoanele marginalizate",
+      "Suferința poate fi adusă înaintea Lui",
+      "Promisiunea lui Dumnezeu nu trebuie manipulată"
+    ],
+    "application": "Nu folosi oamenii ca instrumente pentru a-ți împlini planurile. Fii atent la cei vulnerabili și amintește-ți că Dumnezeu îi vede.",
+    "key_verses": [
+      "Geneza 16:2",
+      "Geneza 16:7-8",
+      "Geneza 16:13"
+    ],
+    "questions": [
+      "Unde încerc să forțez lucrurile?",
+      "Pe cine vulnerabil pot asculta și sprijini?"
+    ],
+    "prayer": "Dumnezeule care mă vezi, întâlnește-i pe cei aflați în suferință și învață-mă să nu rănesc prin nerăbdarea mea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 17,
+    "title": "Semnul legământului și numele noi",
+    "introduction": "Dumnezeu schimbă numele lui Avram și Sarai în Avraam și Sara, reafirmă promisiunea fiului Isaac și stabilește circumcizia ca semn al legământului.",
+    "historical_context": "Schimbarea numelor arată o identitate legată de promisiunea divină. Legământul cere un răspuns concret și cuprinde casa lui Avraam, în timp ce Dumnezeu precizează rolul special al lui Isaac.",
+    "explanation": [
+      {
+        "reference": "Geneza 17",
+        "text": "Schimbarea numelor arată o identitate legată de promisiunea divină. Legământul cere un răspuns concret și cuprinde casa lui Avraam, în timp ce Dumnezeu precizează rolul special al lui Isaac."
+      }
+    ],
+    "themes": [
+      "Dumnezeu dă identitate și viitor",
+      "Legământul cere răspuns",
+      "Promisiunea depășește posibilitățile omenești",
+      "Ascultarea se vede în practică"
+    ],
+    "application": "Lasă promisiunile lui Dumnezeu să-ți modeleze identitatea, nu doar circumstanțele. Răspunde credinței prin ascultare concretă.",
+    "key_verses": [
+      "Geneza 17:5",
+      "Geneza 17:15-16",
+      "Geneza 17:19"
+    ],
+    "questions": [
+      "Ce etichetă trebuie să nu mai definesc prin ea viața mea?",
+      "Cum se vede ascultarea mea în fapte?"
+    ],
+    "prayer": "Doamne, modelează-mi identitatea după adevărul Tău. Ajută-mă să răspund promisiunilor Tale prin ascultare. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 18,
+    "title": "Vizitatorii și promisiunea nașterii lui Isaac și Avraam mijlocește pentru Sodoma",
+    "introduction": "Avraam primește trei vizitatori și le oferă ospitalitate. Ei anunță nașterea lui Isaac, iar Sara râde în sinea ei. Avraam află despre judecata care se apropie de Sodoma și mijlocește, întrebând dacă Dumnezeu va cruța cetatea de dragul celor drepți.",
+    "historical_context": "Ospitalitatea lui Avraam contrastează cu îndoiala Sarei. Întrebarea «Este oare ceva prea greu pentru Domnul?» mută atenția de la limitele omenești la puterea lui Dumnezeu. Dialogul arată îndrăzneala reverentă a rugăciunii și preocuparea lui Avraam pentru dreptate. Dumnezeu este prezentat ca Judecător al întregului pământ, care nu confundă dreptul cu cel rău.",
+    "explanation": [
+      {
+        "reference": "Geneza 18",
+        "text": "Ospitalitatea lui Avraam contrastează cu îndoiala Sarei. Întrebarea «Este oare ceva prea greu pentru Domnul?» mută atenția de la limitele omenești la puterea lui Dumnezeu. Dialogul arată îndrăzneala reverentă a rugăciunii și preocuparea lui Avraam pentru dreptate. Dumnezeu este prezentat ca Judecător al întregului pământ, care nu confundă dreptul cu cel rău."
+      }
+    ],
+    "themes": [
+      "Ospitalitatea este o virtute",
+      "Dumnezeu cunoaște inima",
+      "Promisiunea Lui depășește limitele omului",
+      "Îndoiala poate fi întâmpinată cu adevăr",
+      "Rugăciunea poate mijloci pentru alții",
+      "Dumnezeu este drept",
+      "Compasiunea caută salvarea oamenilor",
+      "Îndrăzneala trebuie unită cu smerenia"
+    ],
+    "application": "Primește oamenii cu generozitate și nu limita ceea ce Dumnezeu poate face doar la experiența ta trecută. Roagă-te pentru comunitatea ta și pentru cei aflați în pericol. Cere dreptate și milă fără să pierzi respectul față de Dumnezeu.",
+    "key_verses": [
+      "Geneza 18:1-5",
+      "Geneza 18:14",
+      "Geneza 18:19",
+      "Geneza 18:23-25",
+      "Geneza 18:27",
+      "Geneza 18:32"
+    ],
+    "questions": [
+      "Cum pot arăta ospitalitate?",
+      "Ce situație consider imposibilă și trebuie să o încredințez lui Dumnezeu?",
+      "Pentru cine trebuie să mijlocesc?",
+      "Cum pot căuta dreptatea cu smerenie?"
+    ],
+    "prayer": "Doamne, fă-mă ospitalier și întărește-mi credința. Ajută-mă să nu măsor puterea Ta după limitele mele. Amin. Doamne, fii milostiv cu oamenii și învață-mă să mijlocesc pentru ei. Ajută-mă să iubesc dreptatea și să rămân smerit. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 19,
+    "title": "Sodoma este nimicită, Lot este salvat",
+    "introduction": "Îngerii ajung în Sodoma, unde răutatea locuitorilor devine evidentă. Lot este scos din cetate, iar Sodoma și Gomora sunt nimicite.",
+    "historical_context": "Capitolul descrie gravitatea violenței și a degradării morale. Salvarea lui Lot este legată de mila lui Dumnezeu și de mijlocirea lui Avraam. Privirea înapoi a soției lui Lot devine un avertisment despre atașamentul față de trecut.",
+    "explanation": [
+      {
+        "reference": "Geneza 19",
+        "text": "Capitolul descrie gravitatea violenței și a degradării morale. Salvarea lui Lot este legată de mila lui Dumnezeu și de mijlocirea lui Avraam. Privirea înapoi a soției lui Lot devine un avertisment despre atașamentul față de trecut."
+      }
+    ],
+    "themes": [
+      "Răul are consecințe",
+      "Dumnezeu poate salva din mijlocul judecății",
+      "Mila nu trebuie confundată cu aprobarea răului",
+      "Atașamentele pot împiedica ascultarea"
+    ],
+    "application": "Nu te acomoda cu nedreptatea și violența. Când Dumnezeu te cheamă să ieși dintr-un rău, nu te agăța de ceea ce trebuie lăsat în urmă.",
+    "key_verses": [
+      "Geneza 19:16",
+      "Geneza 19:24-25",
+      "Geneza 19:26"
+    ],
+    "questions": [
+      "Ce obicei dăunător trebuie să părăsesc?",
+      "Cum pot proteja oamenii vulnerabili?"
+    ],
+    "prayer": "Doamne, scapă-mă de rău și dă-mi puterea să nu mă întorc la ceea ce mă îndepărtează de Tine. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 20,
+    "title": "Avraam și Abimelec",
+    "introduction": "Avraam ajunge în ținutul Gherar și repetă greșeala de a o prezenta pe Sara drept sora lui. Dumnezeu îl avertizează pe Abimelec și protejează familia promisiunii.",
+    "historical_context": "Episodul arată că frica lui Avraam continuă să producă situații periculoase. Abimelec reacționează la avertisment, iar Avraam este confruntat cu lipsa lui de încredere. Dumnezeu păstrează promisiunea în ciuda slăbiciunii omului.",
+    "explanation": [
+      {
+        "reference": "Geneza 20",
+        "text": "Episodul arată că frica lui Avraam continuă să producă situații periculoase. Abimelec reacționează la avertisment, iar Avraam este confruntat cu lipsa lui de încredere. Dumnezeu păstrează promisiunea în ciuda slăbiciunii omului."
+      }
+    ],
+    "themes": [
+      "Greșelile se pot repeta",
+      "Dumnezeu protejează promisiunea",
+      "Adevărul trebuie spus",
+      "Confruntarea poate aduce corectare"
+    ],
+    "application": "Învață din greșelile repetate și nu le justifica. Primește corectarea și repară efectele faptelor tale.",
+    "key_verses": [
+      "Geneza 20:3",
+      "Geneza 20:6",
+      "Geneza 20:11"
+    ],
+    "questions": [
+      "Ce tipar greșit repet?",
+      "Cum pot repara o nedreptate pe care am produs-o?"
+    ],
+    "prayer": "Doamne, arată-mi tiparele pe care trebuie să le schimb. Dă-mi sinceritate, curaj și smerenie când sunt corectat. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 21,
+    "title": "Nașterea lui Isaac și plecarea lui Agar și Legământul dintre Avraam și Abimelec",
+    "introduction": "Sara naște fiul promis, Isaac. Mai târziu, conflictul legat de Ismael duce la plecarea lui Agar și a copilului, pe care Dumnezeu îi ocrotește în pustiu. Avraam și Abimelec rezolvă o dispută privind o fântână și încheie un acord la Beer-Șeba. Avraam Îl cheamă acolo pe Domnul, Dumnezeul cel veșnic.",
+    "historical_context": "Nașterea lui Isaac împlinește promisiunea lui Dumnezeu. Situația lui Agar arată din nou că Dumnezeu aude strigătul celui vulnerabil și îi oferă apă și speranță. Disputa este rezolvată prin mărturii și un legământ public. Fântâna este esențială pentru viață în regiunea aridă, iar pacea permite conviețuirea fără renunțarea la adevăr.",
+    "explanation": [
+      {
+        "reference": "Geneza 21",
+        "text": "Nașterea lui Isaac împlinește promisiunea lui Dumnezeu. Situația lui Agar arată din nou că Dumnezeu aude strigătul celui vulnerabil și îi oferă apă și speranță. Disputa este rezolvată prin mărturii și un legământ public. Fântâna este esențială pentru viață în regiunea aridă, iar pacea permite conviețuirea fără renunțarea la adevăr."
+      }
+    ],
+    "themes": [
+      "Dumnezeu Își împlinește promisiunile",
+      "Bucuria poate veni după o lungă așteptare",
+      "Dumnezeu vede suferința",
+      "Copiii și cei vulnerabili sunt sub grija Lui",
+      "Pacea cere clarificarea conflictelor",
+      "Acordurile trebuie să fie cinstite",
+      "Resursele trebuie administrate drept",
+      "Dumnezeu este veșnic și credincios"
+    ],
+    "application": "Mulțumește pentru promisiunile împlinite și fii atent la cei care sunt marginalizați. Nu lăsa conflictele adulților să rănească pe cei nevinovați. Rezolvă disputele direct și corect. Caută acorduri clare și nu lăsa neînțelegerile să se transforme în dușmănie.",
+    "key_verses": [
+      "Geneza 21:1-2",
+      "Geneza 21:6",
+      "Geneza 21:17-19",
+      "Geneza 21:25",
+      "Geneza 21:27",
+      "Geneza 21:33"
+    ],
+    "questions": [
+      "Ce promisiune împlinită pot sărbători?",
+      "Cum pot sprijini o persoană vulnerabilă?",
+      "Ce conflict trebuie clarificat?",
+      "Cum pot fi mai corect în înțelegerile mele?"
+    ],
+    "prayer": "Doamne, Îți mulțumesc pentru credincioșia Ta. Ai grijă de cei care suferă și fă-mă un sprijin pentru ei. Amin. Dumnezeule veșnic, dă-mi înțelepciune să rezolv conflictele cu dreptate și să caut pacea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 22,
+    "title": "Avraam este încercat pe muntele Moria",
+    "introduction": "Dumnezeu îl încearcă pe Avraam cerându-i să-l aducă pe Isaac. În ultimul moment, Dumnezeu oprește jertfirea copilului și oferă un berbec.",
+    "historical_context": "Relatarea testează încrederea lui Avraam și arată că Dumnezeu nu dorește sacrificarea lui Isaac. Dumnezeu oferă substitutul și reafirmă binecuvântarea legământului. Ascultarea lui Avraam este prezentată ca expresie a credinței.",
+    "explanation": [
+      {
+        "reference": "Geneza 22",
+        "text": "Relatarea testează încrederea lui Avraam și arată că Dumnezeu nu dorește sacrificarea lui Isaac. Dumnezeu oferă substitutul și reafirmă binecuvântarea legământului. Ascultarea lui Avraam este prezentată ca expresie a credinței."
+      }
+    ],
+    "themes": [
+      "Credința este pusă la încercare",
+      "Dumnezeu poartă de grijă",
+      "Ascultarea cere încredere",
+      "Promisiunea este susținută de Dumnezeu"
+    ],
+    "application": "În încercări, ține-te de caracterul lui Dumnezeu. Nu transforma darurile primite în idoli și nu uita că Dumnezeu este Cel care poartă de grijă.",
+    "key_verses": [
+      "Geneza 22:2",
+      "Geneza 22:8",
+      "Geneza 22:13-14"
+    ],
+    "questions": [
+      "Ce lucru riscă să ocupe primul loc în inima mea?",
+      "Cum pot spune și trăi: Dumnezeu va purta de grijă?"
+    ],
+    "prayer": "Doamne, întărește-mi încrederea în Tine. Ajută-mă să-Ți dau primul loc și să cred că Tu vei purta de grijă. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 23,
+    "title": "Moartea Sarei și cumpărarea mormântului",
+    "introduction": "Sara moare, iar Avraam caută un loc de înmormântare. El cumpără peștera Macpela de la hetiți, în mod public și legal.",
+    "historical_context": "Durerea personală este însoțită de un act juridic care oferă familiei un prim loc de proprietate în țara promisă. Avraam tratează comunitatea cu respect și insistă asupra unei tranzacții clare.",
+    "explanation": [
+      {
+        "reference": "Geneza 23",
+        "text": "Durerea personală este însoțită de un act juridic care oferă familiei un prim loc de proprietate în țara promisă. Avraam tratează comunitatea cu respect și insistă asupra unei tranzacții clare."
+      }
+    ],
+    "themes": [
+      "Doliul face parte din viață",
+      "Demnitatea celor plecați trebuie respectată",
+      "Integritatea contează în tranzacții",
+      "Promisiunea se împlinește uneori prin pași mici"
+    ],
+    "application": "Acordă timp durerii și tratează cu respect familiile îndoliate. Fii cinstit în contracte și în administrarea bunurilor.",
+    "key_verses": [
+      "Geneza 23:2",
+      "Geneza 23:4",
+      "Geneza 23:19-20"
+    ],
+    "questions": [
+      "Cum pot sprijini pe cineva în doliu?",
+      "Sunt clare și corecte înțelegerile mele?"
+    ],
+    "prayer": "Doamne, mângâie-i pe cei îndurerați și ajută-mă să trăiesc cu respect, cinste și speranță. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 24,
+    "title": "O soție pentru Isaac",
+    "introduction": "Avraam îl trimite pe slujitorul său să găsească o soție pentru Isaac dintre rudele sale. Slujitorul se roagă pentru călăuzire și o întâlnește pe Rebeca.",
+    "historical_context": "Slujitorul caută îndrumarea lui Dumnezeu și urmărește caracterul ospitalier al Rebecăi. Familia ei recunoaște providența, iar Rebeca acceptă să plece și să devină soția lui Isaac.",
+    "explanation": [
+      {
+        "reference": "Geneza 24",
+        "text": "Slujitorul caută îndrumarea lui Dumnezeu și urmărește caracterul ospitalier al Rebecăi. Familia ei recunoaște providența, iar Rebeca acceptă să plece și să devină soția lui Isaac."
+      }
+    ],
+    "themes": [
+      "Rugăciunea însoțește deciziile",
+      "Caracterul este mai important decât aparența",
+      "Dumnezeu poate conduce întâlnirile",
+      "Credința cere disponibilitate"
+    ],
+    "application": "Roagă-te înaintea deciziilor importante și observă caracterul, nu doar aparențele. Fii disponibil să urmezi o direcție bună chiar când presupune schimbare.",
+    "key_verses": [
+      "Geneza 24:12-14",
+      "Geneza 24:27",
+      "Geneza 24:58"
+    ],
+    "questions": [
+      "Ce decizie trebuie să aduc înaintea lui Dumnezeu?",
+      "Ce calități de caracter caut și cultiv?"
+    ],
+    "prayer": "Doamne, călăuzește-mi alegerile și formează în mine un caracter bun. Ajută-mă să recunosc providența Ta. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 25,
+    "title": "Avraam moare; urmașii lui și Nașterea lui Esau și Iacov; dreptul de întâi născut",
+    "introduction": "Avraam se căsătorește cu Chetura, are alți urmași și moare la o vârstă înaintată. Isaac și Ismael îl îngroapă, iar textul prezintă apoi generațiile lui Ismael. Rebeca naște gemeni după rugăciunea lui Isaac. Esau devine vânător, Iacov rămâne aproape de corturi, iar Esau își vinde dreptul de întâi născut pentru mâncare.",
+    "historical_context": "Capitolul închide etapa vieții lui Avraam și arată continuitatea familiei. Isaac rămâne moștenitorul promisiunii, dar și ceilalți urmași primesc loc în istorie. Dumnezeu îi spune Rebecăi că două popoare sunt în pântecele ei și că cel mai mare va sluji celui mai mic. Episodul tocanei arată disprețul lui Esau față de moștenirea sa și oportunismul lui Iacov.",
+    "explanation": [
+      {
+        "reference": "Geneza 25",
+        "text": "Capitolul închide etapa vieții lui Avraam și arată continuitatea familiei. Isaac rămâne moștenitorul promisiunii, dar și ceilalți urmași primesc loc în istorie. Dumnezeu îi spune Rebecăi că două popoare sunt în pântecele ei și că cel mai mare va sluji celui mai mic. Episodul tocanei arată disprețul lui Esau față de moștenirea sa și oportunismul lui Iacov."
+      }
+    ],
+    "themes": [
+      "Viața are etape și încheieri",
+      "Moștenirea se transmite generațiilor",
+      "Dumnezeu își continuă lucrarea",
+      "Împăcarea poate uni familia",
+      "Dumnezeu conduce istoria",
+      "Deciziile impulsive au consecințe",
+      "Moștenirea spirituală trebuie prețuită",
+      "Favoritismul poate afecta familia"
+    ],
+    "application": "Gândește-te la moștenirea pe care o lași și caută împăcarea în familie. Încredințează generațiile următoare grijii lui Dumnezeu. Nu sacrifica lucrurile importante pentru satisfacții imediate. În familie, evită comparațiile și favoritismul.",
+    "key_verses": [
+      "Geneza 25:7-8",
+      "Geneza 25:9",
+      "Geneza 25:11",
+      "Geneza 25:21-23",
+      "Geneza 25:31-32",
+      "Geneza 25:34"
+    ],
+    "questions": [
+      "Ce moștenire de credință pot lăsa?",
+      "Există o relație de familie în care trebuie să caut pacea?",
+      "Ce valoare risc să schimb pentru un câștig imediat?",
+      "Cum evit favoritismul în relațiile mele?"
+    ],
+    "prayer": "Doamne, ajută-mă să trăiesc cu înțelepciune și să las în urmă credință, pace și dragoste. Amin. Doamne, dă-mi discernământ să prețuiesc ceea ce este important și să nu fiu condus de impulsuri. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 26,
+    "title": "Isaac în Gherar",
+    "introduction": "În timpul foametei, Dumnezeu îi spune lui Isaac să rămână în țară. Isaac repetă greșeala tatălui său și spune că Rebeca este sora lui, apoi prosperă și sapă fântâni.",
+    "historical_context": "Dumnezeu reafirmă legământul făcut lui Avraam. Frica îl face pe Isaac să mintă, dar Dumnezeu îl binecuvântează. Conflictele privind fântânile îl conduc spre un loc unde poate locui în pace.",
+    "explanation": [
+      {
+        "reference": "Geneza 26",
+        "text": "Dumnezeu reafirmă legământul făcut lui Avraam. Frica îl face pe Isaac să mintă, dar Dumnezeu îl binecuvântează. Conflictele privind fântânile îl conduc spre un loc unde poate locui în pace."
+      }
+    ],
+    "themes": [
+      "Dumnezeu rămâne credincios generațiilor",
+      "Frica poate produce compromis",
+      "Perseverența poate găsi pace",
+      "Binecuvântarea cere responsabilitate"
+    ],
+    "application": "Nu repeta greșelile moștenite fără să le confrunți. Perseverează în rezolvarea conflictelor și caută pacea fără răzbunare.",
+    "key_verses": [
+      "Geneza 26:3-5",
+      "Geneza 26:12",
+      "Geneza 26:22"
+    ],
+    "questions": [
+      "Ce tipar familial trebuie schimbat?",
+      "Cum pot urmări pacea într-un conflict?"
+    ],
+    "prayer": "Doamne, rupe tiparele greșite din viața mea. Ajută-mă să mă încred în Tine și să caut pacea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 27,
+    "title": "Iacov obține binecuvântarea lui Isaac",
+    "introduction": "Isaac, îmbătrânit și aproape orb, dorește să-l binecuvânteze pe Esau. Rebeca și Iacov pun la cale o înșelăciune prin care Iacov primește binecuvântarea.",
+    "historical_context": "Dorința de a obține promisiunea prin manipulare produce ruptură în familie. Iacov primește binecuvântarea, dar trebuie să fugă de mânia fratelui său. Dumnezeu Își continuă planul în ciuda metodelor greșite ale oamenilor.",
+    "explanation": [
+      {
+        "reference": "Geneza 27",
+        "text": "Dorința de a obține promisiunea prin manipulare produce ruptură în familie. Iacov primește binecuvântarea, dar trebuie să fugă de mânia fratelui său. Dumnezeu Își continuă planul în ciuda metodelor greșite ale oamenilor."
+      }
+    ],
+    "themes": [
+      "Înșelăciunea distruge încrederea",
+      "Favoritismul adâncește conflictul",
+      "Scopul bun nu justifică mijloacele rele",
+      "Alegerile au urmări"
+    ],
+    "application": "Nu manipula oamenii pentru a obține ceea ce dorești. Caută adevărul și asumă-ți responsabilitatea pentru consecințe.",
+    "key_verses": [
+      "Geneza 27:6-10",
+      "Geneza 27:19",
+      "Geneza 27:35-36"
+    ],
+    "questions": [
+      "Unde sunt tentat să manipulez?",
+      "Ce consecință a unei alegeri trebuie să-mi asum?"
+    ],
+    "prayer": "Doamne, iartă-mi înșelăciunea și ajută-mă să aleg adevărul chiar când pare mai greu. Vindecă relațiile rănite. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 28,
+    "title": "Iacov pleacă și visează scara",
+    "introduction": "Iacov fuge spre Haran. Pe drum, visează o scară între pământ și cer, iar Dumnezeu îi promite prezență, protecție și întoarcere.",
+    "historical_context": "În locul singurătății, Iacov primește o întâlnire cu Dumnezeu. Promisiunea repetă binecuvântările date lui Avraam și Isaac. Iacov ridică o piatră ca stâlp și face un jurământ.",
+    "explanation": [
+      {
+        "reference": "Geneza 28",
+        "text": "În locul singurătății, Iacov primește o întâlnire cu Dumnezeu. Promisiunea repetă binecuvântările date lui Avraam și Isaac. Iacov ridică o piatră ca stâlp și face un jurământ."
+      }
+    ],
+    "themes": [
+      "Dumnezeu este prezent și pe drum",
+      "Harul întâlnește omul imperfect",
+      "Promisiunea se transmite generațiilor",
+      "Închinarea răspunde întâlnirii cu Dumnezeu"
+    ],
+    "application": "Când treci prin schimbări și nesiguranță, amintește-ți că Dumnezeu poate fi prezent și în locuri neașteptate. Răspunde-I prin încredere.",
+    "key_verses": [
+      "Geneza 28:12",
+      "Geneza 28:15",
+      "Geneza 28:16-17"
+    ],
+    "questions": [
+      "În ce situație am nevoie să-mi amintesc că Dumnezeu este cu mine?",
+      "Cum pot răspunde prin închinare?"
+    ],
+    "prayer": "Doamne, fii cu mine în drumurile și schimbările vieții. Ajută-mă să recunosc prezența Ta și să mă încred în promisiunea Ta. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 29,
+    "title": "Iacov o întâlnește pe Rahela și Iacov se căsătorește cu Lea și Rahela",
+    "introduction": "Iacov ajunge la o fântână lângă Haran, o întâlnește pe Rahela și este primit de Laban. El acceptă să lucreze șapte ani pentru a se căsători cu ea. Laban îl înșală pe Iacov și îi dă pe Lea în locul Rahelei. Iacov se căsătorește apoi și cu Rahela, iar rivalitatea dintre surori începe să afecteze familia.",
+    "historical_context": "Întâlnirea de la fântână amintește de alte întâlniri providențiale din Geneza. Dragostea lui Iacov îl motivează să muncească, iar sosirea în familia lui Laban deschide o etapă nouă. Iacov experimentează înșelăciunea pe care el însuși a folosit-o. Nașterea fiilor lui Lea arată durerea ei și faptul că Dumnezeu o vede, chiar dacă Iacov o iubește mai mult pe Rahela.",
+    "explanation": [
+      {
+        "reference": "Geneza 29",
+        "text": "Întâlnirea de la fântână amintește de alte întâlniri providențiale din Geneza. Dragostea lui Iacov îl motivează să muncească, iar sosirea în familia lui Laban deschide o etapă nouă. Iacov experimentează înșelăciunea pe care el însuși a folosit-o. Nașterea fiilor lui Lea arată durerea ei și faptul că Dumnezeu o vede, chiar dacă Iacov o iubește mai mult pe Rahela."
+      }
+    ],
+    "themes": [
+      "Dumnezeu conduce întâlnirile",
+      "Dragostea se exprimă prin dăruire",
+      "Munca poate sluji unui scop",
+      "Familia extinsă influențează viața",
+      "Înșelăciunea se întoarce asupra celui care o practică",
+      "Dumnezeu vede persoana neiubită",
+      "Favoritismul produce durere",
+      "Familia are nevoie de dreptate și grijă"
+    ],
+    "application": "Arată dragostea prin consecvență și fapte. Fii atent la felul în care relațiile și angajamentele tale influențează viitorul. Nu repeta răul pe care l-ai suferit. Acordă fiecărui membru al familiei demnitate și atenție, fără comparații nedrepte.",
+    "key_verses": [
+      "Geneza 29:10-11",
+      "Geneza 29:18",
+      "Geneza 29:20",
+      "Geneza 29:25",
+      "Geneza 29:31",
+      "Geneza 29:35"
+    ],
+    "questions": [
+      "Cum arăt dragoste prin fapte?",
+      "Ce angajament trebuie să împlinesc cu răbdare?",
+      "Pe cine am făcut să se simtă mai puțin iubit?",
+      "Cum pot opri un tipar de favoritism?"
+    ],
+    "prayer": "Doamne, învață-mă să iubesc cu răbdare și să-mi împlinesc angajamentele cu credincioșie. Amin. Doamne, vindecă relațiile în care există respingere și favoritism. Ajută-mă să iubesc drept și să nu întorc răul cu rău. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 30,
+    "title": "Copiii lui Iacov și rivalitatea dintre soții și Iacov își înmulțește turmele",
+    "introduction": "Lea și Rahela se luptă pentru afecțiune și copii. Prin soțiile și roabele lor, Iacov ajunge să aibă mai mulți fii și o fiică. Iacov și Laban negociază plata muncii. Printr-un aranjament privind animalele, Iacov ajunge să aibă turme numeroase și prosperă.",
+    "historical_context": "Numele copiilor exprimă durerea, speranța și rivalitatea din familie. Textul nu idealizează această structură, ci arată consecințele competiției și dorinței de validare. Capitolul descrie tensiuni economice și strategii pastorale într-o familie în care încrederea este fragilă. Iacov recunoaște mai târziu că Dumnezeu a văzut nedreptatea și i-a purtat de grijă.",
+    "explanation": [
+      {
+        "reference": "Geneza 30",
+        "text": "Numele copiilor exprimă durerea, speranța și rivalitatea din familie. Textul nu idealizează această structură, ci arată consecințele competiției și dorinței de validare. Capitolul descrie tensiuni economice și strategii pastorale într-o familie în care încrederea este fragilă. Iacov recunoaște mai târziu că Dumnezeu a văzut nedreptatea și i-a purtat de grijă."
+      }
+    ],
+    "themes": [
+      "Dumnezeu vede durerea familiei",
+      "Comparația aduce rivalitate",
+      "Copiii nu trebuie transformați în competiție",
+      "Identitatea nu depinde de aprobarea oamenilor",
+      "Dumnezeu vede nedreptatea",
+      "Munca și răsplata trebuie să fie corecte",
+      "Prosperitatea nu trebuie să nască mândrie",
+      "Înțelepciunea cere discernământ"
+    ],
+    "application": "Nu-ți măsura valoarea prin comparație cu alții. Oferă copiilor și celor apropiați iubire fără condiții și fără competiție. Caută corectitudine în muncă și plată. Recunoaște ajutorul lui Dumnezeu și nu transforma prosperitatea într-un motiv de aroganță.",
+    "key_verses": [
+      "Geneza 30:1-2",
+      "Geneza 30:22",
+      "Geneza 30:24",
+      "Geneza 30:27",
+      "Geneza 30:30",
+      "Geneza 30:43"
+    ],
+    "questions": [
+      "În ce relație mă compar cu altcineva?",
+      "Cum pot oferi acceptare fără favoritism?",
+      "Sunt corect în felul în care muncesc și plătesc?",
+      "Cum recunosc ajutorul lui Dumnezeu în reușitele mele?"
+    ],
+    "prayer": "Doamne, vindecă nesiguranța și rivalitatea din inima mea. Ajută-mă să ofer iubire sinceră și să mă încred în Tine. Amin. Doamne, ajută-mă să muncesc cinstit și să recunosc că orice bine vine sub purtarea Ta de grijă. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 31,
+    "title": "Iacov pleacă de la Laban și Iacov și Laban încheie un legământ",
+    "introduction": "Dumnezeu îi spune lui Iacov să se întoarcă în țara părinților. Iacov pleacă împreună cu familia și turmele, iar Laban îl urmărește. Laban îl ajunge pe Iacov, îl confruntă, iar cei doi își prezintă nemulțumirile. În cele din urmă ridică un stâlp de hotar și încheie un legământ de neagresiune.",
+    "historical_context": "După ani de muncă și conflicte, Iacov își amintește de făgăduința de la Betel. Rahela ia idolii casei, fapt care arată că familia nu este încă eliberată de toate influențele vechi. Confruntarea scoate la iveală ani de neîncredere și nedreptate. Legământul stabilește limite și permite despărțirea fără răzbunare. Dumnezeu este invocat ca martor al înțelegerii.",
+    "explanation": [
+      {
+        "reference": "Geneza 31",
+        "text": "După ani de muncă și conflicte, Iacov își amintește de făgăduința de la Betel. Rahela ia idolii casei, fapt care arată că familia nu este încă eliberată de toate influențele vechi. Confruntarea scoate la iveală ani de neîncredere și nedreptate. Legământul stabilește limite și permite despărțirea fără răzbunare. Dumnezeu este invocat ca martor al înțelegerii."
+      }
+    ],
+    "themes": [
+      "Dumnezeu cheamă la schimbare",
+      "Plecarea cere curaj",
+      "Familia are nevoie de adevăr",
+      "Trecutul poate păstra atașamente nesănătoase",
+      "Conflictele trebuie discutate",
+      "Limitele pot proteja pacea",
+      "Iertarea nu exclude claritatea",
+      "Dumnezeu este martorul faptelor"
+    ],
+    "application": "Când este timpul să schimbi direcția, acționează cu înțelepciune și transparență. Nu lua cu tine obiceiurile care te țin legat de trecut. Clarifică neînțelegerile și stabilește limite sănătoase. Nu confunda pacea cu ascunderea problemelor nerezolvate.",
+    "key_verses": [
+      "Geneza 31:3",
+      "Geneza 31:13",
+      "Geneza 31:42",
+      "Geneza 31:36",
+      "Geneza 31:44",
+      "Geneza 31:49"
+    ],
+    "questions": [
+      "Ce schimbare bună amân?",
+      "Ce atașament vechi trebuie să las în urmă?",
+      "Ce conversație dificilă trebuie purtată?",
+      "Ce limită sănătoasă ar proteja pacea?"
+    ],
+    "prayer": "Doamne, călăuzește-mă în schimbări și dă-mi curaj să urmez chemarea Ta. Curăță-mi viața de lucrurile care mă țin legat de trecut. Amin. Doamne, dă-mi curaj să vorbesc adevărul fără ură și înțelepciune să stabilesc limite care protejează pacea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 32,
+    "title": "Iacov se pregătește să-l întâlnească pe Esau și Iacov se luptă cu Dumnezeu",
+    "introduction": "Iacov află că Esau vine în întâmpinarea lui cu patru sute de oameni. Îi este teamă, se roagă și pregătește daruri pentru fratele său. În noaptea dinaintea întâlnirii cu Esau, Iacov rămâne singur și se luptă cu un om până în zori. Primește numele Israel și pleacă șchiopătând.",
+    "historical_context": "Iacov recunoaște că nu este vrednic de toate îndurările primite și Îi amintește lui Dumnezeu promisiunea. El ia măsuri practice, împărțind tabăra și trimițând daruri, dar își pune speranța în Dumnezeu. Lupta este o întâlnire misterioasă în care Iacov cere binecuvântare. Numele nou marchează o identitate schimbată, iar rana îi amintește că binecuvântarea nu vine din controlul propriu, ci din întâlnirea cu Dumnezeu.",
+    "explanation": [
+      {
+        "reference": "Geneza 32",
+        "text": "Iacov recunoaște că nu este vrednic de toate îndurările primite și Îi amintește lui Dumnezeu promisiunea. El ia măsuri practice, împărțind tabăra și trimițând daruri, dar își pune speranța în Dumnezeu. Lupta este o întâlnire misterioasă în care Iacov cere binecuvântare. Numele nou marchează o identitate schimbată, iar rana îi amintește că binecuvântarea nu vine din controlul propriu, ci din întâlnirea cu Dumnezeu."
+      }
+    ],
+    "themes": [
+      "Frica poate fi adusă în rugăciune",
+      "Smerenia recunoaște harul",
+      "Credința și prudența merg împreună",
+      "Împăcarea cere pregătire",
+      "Dumnezeu schimbă identitatea",
+      "Perseverența în rugăciune",
+      "Binecuvântarea vine prin dependență",
+      "Întâlnirea cu Dumnezeu ne transformă"
+    ],
+    "application": "Când te temi de o confruntare, roagă-te și pregătește-te responsabil. Recunoaște-ți partea de vină și caută împăcarea. Nu te baza doar pe istețimea ta. Caută-L pe Dumnezeu cu perseverență și lasă-L să-ți schimbe caracterul.",
+    "key_verses": [
+      "Geneza 32:7-8",
+      "Geneza 32:10",
+      "Geneza 32:11",
+      "Geneza 32:26",
+      "Geneza 32:28",
+      "Geneza 32:30"
+    ],
+    "questions": [
+      "Cu cine trebuie să caut împăcare?",
+      "Cum pot combina rugăciunea cu pașii practici?",
+      "Ce parte a caracterului meu trebuie schimbată?",
+      "În ce domeniu trebuie să depind mai mult de Dumnezeu?"
+    ],
+    "prayer": "Doamne, când mă tem, ajută-mă să mă rog și să acționez cu înțelepciune. Pregătește-mi inima pentru împăcare. Amin. Doamne, schimbă-mi inima și învață-mă să depind de Tine. Binecuvântează-mă nu doar cu reușită, ci și cu un caracter nou. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 33,
+    "title": "Iacov și Esau se împacă",
+    "introduction": "Iacov îl întâlnește pe Esau, se pleacă înaintea lui și îi oferă daruri. Esau aleargă să-l îmbrățișeze, iar frații se împacă.",
+    "historical_context": "Teama lui Iacov se transformă în ușurare. Îmbrățișarea lui Esau arată posibilitatea restaurării după ani de conflict. Cei doi aleg apoi drumuri separate, păstrând pacea.",
+    "explanation": [
+      {
+        "reference": "Geneza 33",
+        "text": "Teama lui Iacov se transformă în ușurare. Îmbrățișarea lui Esau arată posibilitatea restaurării după ani de conflict. Cei doi aleg apoi drumuri separate, păstrând pacea."
+      }
+    ],
+    "themes": [
+      "Iertarea poate vindeca trecutul",
+      "Smerenia deschide calea împăcării",
+      "Darurile pot exprima respect",
+      "Pacea nu cere neapărat aceeași direcție"
+    ],
+    "application": "Fă primul pas spre împăcare când este posibil și sigur. Nu presupune că relația trebuie să revină exact la forma de dinainte pentru ca pacea să existe.",
+    "key_verses": [
+      "Geneza 33:3-4",
+      "Geneza 33:10",
+      "Geneza 33:11"
+    ],
+    "questions": [
+      "Ce pas de împăcare pot face?",
+      "Cum pot respecta limitele unei relații restaurate?"
+    ],
+    "prayer": "Doamne, dă-mi smerenie să caut împăcarea și o inimă gata să ierte. Vindecă relațiile rănite din viața mea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 34,
+    "title": "Dina și răzbunarea fraților",
+    "introduction": "Dina este abuzată de Sihem. Hamor propune o alianță, dar Simeon și Levi folosesc înșelăciunea și ucid bărbații cetății, stârnind teama lui Iacov.",
+    "historical_context": "Capitolul prezintă o faptă gravă împotriva Dinei și o reacție violentă care extinde nedreptatea. Durerea nu justifică răzbunarea colectivă și manipularea. Familia rămâne cu urmări și pericol.",
+    "explanation": [
+      {
+        "reference": "Geneza 34",
+        "text": "Capitolul prezintă o faptă gravă împotriva Dinei și o reacție violentă care extinde nedreptatea. Durerea nu justifică răzbunarea colectivă și manipularea. Familia rămâne cu urmări și pericol."
+      }
+    ],
+    "themes": [
+      "Abuzul trebuie condamnat",
+      "Victimele au nevoie de protecție",
+      "Răzbunarea amplifică răul",
+      "Mânia trebuie condusă de dreptate"
+    ],
+    "application": "Protejează persoanele vulnerabile și caută dreptate prin mijloace drepte. Nu folosi suferința ca justificare pentru violență sau răzbunare.",
+    "key_verses": [
+      "Geneza 34:2",
+      "Geneza 34:7",
+      "Geneza 34:25-26"
+    ],
+    "questions": [
+      "Cum pot apăra o persoană vulnerabilă?",
+      "Cum deosebesc dreptatea de răzbunare?"
+    ],
+    "prayer": "Doamne, fii aproape de cei răniți și dă-mi curaj să apăr dreptatea fără să răspândesc violența. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 35,
+    "title": "Iacov se întoarce la Betel",
+    "introduction": "Dumnezeu îi poruncește lui Iacov să se întoarcă la Betel. Familia îndepărtează idolii, ridică un altar, iar Dumnezeu îi reafirmă numele Israel și promisiunea.",
+    "historical_context": "Întoarcerea la Betel este un moment de curățire și reînnoire a închinării. Moartea Deborei și a Rahelei amintește că drumul promisiunii trece și prin pierderi.",
+    "explanation": [
+      {
+        "reference": "Geneza 35",
+        "text": "Întoarcerea la Betel este un moment de curățire și reînnoire a închinării. Moartea Deborei și a Rahelei amintește că drumul promisiunii trece și prin pierderi."
+      }
+    ],
+    "themes": [
+      "Întoarcerea la Dumnezeu cere curățire",
+      "Închinarea trebuie reînnoită",
+      "Dumnezeu reafirmă promisiunea",
+      "Credința continuă în mijlocul pierderii"
+    ],
+    "application": "Îndepărtează lucrurile care concurează cu Dumnezeu în viața ta. Reînnoiește-ți închinarea și încrederea în promisiunile Lui.",
+    "key_verses": [
+      "Geneza 35:1",
+      "Geneza 35:2-3",
+      "Geneza 35:10-12"
+    ],
+    "questions": [
+      "Ce idol modern trebuie îndepărtat din viața mea?",
+      "Cum pot reînnoi timpul meu cu Dumnezeu?"
+    ],
+    "prayer": "Doamne, cheamă-mă mereu înapoi la Tine. Curăță-mi casa și inima și ajută-mă să-Ți rămân credincios. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 36,
+    "title": "Urmașii lui Esau",
+    "introduction": "Capitolul prezintă familiile, căpeteniile și regii care descind din Esau, stabilite în ținutul Seir.",
+    "historical_context": "Genealogia arată că Esau devine un popor cu structură și conducători. Dumnezeu continuă să lucreze în istoria mai multor familii, nu doar în linia lui Iacov.",
+    "explanation": [
+      {
+        "reference": "Geneza 36",
+        "text": "Genealogia arată că Esau devine un popor cu structură și conducători. Dumnezeu continuă să lucreze în istoria mai multor familii, nu doar în linia lui Iacov."
+      }
+    ],
+    "themes": [
+      "Dumnezeu este suveran peste popoare",
+      "Familiile au istorii complexe",
+      "Promisiunile se desfășoară în timp",
+      "Genealogiile păstrează memoria"
+    ],
+    "application": "Respectă istoria și demnitatea altor familii și popoare. Nu presupune că lucrarea lui Dumnezeu se limitează la cercul tău.",
+    "key_verses": [
+      "Geneza 36:1",
+      "Geneza 36:8",
+      "Geneza 36:31"
+    ],
+    "questions": [
+      "Cum pot respecta mai bine istoria altora?",
+      "Ce învăț despre lucrarea lui Dumnezeu în generații?"
+    ],
+    "prayer": "Doamne, Tu ești Stăpân peste toate popoarele. Ajută-mă să privesc oamenii cu respect și să-mi cunosc locul în planul Tău. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 37,
+    "title": "Iosif visează și este urât de frați și Iosif este vândut în Egipt",
+    "introduction": "Iosif, fiul iubit al lui Iacov, primește vise despre viitor. Frații îl urăsc, iar tatăl său îi oferă o haină specială. Frații lui Iosif complotează împotriva lui, îl aruncă într-o groapă și îl vând unor negustori. Iacov este făcut să creadă că fiul său a murit.",
+    "historical_context": "Favoritismul lui Iacov și visele lui Iosif intensifică rivalitatea. Capitolul pregătește coborârea lui Iosif în Egipt și arată cum gelozia poate crește într-o familie. Frații aleg trădarea și apoi ascund adevărul printr-o minciună. Iosif ajunge în Egipt, iar suferința lui devine parte dintr-o istorie pe care Dumnezeu o va folosi pentru salvarea multora.",
+    "explanation": [
+      {
+        "reference": "Geneza 37",
+        "text": "Favoritismul lui Iacov și visele lui Iosif intensifică rivalitatea. Capitolul pregătește coborârea lui Iosif în Egipt și arată cum gelozia poate crește într-o familie. Frații aleg trădarea și apoi ascund adevărul printr-o minciună. Iosif ajunge în Egipt, iar suferința lui devine parte dintr-o istorie pe care Dumnezeu o va folosi pentru salvarea multora."
+      }
+    ],
+    "themes": [
+      "Favoritismul rănește",
+      "Gelozia distruge relații",
+      "Dumnezeu poate lucra prin evenimente neașteptate",
+      "Visele cer discernământ și smerenie",
+      "Ura poate duce la cruzime",
+      "Minciuna adâncește răul",
+      "Suferința nu anulează planul lui Dumnezeu",
+      "Faptele ascunse rănesc familiile"
+    ],
+    "application": "Evită favoritismul și comparațiile între copii sau apropiați. Când primești un dar sau o responsabilitate, folosește-o cu smerenie. Refuză răzbunarea și minciuna chiar când ești rănit. Caută sprijin și păstrează speranța că Dumnezeu poate lucra și în situații nedrepte.",
+    "key_verses": [
+      "Geneza 37:3-4",
+      "Geneza 37:5",
+      "Geneza 37:8",
+      "Geneza 37:20",
+      "Geneza 37:28",
+      "Geneza 37:34-35"
+    ],
+    "questions": [
+      "Pe cine tratez diferit fără dreptate?",
+      "Cum pot răspunde cu smerenie când primesc apreciere?",
+      "Cum reacționez când sunt nedreptățit?",
+      "Ce adevăr trebuie spus în locul unei ascunderi?"
+    ],
+    "prayer": "Doamne, vindecă gelozia și favoritismul din familii. Ajută-mă să fiu smerit și să-i tratez pe toți cu dragoste. Amin. Doamne, fii aproape de cei trădați și nedreptățiți. Păzește-mi inima de ură și ajută-mă să mă încred în Tine. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 38,
+    "title": "Iuda și Tamar",
+    "introduction": "Iuda se îndepărtează de frații săi. După moartea fiilor lui, Tamar recurge la un plan pentru a obține dreptatea care i se refuza, iar Iuda își recunoaște vina.",
+    "historical_context": "Capitolul întrerupe povestea lui Iosif pentru a arăta problemele morale din familia lui Iuda. Tamar este vulnerabilă într-un sistem familial nedrept, iar mărturisirea lui Iuda marchează un moment de asumare.",
+    "explanation": [
+      {
+        "reference": "Geneza 38",
+        "text": "Capitolul întrerupe povestea lui Iosif pentru a arăta problemele morale din familia lui Iuda. Tamar este vulnerabilă într-un sistem familial nedrept, iar mărturisirea lui Iuda marchează un moment de asumare."
+      }
+    ],
+    "themes": [
+      "Dreptatea trebuie oferită celor vulnerabili",
+      "Responsabilitatea familială contează",
+      "Mărturisirea poate începe schimbarea",
+      "Dumnezeu lucrează prin istorii complicate"
+    ],
+    "application": "Nu profita de poziția de putere și nu refuza responsabilitatea față de cei vulnerabili. Recunoaște-ți vina când adevărul iese la iveală.",
+    "key_verses": [
+      "Geneza 38:14",
+      "Geneza 38:24-26",
+      "Geneza 38:29-30"
+    ],
+    "questions": [
+      "Unde am refuzat o responsabilitate?",
+      "Pot recunoaște sincer când altcineva are dreptate?"
+    ],
+    "prayer": "Doamne, ajută-mă să fiu drept cu cei vulnerabili și sincer când greșesc. Dă-mi curaj să-mi asum responsabilitatea. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 39,
+    "title": "Iosif în casa lui Potifar",
+    "introduction": "Iosif ajunge slujitor în casa lui Potifar. Dumnezeu este cu el și îi dă succes, dar soția stăpânului încearcă să-l seducă, iar Iosif refuză și este acuzat pe nedrept.",
+    "historical_context": "Integritatea lui Iosif rămâne constantă atât în prosperitate, cât și în nedreptate. Refuzul lui se bazează pe loialitate față de stăpân și, mai ales, față de Dumnezeu. Minciuna îl trimite în închisoare.",
+    "explanation": [
+      {
+        "reference": "Geneza 39",
+        "text": "Integritatea lui Iosif rămâne constantă atât în prosperitate, cât și în nedreptate. Refuzul lui se bazează pe loialitate față de stăpân și, mai ales, față de Dumnezeu. Minciuna îl trimite în închisoare."
+      }
+    ],
+    "themes": [
+      "Dumnezeu este prezent în orice loc",
+      "Integritatea contează în ascuns",
+      "Ispita poate cere o fugă hotărâtă",
+      "A face binele nu garantează rezultate imediate"
+    ],
+    "application": "Păstrează integritatea chiar când nimeni nu te vede. Îndepărtează-te hotărât de situațiile care te pot duce la compromis.",
+    "key_verses": [
+      "Geneza 39:2-3",
+      "Geneza 39:9",
+      "Geneza 39:21"
+    ],
+    "questions": [
+      "Ce limită trebuie să stabilesc pentru a evita ispita?",
+      "Cum rămân credincios când sunt tratat nedrept?"
+    ],
+    "prayer": "Doamne, fii cu mine în orice loc. Dă-mi curaj să aleg integritatea și răbdare când binele meu nu este recunoscut. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 40,
+    "title": "Iosif interpretează visele în închisoare",
+    "introduction": "În închisoare, Iosif ajunge să slujească doi slujbași ai lui Faraon. Le interpretează visele, iar evenimentele se împlinesc, însă paharnicul uită de el.",
+    "historical_context": "Iosif observă tristețea celor doi și îi ascultă. El atribuie interpretarea lui Dumnezeu, nu propriei priceperi. Deși promisiunea eliberării pare aproape, uitarea paharnicului prelungește așteptarea.",
+    "explanation": [
+      {
+        "reference": "Geneza 40",
+        "text": "Iosif observă tristețea celor doi și îi ascultă. El atribuie interpretarea lui Dumnezeu, nu propriei priceperi. Deși promisiunea eliberării pare aproape, uitarea paharnicului prelungește așteptarea."
+      }
+    ],
+    "themes": [
+      "Darurile trebuie folosite pentru a-i sluji pe alții",
+      "Dumnezeu este sursa înțelepciunii",
+      "Compasiunea observă suferința",
+      "Așteptarea poate fi lungă"
+    ],
+    "application": "Folosește-ți darurile pentru a-i ajuta pe cei din jur. Nu renunța la credincioșie când oamenii uită binele făcut.",
+    "key_verses": [
+      "Geneza 40:7-8",
+      "Geneza 40:14",
+      "Geneza 40:23"
+    ],
+    "questions": [
+      "Pe cine pot asculta și încuraja?",
+      "Cum rămân credincios când ajutorul meu nu este răsplătit?"
+    ],
+    "prayer": "Doamne, folosește darurile mele pentru binele altora. Dă-mi răbdare când sunt uitat și încredere în timpul Tău. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 41,
+    "title": "Iosif ajunge înaintea lui Faraon",
+    "introduction": "Faraon visează despre vaci și spice, iar paharnicul își amintește de Iosif. Iosif interpretează visele ca anunț al a șapte ani de belșug urmați de șapte ani de foamete.",
+    "historical_context": "Iosif Îi atribuie lui Dumnezeu răspunsul și oferă un plan practic de administrare. Faraon recunoaște în el înțelepciune și îl ridică într-o poziție de conducere.",
+    "explanation": [
+      {
+        "reference": "Geneza 41",
+        "text": "Iosif Îi atribuie lui Dumnezeu răspunsul și oferă un plan practic de administrare. Faraon recunoaște în el înțelepciune și îl ridică într-o poziție de conducere."
+      }
+    ],
+    "themes": [
+      "Dumnezeu dă înțelepciune",
+      "Smerenia însoțește darurile",
+      "Planificarea previne criza",
+      "Responsabilitatea trebuie folosită spre binele comun"
+    ],
+    "application": "Cere înțelepciune și pregătește-te pentru perioade dificile. Când primești o poziție de influență, folosește-o pentru binele tuturor.",
+    "key_verses": [
+      "Geneza 41:16",
+      "Geneza 41:29-30",
+      "Geneza 41:38-40"
+    ],
+    "questions": [
+      "Cum mă pot pregăti înțelept pentru viitor?",
+      "Cum folosesc responsabilitatea pe care o am?"
+    ],
+    "prayer": "Doamne, dă-mi înțelepciune și smerenie. Ajută-mă să folosesc orice responsabilitate pentru a-i proteja și sluji pe ceilalți. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 42,
+    "title": "Foametea și prima călătorie a fraților",
+    "introduction": "Foametea ajunge în Canaan, iar frații lui Iosif vin în Egipt să cumpere grâne. Iosif îi recunoaște, dar ei nu îl recunosc.",
+    "historical_context": "Iosif îi acuză de spionaj și îi pune la încercare, păstrându-l pe Simeon ca garanție. Frații își amintesc de vina față de Iosif și încep să vadă legătura dintre faptele lor și necazul prezent.",
+    "explanation": [
+      {
+        "reference": "Geneza 42",
+        "text": "Iosif îi acuză de spionaj și îi pune la încercare, păstrându-l pe Simeon ca garanție. Frații își amintesc de vina față de Iosif și încep să vadă legătura dintre faptele lor și necazul prezent."
+      }
+    ],
+    "themes": [
+      "Trecutul nerezolvat revine",
+      "Conștiința poate trezi pocăința",
+      "Dumnezeu poartă de grijă în criză",
+      "Responsabilitatea cere adevăr"
+    ],
+    "application": "Nu îngropa vina; confrunt-o și caută îndreptarea. În criză, acționează cu responsabilitate față de familie.",
+    "key_verses": [
+      "Geneza 42:6",
+      "Geneza 42:21",
+      "Geneza 42:24"
+    ],
+    "questions": [
+      "Ce faptă trecută trebuie să repar?",
+      "Cum pot proteja familia în perioade de lipsuri?"
+    ],
+    "prayer": "Doamne, arată-mi ce trebuie îndreptat și dă-mi curaj să-mi asum trecutul. Poartă de grijă familiei mele în vremuri grele. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 43,
+    "title": "Frații se întorc cu Beniamin",
+    "introduction": "După ce grânele se termină, Iacov acceptă cu greu ca Beniamin să meargă în Egipt. Iuda garantează pentru el, iar frații se întorc la Iosif.",
+    "historical_context": "Iuda își asumă responsabilitatea pentru fratele mai mic, spre deosebire de trecut. Iosif îi primește, le oferă hrană și observă relația lor cu Beniamin.",
+    "explanation": [
+      {
+        "reference": "Geneza 43",
+        "text": "Iuda își asumă responsabilitatea pentru fratele mai mic, spre deosebire de trecut. Iosif îi primește, le oferă hrană și observă relația lor cu Beniamin."
+      }
+    ],
+    "themes": [
+      "Responsabilitatea poate arăta schimbarea",
+      "Familia are nevoie de încredere",
+      "Promisiunile trebuie respectate",
+      "Dumnezeu poartă de grijă"
+    ],
+    "application": "Dovedește schimbarea prin asumarea responsabilității. Nu cere încredere doar prin cuvinte; arată prin fapte că ești demn de ea.",
+    "key_verses": [
+      "Geneza 43:8-9",
+      "Geneza 43:14",
+      "Geneza 43:29-30"
+    ],
+    "questions": [
+      "Ce responsabilitate trebuie să-mi asum?",
+      "Cum pot reconstrui încrederea prin fapte?"
+    ],
+    "prayer": "Doamne, fă-mă responsabil și statornic. Ajută-mă să reconstruiesc încrederea în relațiile mele. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 44,
+    "title": "Iosif îi pune din nou la încercare și Iuda mijlocește pentru Beniamin",
+    "introduction": "Iosif îi invită pe frați la masă, apoi poruncește ca paharul său să fie pus în sacul lui Beniamin. Frații sunt opriți pe drum și se întorc. Iuda îi povestește lui Iosif durerea tatălui lor și se oferă să rămână el rob în locul lui Beniamin.",
+    "historical_context": "Încercarea verifică dacă frații îl vor abandona pe Beniamin așa cum l-au abandonat cândva pe Iosif. Ei nu fug, ci se întorc împreună, pregătind mărturisirea lui Iuda. Discursul lui Iuda arată o transformare profundă: cel care participase la vânzarea lui Iosif este acum gata să se sacrifice pentru fratele său. El înțelege suferința tatălui și își asumă consecințele.",
+    "explanation": [
+      {
+        "reference": "Geneza 44",
+        "text": "Încercarea verifică dacă frații îl vor abandona pe Beniamin așa cum l-au abandonat cândva pe Iosif. Ei nu fug, ci se întorc împreună, pregătind mărturisirea lui Iuda. Discursul lui Iuda arată o transformare profundă: cel care participase la vânzarea lui Iosif este acum gata să se sacrifice pentru fratele său. El înțelege suferința tatălui și își asumă consecințele."
+      }
+    ],
+    "themes": [
+      "Schimbarea se vede în criză",
+      "Solidaritatea înlocuiește trădarea",
+      "Dumnezeu poate scoate la lumină caracterul",
+      "Responsabilitatea față de familie este importantă",
+      "Pocăința schimbă comportamentul",
+      "Dragostea se sacrifică",
+      "Responsabilitatea înseamnă să porți povara altuia",
+      "Compasiunea vindecă familia"
+    ],
+    "application": "Când cineva apropiat este în pericol, nu-l abandona pentru a te salva pe tine. Lasă încercările să-ți arate unde mai ai nevoie de schimbare. Arată schimbarea prin sacrificiu și grijă reală. Fii gata să porți o parte din povara celor pe care i-ai rănit.",
+    "key_verses": [
+      "Geneza 44:1-2",
+      "Geneza 44:13",
+      "Geneza 44:16",
+      "Geneza 44:18",
+      "Geneza 44:30-31",
+      "Geneza 44:33"
+    ],
+    "questions": [
+      "Cum reacționez când cineva drag greșește?",
+      "În ce domeniu trebuie să arăt solidaritate?",
+      "Pentru cine pot interveni cu sacrificiu?",
+      "Cum pot demonstra că m-am schimbat?"
+    ],
+    "prayer": "Doamne, formează în mine loialitate și curaj. Ajută-mă să nu abandonez oamenii atunci când le este greu. Amin. Doamne, dă-mi o inimă gata să slujească și să repare răul făcut. Învață-mă să iubesc prin fapte, nu doar prin vorbe. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 45,
+    "title": "Iosif se face cunoscut fraților și Iacov află că Iosif trăiește",
+    "introduction": "Iosif nu-și mai poate ascunde emoția și le spune fraților cine este. El îi încurajează să nu se consume de vină, deoarece Dumnezeu a folosit evenimentele pentru a păstra viața. Frații se întorc în Canaan cu vestea că Iosif este viu și conduce Egiptul. Iacov își recapătă speranța și pornește spre Egipt.",
+    "historical_context": "Iosif nu neagă răul fraților, dar îl vede în lumina providenței lui Dumnezeu. El oferă iertare, protecție și invitația de a aduce familia în Egipt. Vestea pare greu de crezut până când Iacov vede carele trimise de Iosif. Dumnezeu îi vorbește lui Iacov la Beer-Șeba și îi promite că va coborî cu el și îl va aduce înapoi.",
+    "explanation": [
+      {
+        "reference": "Geneza 45",
+        "text": "Iosif nu neagă răul fraților, dar îl vede în lumina providenței lui Dumnezeu. El oferă iertare, protecție și invitația de a aduce familia în Egipt. Vestea pare greu de crezut până când Iacov vede carele trimise de Iosif. Dumnezeu îi vorbește lui Iacov la Beer-Șeba și îi promite că va coborî cu el și îl va aduce înapoi."
+      }
+    ],
+    "themes": [
+      "Iertarea poate începe vindecarea",
+      "Dumnezeu poate întoarce răul spre bine",
+      "Adevărul trebuie recunoscut",
+      "Providența nu scuză păcatul",
+      "Speranța poate renaște",
+      "Vestea bună schimbă durerea",
+      "Dumnezeu însoțește schimbările",
+      "Familia poate fi restaurată"
+    ],
+    "application": "Nu numi răul bine, dar nu lăsa răul primit să-ți conducă întreaga viață. Caută iertarea și lasă loc lucrării lui Dumnezeu. Nu declara imposibilă restaurarea doar pentru că ai așteptat mult. Caută confirmarea adevărului și încredințează-I lui Dumnezeu schimbările mari.",
+    "key_verses": [
+      "Geneza 45:4-5",
+      "Geneza 45:7-8",
+      "Geneza 45:15",
+      "Geneza 45:26-28",
+      "Geneza 46:3-4",
+      "Geneza 46:29-30"
+    ],
+    "questions": [
+      "Ce rană trebuie să aduc înaintea lui Dumnezeu?",
+      "Cum pot ierta fără să neg adevărul?",
+      "Ce veste bună mi-ar putea reda speranța?",
+      "Ce schimbare trebuie să o încredințez lui Dumnezeu?"
+    ],
+    "prayer": "Doamne, ajută-mă să iert și să văd cum poți lucra chiar și prin situații dureroase. Vindecă-mi inima și relațiile. Amin. Doamne, reînnoiește speranța în inimile descurajate. Însoțește-ne în schimbări și ține familia noastră în grija Ta. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 46,
+    "title": "Familia lui Iacov ajunge în Egipt",
+    "introduction": "Iacov și întreaga sa familie coboară în Egipt. Textul enumeră urmașii care au venit și descrie întâlnirea emoționantă dintre Iacov și Iosif.",
+    "historical_context": "Lista numelor arată continuitatea familiei legământului. Iosif pregătește întâlnirea cu Faraon, iar familia primește ținutul Gosen pentru a locui acolo.",
+    "explanation": [
+      {
+        "reference": "Geneza 46",
+        "text": "Lista numelor arată continuitatea familiei legământului. Iosif pregătește întâlnirea cu Faraon, iar familia primește ținutul Gosen pentru a locui acolo."
+      }
+    ],
+    "themes": [
+      "Dumnezeu păstrează familia legământului",
+      "Reîntâlnirea poate vindeca durerea",
+      "Numele și generațiile contează",
+      "Providența conduce mutările și schimbările"
+    ],
+    "application": "Prețuiește legăturile de familie și păstrează vie memoria generațiilor. În schimbări, caută să protejezi unitatea și credința familiei.",
+    "key_verses": [
+      "Geneza 46:3-4",
+      "Geneza 46:27",
+      "Geneza 46:29-30"
+    ],
+    "questions": [
+      "Cum pot întări unitatea familiei?",
+      "Ce poveste de credință trebuie transmisă generației următoare?"
+    ],
+    "prayer": "Doamne, păzește familiile și unește generațiile în dragoste și credință. Ajută-ne să recunoaștem purtarea Ta de grijă. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 47,
+    "title": "Iacov și familia înaintea lui Faraon",
+    "introduction": "Iosif îl prezintă pe Iacov înaintea lui Faraon. Iacov îl binecuvântează pe rege, iar familia primește locuință în Gosen și hrană în timpul foametei.",
+    "historical_context": "Deși Faraon este conducătorul Egiptului, Iacov apare ca purtător al binecuvântării. Iosif administrează resursele și asigură hrana familiei, iar textul menționează vârsta înaintată a lui Iacov.",
+    "explanation": [
+      {
+        "reference": "Geneza 47",
+        "text": "Deși Faraon este conducătorul Egiptului, Iacov apare ca purtător al binecuvântării. Iosif administrează resursele și asigură hrana familiei, iar textul menționează vârsta înaintată a lui Iacov."
+      }
+    ],
+    "themes": [
+      "Credința poate binecuvânta conducătorii",
+      "Dumnezeu poartă de grijă prin oameni",
+      "Administrarea înțeleaptă contează",
+      "Viața este o călătorie cu etape"
+    ],
+    "application": "Fii o binecuvântare chiar și în fața celor cu autoritate. Folosește responsabil resursele și sprijină-i pe cei aflați în nevoie.",
+    "key_verses": [
+      "Geneza 47:7",
+      "Geneza 47:9",
+      "Geneza 47:12"
+    ],
+    "questions": [
+      "Cum pot binecuvânta oamenii din jurul meu?",
+      "Cum administrez resursele pe care le am?"
+    ],
+    "prayer": "Doamne, fă-mă o binecuvântare pentru cei din jur. Dă-mi înțelepciune să administrez resursele și să-i ajut pe cei în nevoie. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 48,
+    "title": "Iacov îi binecuvântează pe fiii lui Iosif",
+    "introduction": "Iacov îi primește pe Efraim și Manase și îi binecuvântează. El își încrucișează mâinile, punând mâna dreaptă peste Efraim, cel mai tânăr.",
+    "historical_context": "Iacov amintește de întâlnirea cu Dumnezeu la Betel și transmite binecuvântarea mai departe. Alegerea lui Efraim arată că planul lui Dumnezeu nu urmează întotdeauna ordinea obișnuită a întâietății.",
+    "explanation": [
+      {
+        "reference": "Geneza 48",
+        "text": "Iacov amintește de întâlnirea cu Dumnezeu la Betel și transmite binecuvântarea mai departe. Alegerea lui Efraim arată că planul lui Dumnezeu nu urmează întotdeauna ordinea obișnuită a întâietății."
+      }
+    ],
+    "themes": [
+      "Credința se transmite generațiilor",
+      "Dumnezeu nu este limitat de convenții",
+      "Binecuvântarea este un dar",
+      "Memoria întâlnirilor cu Dumnezeu întărește credința"
+    ],
+    "application": "Roagă-te și investește în generația următoare. Nu limita lucrarea lui Dumnezeu la așteptările sau tradițiile tale.",
+    "key_verses": [
+      "Geneza 48:3-4",
+      "Geneza 48:14",
+      "Geneza 48:20"
+    ],
+    "questions": [
+      "Ce valori vreau să transmit copiilor și celor tineri?",
+      "Unde trebuie să las loc surprizelor lui Dumnezeu?"
+    ],
+    "prayer": "Doamne, binecuvântează generațiile care vin. Ajută-mă să transmit credința și să nu limitez lucrarea Ta prin prejudecăți. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 49,
+    "title": "Iacov îi binecuvântează pe fiii săi",
+    "introduction": "Iacov îi cheamă pe fiii săi și rostește cuvinte despre viitorul fiecăruia. Binecuvântările reflectă atât caracterul fiilor, cât și direcția semințiilor lor.",
+    "historical_context": "Cuvintele lui Iacov nu sunt simple urări; ele evaluează faptele și descriu consecințe. Iuda primește o promisiune de conducere, iar Iacov cere să fie îngropat în peștera familiei din Canaan.",
+    "explanation": [
+      {
+        "reference": "Geneza 49",
+        "text": "Cuvintele lui Iacov nu sunt simple urări; ele evaluează faptele și descriu consecințe. Iuda primește o promisiune de conducere, iar Iacov cere să fie îngropat în peștera familiei din Canaan."
+      }
+    ],
+    "themes": [
+      "Caracterul are consecințe",
+      "Cuvintele pot marca generațiile",
+      "Dumnezeu conduce viitorul poporului",
+      "Speranța rămâne legată de promisiune"
+    ],
+    "application": "Folosește cuvintele pentru a zidi, nu pentru a răni. Trăiește astăzi cu gândul la influența pe care o vei lăsa generațiilor următoare.",
+    "key_verses": [
+      "Geneza 49:1-2",
+      "Geneza 49:10",
+      "Geneza 49:29"
+    ],
+    "questions": [
+      "Ce fel de cuvinte las în urma mea?",
+      "Ce caracter vreau să transmit mai departe?"
+    ],
+    "prayer": "Doamne, pune în gura mea cuvinte care zidesc și în viața mea un caracter care binecuvântează generațiile viitoare. Amin."
+  },
+  {
+    "book": "Geneza",
+    "chapter": 50,
+    "title": "Moartea lui Iacov și iertarea fraților",
+    "introduction": "Iacov este îngropat în Canaan, conform dorinței sale. După moartea lui, frații se tem că Iosif se va răzbuna, dar el îi liniștește și le promite sprijin.",
+    "historical_context": "Iosif afirmă că nu este în locul lui Dumnezeu și recunoaște că frații au intenționat răul, dar Dumnezeu l-a întors spre bine. Cartea se încheie cu moartea lui Iosif și cu speranța întoarcerii urmașilor în țara promisă.",
+    "explanation": [
+      {
+        "reference": "Geneza 50",
+        "text": "Iosif afirmă că nu este în locul lui Dumnezeu și recunoaște că frații au intenționat răul, dar Dumnezeu l-a întors spre bine. Cartea se încheie cu moartea lui Iosif și cu speranța întoarcerii urmașilor în țara promisă."
+      }
+    ],
+    "themes": [
+      "Iertarea nu este răzbunare",
+      "Dumnezeu poate lucra spre bine",
+      "Omul nu ocupă locul lui Dumnezeu",
+      "Promisiunea continuă dincolo de o generație"
+    ],
+    "application": "Refuză răzbunarea și încredințează judecata lui Dumnezeu. Păstrează speranța promisiunilor Lui chiar când povestea ta nu este încă încheiată.",
+    "key_verses": [
+      "Geneza 50:19-20",
+      "Geneza 50:21",
+      "Geneza 50:24-25"
+    ],
+    "questions": [
+      "Ce teamă mă împiedică să iert?",
+      "Cum pot păstra speranța pentru generația următoare?"
+    ],
+    "prayer": "Doamne, ajută-mă să iert și să nu iau locul Tău ca judecător. Păstrează-mi credința vie și dă-mi speranță pentru viitor. Amin."
   }
 ]
