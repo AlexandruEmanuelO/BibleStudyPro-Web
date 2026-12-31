@@ -9,7 +9,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>BibleStudyPro</title>
-
 <style>
 :root{
  --bg:#f3f5f8;--panel:#fff;--text:#202b3b;
@@ -51,13 +50,19 @@ textarea{min-height:110px;resize:vertical}
 .commentary-section:last-child{border-bottom:0}
 .commentary-section h3{margin-bottom:7px}
 .commentary-entry{display:block;width:100%;text-align:left;margin:7px 0;background:#e9edf3;color:var(--navy)}
+.study-card{padding:14px;border:1px solid var(--border);border-radius:12px;margin:10px 0;background:var(--panel)}
+.study-section{padding:13px 0;border-bottom:1px solid var(--border);line-height:1.75;overflow-wrap:anywhere}
+.study-section:last-child{border-bottom:0}
+.study-section h3{color:var(--accent);margin-bottom:8px}
+.study-intro{background:#f5f0e6;border-left:4px solid var(--accent);padding:13px;border-radius:8px;line-height:1.7;margin:12px 0}
+.study-reference{padding:10px;background:#f3f5f8;border-radius:8px;margin:7px 0;line-height:1.6}
+.study-question{padding:10px 0;border-bottom:1px solid var(--border);line-height:1.6}
 nav{position:fixed;bottom:0;left:0;right:0;background:var(--panel);border-top:1px solid var(--border);display:flex;overflow-x:auto;justify-content:flex-start;padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:10}
 nav button{flex:0 0 68px;background:transparent;color:var(--muted);padding:6px 3px;font-size:11px}
 nav button span{display:block;font-size:19px;margin-bottom:3px}
 nav button.active{color:var(--accent);font-weight:bold}
 </style>
 </head>
-
 <body>
 <header>
  <div class="brand">
@@ -82,20 +87,21 @@ nav button.active{color:var(--accent);font-weight:bold}
   </div>
   <div class="row" style="margin-top:8px">
    <button onclick="showPage('commentary')">📜 Comentarii</button>
-   <button onclick="showPage('search')">Căutare</button>
+   <button onclick="showPage('study')">📖 Studiu pe capitole</button>
   </div>
   <div class="row" style="margin-top:8px">
+   <button onclick="showPage('search')">Căutare</button>
    <button onclick="showPage('notes')">Notițe</button>
-   <button onclick="showPage('bookmarks')">Marcaje</button>
   </div>
-  <div style="margin-top:8px">
+  <div class="row" style="margin-top:8px">
+   <button onclick="showPage('bookmarks')">Marcaje</button>
    <button onclick="showPage('settings')">⚙ Setări</button>
   </div>
  </div>
  <div class="card">
   <h3>Despre BibleStudyPro Web</h3>
   <p class="muted">Instrument pentru citirea, căutarea și aprofundarea Scripturii.</p>
-  <p class="muted">Biblie, dicționar teologic, concordanță și comentarii biblice.</p>
+  <p class="muted">Biblie, dicționar teologic, concordanță, comentarii și studii pe capitole.</p>
  </div>
 </section>
 
@@ -109,6 +115,7 @@ nav button.active{color:var(--accent);font-weight:bold}
    <select id="chapter" aria-label="Capitol"></select>
    <button class="secondary" onclick="changeChapter(1)">Următor →</button>
   </div>
+  <button class="gold" style="width:100%;margin-bottom:12px" onclick="openCurrentStudy()">📖 Studiază acest capitol</button>
   <div id="verses">Se încarcă Biblia...</div>
  </div>
 </section>
@@ -156,6 +163,19 @@ nav button.active{color:var(--accent);font-weight:bold}
  </div>
 </section>
 
+<section id="study" class="hidden">
+ <div class="card">
+  <h2>📖 Studiu biblic pe capitole</h2>
+  <p class="muted" id="studyStatus">Se încarcă studiile...</p>
+  <label>Cartea biblică</label>
+  <select id="studyBook"></select>
+  <label>Capitolul</label>
+  <select id="studyChapter"></select>
+  <button class="gold" style="width:100%" onclick="searchStudy()">Deschide studiul</button>
+  <div id="studyDetail"></div>
+ </div>
+</section>
+
 <section id="notes" class="hidden">
  <div class="card">
   <h2>📝 Notițele mele</h2>
@@ -184,7 +204,7 @@ nav button.active{color:var(--accent);font-weight:bold}
    <option value="sepia">Sepia</option>
    <option value="dark">Întunecat</option>
   </select>
-  <p class="muted">BibleStudyPro Web – versiunea 1.3</p>
+  <p class="muted">BibleStudyPro Web – versiunea 1.4</p>
  </div>
 </section>
 </main>
@@ -196,6 +216,7 @@ nav button.active{color:var(--accent);font-weight:bold}
  <button data-page="dictionary" onclick="showPage('dictionary')"><span>📚</span>Dicționar</button>
  <button data-page="concordance" onclick="showPage('concordance')"><span>🔍</span>Concordanță</button>
  <button data-page="commentary" onclick="showPage('commentary')"><span>📜</span>Comentarii</button>
+ <button data-page="study" onclick="showPage('study')"><span>📖</span>Studiu</button>
  <button data-page="notes" onclick="showPage('notes')"><span>📝</span>Notițe</button>
  <button data-page="bookmarks" onclick="showPage('bookmarks')"><span>🔖</span>Marcaje</button>
  <button data-page="settings" onclick="showPage('settings')"><span>⚙</span>Setări</button>
@@ -209,6 +230,7 @@ let currentBook="";
 let currentChapter="1";
 let dictionaryEntries=[];
 let commentaryEntries=[];
+let studyEntries=[];
 
 function readStorage(key,fallback){
  try{
@@ -216,7 +238,6 @@ function readStorage(key,fallback){
   return value===null?fallback:value;
  }catch(error){return fallback;}
 }
-
 let notes=readStorage("bsp_notes",[]);
 let bookmarks=readStorage("bsp_bookmarks",[]);
 
@@ -255,15 +276,14 @@ function showPage(id){
  const page=document.getElementById(id);
  if(!page)return;
  page.classList.remove("hidden");
-
  document.querySelectorAll("nav button").forEach(b=>{
   b.classList.toggle("active",b.dataset.page===id);
  });
-
  if(id==="notes")renderNotes();
  if(id==="bookmarks")renderBookmarks();
  if(id==="dictionary")showDictionaryList();
  if(id==="commentary")searchCommentaries();
+ if(id==="study")prepareStudySelectors();
  window.scrollTo(0,0);
 }
 
@@ -273,27 +293,18 @@ async function loadBible(){
   const response=await fetch("./RON_WP_bible.json",{cache:"no-store"});
   if(!response.ok)throw new Error("HTTP "+response.status);
   bible=await response.json();
-
-  if(!bible||typeof bible!=="object"||!Object.keys(bible).length){
+  if(!bible||typeof bible!=="object"||!Object.keys(bible).length)
    throw new Error("Fișierul Bibliei este gol sau invalid.");
-  }
-
   const select=document.getElementById("book");
   select.innerHTML="";
-
   Object.keys(bible).forEach(key=>{
    const option=document.createElement("option");
-   option.value=key;
-   option.textContent=names[key]||key;
+   option.value=key;option.textContent=names[key]||key;
    select.appendChild(option);
   });
-
   currentBook=Object.keys(bible)[0];
   select.value=currentBook;
-  select.onchange=()=>{
-   currentBook=select.value;
-   fillChapters();
-  };
+  select.onchange=()=>{currentBook=select.value;fillChapters();};
   fillChapters();
  }catch(error){
   console.error("Eroare Biblie:",error);
@@ -305,20 +316,14 @@ function fillChapters(){
  const chapters=Object.keys(bible[currentBook]||{});
  const select=document.getElementById("chapter");
  select.innerHTML="";
-
  chapters.forEach(ch=>{
   const option=document.createElement("option");
-  option.value=ch;
-  option.textContent="Capitolul "+ch;
+  option.value=ch;option.textContent="Capitolul "+ch;
   select.appendChild(option);
  });
-
  currentChapter=chapters[0]||"1";
  select.value=currentChapter;
- select.onchange=()=>{
-  currentChapter=select.value;
-  displayVerses();
- };
+ select.onchange=()=>{currentChapter=select.value;displayVerses();};
  displayVerses();
 }
 
@@ -326,32 +331,15 @@ function displayVerses(){
  const container=document.getElementById("verses");
  container.innerHTML="";
  const verses=(bible[currentBook]||{})[currentChapter]||{};
-
  Object.entries(verses).forEach(([number,text])=>{
-  const row=document.createElement("div");
-  row.className="verse";
-
-  const n=document.createElement("span");
-  n.className="verse-number";
-  n.textContent=number+".";
-
-  const t=document.createElement("span");
-  t.className="verse-text";
-  t.textContent=text;
-
-  const actions=document.createElement("span");
-  actions.className="verse-actions";
-
-  const mark=document.createElement("button");
-  mark.className="secondary";
-  mark.textContent="🔖";
+  const row=document.createElement("div");row.className="verse";
+  const n=document.createElement("span");n.className="verse-number";n.textContent=number+".";
+  const t=document.createElement("span");t.className="verse-text";t.textContent=text;
+  const actions=document.createElement("span");actions.className="verse-actions";
+  const mark=document.createElement("button");mark.className="secondary";mark.textContent="🔖";
   mark.onclick=()=>addBookmark(currentBook,currentChapter,number,text);
-
-  actions.appendChild(mark);
-  row.append(n,t,actions);
-  container.appendChild(row);
+  actions.appendChild(mark);row.append(n,t,actions);container.appendChild(row);
  });
-
  const font=localStorage.getItem("bsp_font")||"17";
  container.querySelectorAll(".verse").forEach(v=>v.style.fontSize=font+"px");
 }
@@ -367,38 +355,24 @@ function changeChapter(delta){
 
 function addBookmark(book,chapter,verse,text){
  const id=[book,chapter,verse].join("-");
- if(bookmarks.some(b=>b.id===id)){
-  alert("Versetul este deja marcat.");
-  return;
- }
+ if(bookmarks.some(b=>b.id===id)){alert("Versetul este deja marcat.");return;}
  bookmarks.push({id,book,chapter,verse,text});
  localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));
  alert("Verset salvat!");
 }
 
 function renderBookmarks(){
- const box=document.getElementById("bookmarkList");
- box.innerHTML="";
- if(!bookmarks.length){
-  box.textContent="Nu ai încă versete marcate.";
-  return;
- }
-
+ const box=document.getElementById("bookmarkList");box.innerHTML="";
+ if(!bookmarks.length){box.textContent="Nu ai încă versete marcate.";return;}
  bookmarks.forEach((b,i)=>{
-  const card=document.createElement("div");
-  card.className="result";
+  const card=document.createElement("div");card.className="result";
   const content=document.createElement("div");
   content.textContent=(names[b.book]||b.book)+" "+b.chapter+":"+b.verse+" – "+b.text;
-  const del=document.createElement("button");
-  del.className="secondary";
-  del.textContent="Șterge";
+  const del=document.createElement("button");del.className="secondary";del.textContent="Șterge";
   del.onclick=()=>{
-   bookmarks.splice(i,1);
-   localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));
-   renderBookmarks();
+   bookmarks.splice(i,1);localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));renderBookmarks();
   };
-  card.append(content,del);
-  box.appendChild(card);
+  card.append(content,del);box.appendChild(card);
  });
 }
 
@@ -406,7 +380,6 @@ function saveNote(){
  const title=document.getElementById("noteTitle").value.trim();
  const text=document.getElementById("noteText").value.trim();
  if(!title&&!text){alert("Scrie ceva mai întâi.");return;}
-
  notes.push({title,text,date:new Date().toLocaleString("ro-RO")});
  localStorage.setItem("bsp_notes",JSON.stringify(notes));
  document.getElementById("noteTitle").value="";
@@ -415,42 +388,27 @@ function saveNote(){
 }
 
 function renderNotes(){
- const box=document.getElementById("notesList");
- box.innerHTML="";
+ const box=document.getElementById("notesList");box.innerHTML="";
  if(!notes.length){box.textContent="Nu ai încă notițe.";return;}
-
  notes.forEach((n,i)=>{
-  const card=document.createElement("div");
-  card.className="card";
-  const title=document.createElement("h3");
-  title.textContent=n.title||"Notiță";
-  const body=document.createElement("p");
-  body.textContent=n.text;
-  const date=document.createElement("small");
-  date.className="muted";
-  date.textContent=n.date||"";
-  const del=document.createElement("button");
-  del.className="secondary";
-  del.textContent="Șterge";
+  const card=document.createElement("div");card.className="card";
+  const title=document.createElement("h3");title.textContent=n.title||"Notiță";
+  const body=document.createElement("p");body.textContent=n.text;
+  const date=document.createElement("small");date.className="muted";date.textContent=n.date||"";
+  const del=document.createElement("button");del.className="secondary";del.textContent="Șterge";
   del.onclick=()=>{
-   notes.splice(i,1);
-   localStorage.setItem("bsp_notes",JSON.stringify(notes));
-   renderNotes();
+   notes.splice(i,1);localStorage.setItem("bsp_notes",JSON.stringify(notes));renderNotes();
   };
-  card.append(title,body,date,del);
-  box.appendChild(card);
+  card.append(title,body,date,del);box.appendChild(card);
  });
 }
 
 function addResult(box,book,chapter,verse,text){
- const div=document.createElement("div");
- div.className="result";
+ const div=document.createElement("div");div.className="result";
  const ref=document.createElement("strong");
  ref.textContent=(names[book]||book)+" "+chapter+":"+verse+" – ";
- const content=document.createElement("span");
- content.textContent=text;
- div.append(ref,content);
- box.appendChild(div);
+ const content=document.createElement("span");content.textContent=text;
+ div.append(ref,content);box.appendChild(div);
 }
 
 function searchAll(query,box,limit){
@@ -459,8 +417,7 @@ function searchAll(query,box,limit){
   for(const [chapter,verses] of Object.entries(chapters)){
    for(const [verse,text] of Object.entries(verses)){
     if(normalize(text).includes(query)){
-     addResult(box,book,chapter,verse,text);
-     count++;
+     addResult(box,book,chapter,verse,text);count++;
      if(count>=limit)return count;
     }
    }
@@ -471,38 +428,30 @@ function searchAll(query,box,limit){
 
 function searchBible(){
  const query=normalize(document.getElementById("searchInput").value);
- const box=document.getElementById("searchResults");
- box.innerHTML="";
+ const box=document.getElementById("searchResults");box.innerHTML="";
  if(query.length<2){box.textContent="Introdu cel puțin două litere.";return;}
-
  const count=searchAll(query,box,200);
- if(!count){
-  box.textContent="Nu am găsit rezultate.";
- }else{
-  const info=document.createElement("p");
-  info.className="muted";
+ if(!count)box.textContent="Nu am găsit rezultate.";
+ else{
+  const info=document.createElement("p");info.className="muted";
   info.textContent="Rezultate afișate: "+count+(count===200?" (limită de afișare)":"");
   box.prepend(info);
  }
 }
 
-/* DICȚIONAR - ACCEPTĂ LISTĂ JSON SAU OBIECT CU entries */
+/* DICȚIONAR */
 async function loadDictionary(){
  const status=document.getElementById("dictionaryStatus");
  try{
   const response=await fetch("./dictionary.json?v=7",{cache:"no-store"});
   if(!response.ok)throw new Error("HTTP "+response.status);
   const data=await response.json();
-
   let entries=[];
   if(Array.isArray(data))entries=data;
   else if(data&&Array.isArray(data.entries))entries=data.entries;
   else throw new Error("Format JSON incorect.");
-
   dictionaryEntries=entries.filter(item=>item&&typeof item.term==="string"&&item.term.trim());
-
   if(!dictionaryEntries.length)throw new Error("Nu există termeni valizi.");
-
   dictionaryEntries.sort((a,b)=>a.term.localeCompare(b.term,"ro"));
   status.textContent="Dicționar încărcat: "+dictionaryEntries.length+" termeni.";
   showDictionaryList();
@@ -514,67 +463,40 @@ async function loadDictionary(){
 
 function dictionarySearch(){
  const query=normalize(document.getElementById("dictionaryInput").value);
- const box=document.getElementById("dictionaryResult");
- box.innerHTML="";
+ const box=document.getElementById("dictionaryResult");box.innerHTML="";
  if(!query){box.textContent="Introdu un termen.";return;}
  if(!dictionaryEntries.length){box.textContent="Dicționarul nu este încărcat.";return;}
-
  const matches=dictionaryEntries.filter(item=>
-  normalize(item.term).includes(query)||
-  normalize(item.definition).includes(query)||
+  normalize(item.term).includes(query)||normalize(item.definition).includes(query)||
   (item.hebrew&&normalize(item.hebrew).includes(query))||
   (item.greek&&normalize(item.greek).includes(query))||
   (item.strong&&normalize(item.strong).includes(query))
  );
-
  if(!matches.length){box.textContent="Nu am găsit termenul în dicționar.";return;}
-
  matches.forEach(item=>{
-  const card=document.createElement("div");
-  card.className="term";
-  const title=document.createElement("h3");
-  title.textContent=item.term;
-  const definition=document.createElement("p");
-  definition.textContent=item.definition||"Definiție indisponibilă.";
+  const card=document.createElement("div");card.className="term";
+  const title=document.createElement("h3");title.textContent=item.term;
+  const definition=document.createElement("p");definition.textContent=item.definition||"Definiție indisponibilă.";
   card.append(title,definition);
-
-  if(item.hebrew){
-   const p=document.createElement("p");
-   p.textContent="Ebraică: "+item.hebrew;
-   card.appendChild(p);
-  }
-  if(item.greek){
-   const p=document.createElement("p");
-   p.textContent="Greacă: "+item.greek;
-   card.appendChild(p);
-  }
-  if(item.strong){
-   const p=document.createElement("p");
-   p.textContent="Strong: "+item.strong;
-   card.appendChild(p);
-  }
+  if(item.hebrew){const p=document.createElement("p");p.textContent="Ebraică: "+item.hebrew;card.appendChild(p);}
+  if(item.greek){const p=document.createElement("p");p.textContent="Greacă: "+item.greek;card.appendChild(p);}
+  if(item.strong){const p=document.createElement("p");p.textContent="Strong: "+item.strong;card.appendChild(p);}
   if(Array.isArray(item.references)&&item.references.length){
-   const p=document.createElement("p");
-   p.className="muted";
-   p.textContent="Referințe biblice: "+item.references.join("; ");
-   card.appendChild(p);
+   const p=document.createElement("p");p.className="muted";
+   p.textContent="Referințe biblice: "+item.references.join("; ");card.appendChild(p);
   }
   box.appendChild(card);
  });
 }
 
 function showDictionaryList(){
- const box=document.getElementById("dictionaryList");
- box.innerHTML="";
+ const box=document.getElementById("dictionaryList");box.innerHTML="";
  dictionaryEntries.forEach(item=>{
-  const button=document.createElement("button");
-  button.className="secondary";
-  button.style.margin="4px";
-  button.textContent=item.term;
+  const button=document.createElement("button");button.className="secondary";
+  button.style.margin="4px";button.textContent=item.term;
   button.onclick=()=>{
    document.getElementById("dictionaryInput").value=item.term;
-   dictionarySearch();
-   window.scrollTo(0,0);
+   dictionarySearch();window.scrollTo(0,0);
   };
   box.appendChild(button);
  });
@@ -585,10 +507,8 @@ function searchConcordance(){
  const query=normalize(document.getElementById("concordanceInput").value);
  const box=document.getElementById("concordanceResults");
  const countBox=document.getElementById("concordanceCount");
- box.innerHTML="";
- countBox.textContent="";
+ box.innerHTML="";countBox.textContent="";
  if(query.length<2){countBox.textContent="Introdu cel puțin două litere.";return;}
-
  const count=searchAll(query,box,500);
  countBox.textContent=count
   ?"Versete găsite: "+count+(count===500?" (limită de afișare)":"")
@@ -602,21 +522,14 @@ async function loadCommentaries(){
   const response=await fetch("./commentary.json?v=2",{cache:"no-store"});
   if(!response.ok)throw new Error("HTTP "+response.status);
   const data=await response.json();
-
-  if(Array.isArray(data)){
-   commentaryEntries=data;
-  }else if(data&&Array.isArray(data.entries)){
-   commentaryEntries=data.entries;
-  }else if(data&&typeof data==="object"){
+  if(Array.isArray(data))commentaryEntries=data;
+  else if(data&&Array.isArray(data.entries))commentaryEntries=data.entries;
+  else if(data&&typeof data==="object"){
    commentaryEntries=Object.entries(data).map(([book,value])=>
     typeof value==="object"&&value!==null?{book,...value}:{book,commentary:value}
    );
-  }else{
-   throw new Error("Formatul JSON nu este recunoscut.");
-  }
-
+  }else throw new Error("Formatul JSON nu este recunoscut.");
   if(!commentaryEntries.length)throw new Error("Fișierul nu conține comentarii.");
-
   status.textContent="Comentarii încărcate: "+commentaryEntries.length+" cărți.";
   searchCommentaries();
  }catch(error){
@@ -631,118 +544,221 @@ function commentaryBook(item){
 
 function addCommentaryField(container,label,value){
  if(value===undefined||value===null||value==="")return;
-
- const section=document.createElement("div");
- section.className="commentary-section";
- const heading=document.createElement("h3");
- heading.textContent=label;
+ const section=document.createElement("div");section.className="commentary-section";
+ const heading=document.createElement("h3");heading.textContent=label;
  const content=document.createElement("div");
-
  if(Array.isArray(value)){
   content.textContent=value.map(v=>typeof v==="object"?JSON.stringify(v):String(v)).join("; ");
- }else if(typeof value==="object"){
-  content.textContent=JSON.stringify(value,null,2);
- }else{
-  content.textContent=String(value);
- }
-
- section.append(heading,content);
- container.appendChild(section);
+ }else if(typeof value==="object")content.textContent=JSON.stringify(value,null,2);
+ else content.textContent=String(value);
+ section.append(heading,content);container.appendChild(section);
 }
 
 function openCommentary(index){
- const item=commentaryEntries[index];
- if(!item)return;
-
+ const item=commentaryEntries[index];if(!item)return;
  const list=document.getElementById("commentaryList");
  const detail=document.getElementById("commentaryDetail");
- list.innerHTML="";
- detail.innerHTML="";
-
- const back=document.createElement("button");
- back.className="secondary";
- back.textContent="← Înapoi la lista cărților";
- back.onclick=searchCommentaries;
-
- const card=document.createElement("div");
- card.className="commentary-card";
-
- const title=document.createElement("h2");
- title.textContent=commentaryBook(item);
- card.appendChild(title);
-
- const aliases={
-  book:1,name:1,title:1,bookName:1,carte:1,
-  author:1,autor:1,period:1,perioada:1,date:1,
-  purpose:1,scop:1,structure:1,structura:1,
-  themes:1,teme:1,application:1,aplicare:1,
-  references:1,referinte:1
- };
-
+ list.innerHTML="";detail.innerHTML="";
+ const back=document.createElement("button");back.className="secondary";
+ back.textContent="← Înapoi la lista cărților";back.onclick=searchCommentaries;
+ const card=document.createElement("div");card.className="commentary-card";
+ const title=document.createElement("h2");title.textContent=commentaryBook(item);card.appendChild(title);
+ const aliases={book:1,name:1,title:1,bookName:1,carte:1,author:1,autor:1,period:1,perioada:1,date:1,purpose:1,scop:1,structure:1,structura:1,themes:1,teme:1,application:1,aplicare:1,references:1,referinte:1};
  const fields=[
-  ["Autor",["author","autor"]],
-  ["Perioada",["period","perioada","date","data"]],
-  ["Introducere",["introduction","introducere"]],
-  ["Context istoric",["context","historical_context","context_istoric"]],
-  ["Scopul cărții",["purpose","scop"]],
-  ["Rezumat",["summary","overview","rezumat"]],
-  ["Structura",["structure","structura"]],
-  ["Teme principale",["themes","teme"]],
-  ["Aplicare",["application","aplicare"]],
-  ["Referințe biblice",["references","referinte"]]
+  ["Autor",["author","autor"]],["Perioada",["period","perioada","date","data"]],
+  ["Introducere",["introduction","introducere"]],["Context istoric",["context","historical_context","context_istoric"]],
+  ["Scopul cărții",["purpose","scop"]],["Rezumat",["summary","overview","rezumat"]],
+  ["Structura",["structure","structura"]],["Teme principale",["themes","teme"]],
+  ["Aplicare",["application","aplicare"]],["Referințe biblice",["references","referinte"]]
  ];
-
  fields.forEach(([label,keys])=>{
   for(const key of keys){
    if(item[key]!==undefined&&item[key]!==null&&item[key]!==""){
-    addCommentaryField(card,label,item[key]);
-    break;
+    addCommentaryField(card,label,item[key]);break;
    }
   }
  });
-
  Object.entries(item).forEach(([key,value])=>{
   if(aliases[key])return;
   const label=key.replace(/_/g," ").replace(/^./,s=>s.toUpperCase());
   addCommentaryField(card,label,value);
  });
-
  if(card.children.length===1){
   addCommentaryField(card,"Comentariu",item.commentary||item.comment||item.content||item.text||"Nu există text de comentariu pentru această carte.");
  }
-
- detail.append(back,card);
- window.scrollTo(0,0);
+ detail.append(back,card);window.scrollTo(0,0);
 }
 
 function searchCommentaries(){
  const query=normalize(document.getElementById("commentaryInput").value);
  const list=document.getElementById("commentaryList");
  const detail=document.getElementById("commentaryDetail");
- list.innerHTML="";
- detail.innerHTML="";
-
- if(!commentaryEntries.length){
-  list.textContent="Comentariile nu sunt disponibile momentan.";
-  return;
- }
-
- const matches=commentaryEntries
-  .map((item,index)=>({item,index}))
+ list.innerHTML="";detail.innerHTML="";
+ if(!commentaryEntries.length){list.textContent="Comentariile nu sunt disponibile momentan.";return;}
+ const matches=commentaryEntries.map((item,index)=>({item,index}))
   .filter(entry=>!query||normalize(JSON.stringify(entry.item)).includes(query));
+ if(!matches.length){list.textContent="Nu am găsit rezultate.";return;}
+ matches.forEach(entry=>{
+  const button=document.createElement("button");button.className="commentary-entry";
+  button.textContent="📖 "+commentaryBook(entry.item);
+  button.onclick=()=>openCommentary(entry.index);list.appendChild(button);
+ });
+}
 
- if(!matches.length){
-  list.textContent="Nu am găsit rezultate.";
+/* STUDIU PE CAPITOLE */
+async function loadStudies(){
+ const status=document.getElementById("studyStatus");
+ try{
+  const response=await fetch("./study.json?v=1",{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const data=await response.json();
+  if(Array.isArray(data))studyEntries=data;
+  else if(data&&Array.isArray(data.entries))studyEntries=data.entries;
+  else throw new Error("Format JSON incorect. Fișierul trebuie să conțină o listă de studii.");
+  studyEntries=studyEntries.filter(item=>item&&item.book!==undefined&&item.chapter!==undefined);
+  if(!studyEntries.length)throw new Error("Nu există studii valide în fișier.");
+  status.textContent="Studii încărcate: "+studyEntries.length+" capitole.";
+  prepareStudySelectors();
+ }catch(error){
+  console.error("Eroare studii:",error);
+  status.textContent="Nu am putut încărca study.json. Verifică dacă fișierul este în rădăcina repository-ului. "+error.message;
+ }
+}
+
+function studyBookName(item){
+ const value=String(item.book||"");
+ return names[value]||value;
+}
+
+function prepareStudySelectors(){
+ const bookSelect=document.getElementById("studyBook");
+ const chapterSelect=document.getElementById("studyChapter");
+ if(!bookSelect||!chapterSelect||!studyEntries.length)return;
+ const currentBookValue=bookSelect.value;
+ const books=[...new Set(studyEntries.map(item=>String(item.book)))];
+ bookSelect.innerHTML="";
+ books.forEach(book=>{
+  const option=document.createElement("option");
+  option.value=book;option.textContent=names[book]||book;
+  bookSelect.appendChild(option);
+ });
+ bookSelect.value=books.includes(currentBookValue)?currentBookValue:books[0];
+ bookSelect.onchange=fillStudyChapters;
+ fillStudyChapters();
+}
+
+function fillStudyChapters(){
+ const book=document.getElementById("studyBook").value;
+ const chapterSelect=document.getElementById("studyChapter");
+ const chapters=studyEntries.filter(item=>String(item.book)===book)
+  .map(item=>String(item.chapter))
+  .sort((a,b)=>Number(a)-Number(b));
+ chapterSelect.innerHTML="";
+ chapters.forEach(chapter=>{
+  const option=document.createElement("option");
+  option.value=chapter;option.textContent="Capitolul "+chapter;
+  chapterSelect.appendChild(option);
+ });
+}
+
+function openCurrentStudy(){
+ if(!studyEntries.length){
+  showPage("study");
+  document.getElementById("studyDetail").textContent="Studiile nu sunt încărcate.";
   return;
  }
+ const match=studyEntries.find(item=>
+  normalize(item.book)===normalize(currentBook)&&String(item.chapter)===String(currentChapter)
+ );
+ showPage("study");
+ if(match){
+  document.getElementById("studyBook").value=String(match.book);
+  fillStudyChapters();
+  document.getElementById("studyChapter").value=String(match.chapter);
+  displayStudy(match);
+ }else{
+  document.getElementById("studyDetail").textContent=
+   "Studiul pentru "+(names[currentBook]||currentBook)+" capitolul "+currentChapter+" nu este încă pregătit.";
+ }
+}
 
- matches.forEach(entry=>{
-  const button=document.createElement("button");
-  button.className="commentary-entry";
-  button.textContent="📖 "+commentaryBook(entry.item);
-  button.onclick=()=>openCommentary(entry.index);
-  list.appendChild(button);
+function searchStudy(){
+ const book=document.getElementById("studyBook").value;
+ const chapter=document.getElementById("studyChapter").value;
+ const item=studyEntries.find(entry=>
+  normalize(entry.book)===normalize(book)&&String(entry.chapter)===String(chapter)
+ );
+ if(!item){
+  document.getElementById("studyDetail").textContent="Nu există încă un studiu pentru acest capitol.";
+  return;
+ }
+ displayStudy(item);
+}
+
+function studyField(card,label,value){
+ if(value===undefined||value===null||value==="")return;
+ const section=document.createElement("div");section.className="study-section";
+ const heading=document.createElement("h3");heading.textContent=label;
+ const content=document.createElement("div");
+ if(Array.isArray(value)){
+  value.forEach(entry=>{
+   const line=document.createElement("p");
+   line.textContent=typeof entry==="object"?Object.entries(entry).map(([k,v])=>k+": "+v).join(" — "):String(entry);
+   content.appendChild(line);
+  });
+ }else if(typeof value==="object"){
+  Object.entries(value).forEach(([key,val])=>{
+   const line=document.createElement("p");
+   line.textContent=key+": "+(Array.isArray(val)?val.join("; "):String(val));
+   content.appendChild(line);
+  });
+ }else content.textContent=String(value);
+ section.append(heading,content);card.appendChild(section);
+}
+
+function displayStudy(item){
+ const box=document.getElementById("studyDetail");
+ box.innerHTML="";
+ const card=document.createElement("div");card.className="study-card";
+ const title=document.createElement("h2");
+ title.textContent=(names[item.book]||item.book)+" – Capitolul "+item.chapter;
+ card.appendChild(title);
+
+ const intro=item.introduction||item.introducere;
+ if(intro){
+  const introBox=document.createElement("div");introBox.className="study-intro";
+  introBox.textContent=intro;card.appendChild(introBox);
+ }
+
+ const fields=[
+  ["Context istoric",["historical_context","context_istoric","context"]],
+  ["Explicarea capitolului",["explanation","explicatie","explanations","explicatii"]],
+  ["Structura capitolului",["structure","structura"]],
+  ["Teme principale",["themes","teme"]],
+  ["Aplicare practică",["application","practical_application","aplicare"]],
+  ["Versete-cheie",["key_verses","verses","versete_cheie"]],
+  ["Întrebări pentru reflecție",["reflection_questions","questions","intrebari"]],
+  ["Rugăciune",["prayer","rugaciune"]]
+ ];
+
+ fields.forEach(([label,keys])=>{
+  for(const key of keys){
+   if(item[key]!==undefined&&item[key]!==null&&item[key]!==""){
+    studyField(card,label,item[key]);break;
+   }
+  }
  });
+
+ const known=["book","chapter","introduction","introducere","historical_context","context_istoric","context","explanation","explicatie","explanations","explicatii","structure","structura","themes","teme","application","practical_application","aplicare","key_verses","verses","versete_cheie","reflection_questions","questions","intrebari","prayer","rugaciune"];
+ Object.entries(item).forEach(([key,value])=>{
+  if(known.includes(key)||value===undefined||value===null||value==="")return;
+  studyField(card,key.replace(/_/g," ").replace(/^./,s=>s.toUpperCase()),value);
+ });
+ if(card.children.length===1){
+  studyField(card,"Studiu","Nu au fost găsite secțiuni de studiu în acest capitol.");
+ }
+ box.appendChild(card);
+ window.scrollTo(0,0);
 }
 
 /* SETĂRI */
@@ -750,28 +766,20 @@ function changeFont(size){
  document.querySelectorAll(".verse").forEach(v=>v.style.fontSize=size+"px");
  localStorage.setItem("bsp_font",size);
 }
-
 function changeTheme(theme){
  const root=document.documentElement;
  if(theme==="dark"){
-  root.style.setProperty("--bg","#151b24");
-  root.style.setProperty("--panel","#222c39");
-  root.style.setProperty("--text","#f0f2f5");
-  root.style.setProperty("--border","#394657");
+  root.style.setProperty("--bg","#151b24");root.style.setProperty("--panel","#222c39");
+  root.style.setProperty("--text","#f0f2f5");root.style.setProperty("--border","#394657");
  }else if(theme==="sepia"){
-  root.style.setProperty("--bg","#eee4d0");
-  root.style.setProperty("--panel","#faf2df");
-  root.style.setProperty("--text","#493b2c");
-  root.style.setProperty("--border","#e1d3b9");
+  root.style.setProperty("--bg","#eee4d0");root.style.setProperty("--panel","#faf2df");
+  root.style.setProperty("--text","#493b2c");root.style.setProperty("--border","#e1d3b9");
  }else{
-  root.style.setProperty("--bg","#f3f5f8");
-  root.style.setProperty("--panel","#ffffff");
-  root.style.setProperty("--text","#202b3b");
-  root.style.setProperty("--border","#e4e8ee");
+  root.style.setProperty("--bg","#f3f5f8");root.style.setProperty("--panel","#ffffff");
+  root.style.setProperty("--text","#202b3b");root.style.setProperty("--border","#e4e8ee");
  }
  localStorage.setItem("bsp_theme",theme);
 }
-
 function restoreSettings(){
  const font=localStorage.getItem("bsp_font")||"17";
  const theme=localStorage.getItem("bsp_theme")||"light";
@@ -792,6 +800,7 @@ restoreSettings();
 loadBible();
 loadDictionary();
 loadCommentaries();
+loadStudies();
 </script>
 </body>
 </html>
