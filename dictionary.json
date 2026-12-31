@@ -1,0 +1,157 @@
+
+{
+  "version": "1.0",
+  "language": "ro",
+  "entries": [
+    {
+      "term": "Adevăr",
+      "definition": "Adevărul reprezintă ceea ce este real și conform caracterului și descoperirii lui Dumnezeu. Isus Hristos Se prezintă ca Adevărul.",
+      "references": ["Ioan 14:6", "Ioan 17:17"]
+    },
+    {
+      "term": "Amin",
+      "definition": "Expresie care înseamnă «așa să fie» sau «cu adevărat». Este folosită pentru confirmarea unui adevăr sau a unei rugăciuni.",
+      "references": ["Numeri 5:22", "Apocalipsa 22:20"]
+    },
+    {
+      "term": "Apostol",
+      "definition": "Persoană trimisă cu o însărcinare. Apostolii lui Isus au fost martori ai învierii și vestitori ai Evangheliei.",
+      "references": ["Luca 6:13", "Faptele Apostolilor 1:21-22"]
+    },
+    {
+      "term": "Biserică",
+      "definition": "Adunarea credincioșilor în Isus Hristos. În Noul Testament, Biserica este descrisă și ca trupul lui Hristos.",
+      "references": ["Matei 16:18", "Efeseni 1:22-23"]
+    },
+    {
+      "term": "Binecuvântare",
+      "definition": "Darul, favoarea sau ajutorul oferit de Dumnezeu. Binecuvântarea poate avea dimensiuni spirituale și materiale.",
+      "references": ["Geneza 12:2", "Efeseni 1:3"]
+    },
+    {
+      "term": "Cădere",
+      "definition": "Neascultarea primilor oameni față de porunca lui Dumnezeu, prin care păcatul a intrat în experiența omenirii.",
+      "references": ["Geneza 3:1-24", "Romani 5:12"]
+    },
+    {
+      "term": "Credință",
+      "definition": "Încrederea în Dumnezeu, în caracterul Său și în promisiunile Sale. Credința adevărată se manifestă prin ascultare.",
+      "references": ["Evrei 11:1", "Romani 10:17"]
+    },
+    {
+      "term": "Cruce",
+      "definition": "Instrumentul răstignirii lui Isus Hristos și simbolul jertfei Sale pentru păcatul omenirii.",
+      "references": ["1 Corinteni 1:18", "Galateni 6:14"]
+    },
+    {
+      "term": "Duhul Sfânt",
+      "definition": "Persoana divină care lucrează în lume și în credincioși, convingând de păcat, călăuzind și mângâind.",
+      "references": ["Ioan 14:26", "Faptele Apostolilor 1:8"]
+    },
+    {
+      "term": "Evanghelie",
+      "definition": "Vestea bună despre Isus Hristos, moartea și învierea Lui și mântuirea oferită prin credință.",
+      "references": ["Marcu 1:1", "1 Corinteni 15:1-4"]
+    },
+    {
+      "term": "Har",
+      "definition": "Favoarea nemeritată a lui Dumnezeu, prin care omul primește mântuirea, nu ca răsplată pentru propriile fapte.",
+      "references": ["Efeseni 2:8-9", "Romani 3:24"]
+    },
+    {
+      "term": "Iertare",
+      "definition": "Eliberarea de vinovăția păcatului prin mila lui Dumnezeu. Credinciosul este chemat să-i ierte și pe ceilalți.",
+      "references": ["1 Ioan 1:9", "Efeseni 4:32"]
+    },
+    {
+      "term": "Împărăția lui Dumnezeu",
+      "definition": "Domnia și stăpânirea lui Dumnezeu. Isus a vestit apropierea Împărăției și a chemat oamenii la pocăință.",
+      "references": ["Matei 6:33", "Marcu 1:15"]
+    },
+    {
+      "term": "Închinare",
+      "definition": "Adorarea și cinstirea lui Dumnezeu prin rugăciune, laudă, ascultare și dedicarea întregii vieți.",
+      "references": ["Ioan 4:23-24", "Romani 12:1"]
+    },
+    {
+      "term": "Înviere",
+      "definition": "Ridicarea din morți. Învierea lui Isus Hristos reprezintă temelia speranței și a credinței creștine.",
+      "references": ["1 Corinteni 15:3-8", "1 Corinteni 15:20"]
+    },
+    {
+      "term": "Isus Hristos",
+      "definition": "Fiul lui Dumnezeu, Mesia cel promis și Mântuitorul lumii. Creștinismul mărturisește moartea și învierea Sa.",
+      "references": ["Ioan 1:1-14", "Ioan 14:6"]
+    },
+    {
+      "term": "Jertfă",
+      "definition": "Of randă adusă lui Dumnezeu. În Noul Testament, moartea lui Hristos este prezentată ca jertfa deplină pentru păcat.",
+      "references": ["Evrei 10:10-14", "Romani 12:1"]
+    },
+    {
+      "term": "Legământ",
+      "definition": "Angajament solemn stabilit de Dumnezeu. Noul Legământ este inaugurat prin sângele lui Isus Hristos.",
+      "references": ["Geneza 9:8-17", "Luca 22:20"]
+    },
+    {
+      "term": "Mântuire",
+      "definition": "Eliberarea omului din păcat și împăcarea cu Dumnezeu prin lucrarea lui Isus Hristos.",
+      "references": ["Efeseni 2:8", "Romani 10:9"]
+    },
+    {
+      "term": "Mesia",
+      "definition": "Unsul lui Dumnezeu, Cel promis în Scripturile Vechiului Testament. Creștinii Îl identifică pe Isus ca Mesia.",
+      "references": ["Ioan 1:41", "Ioan 4:25-26"]
+    },
+    {
+      "term": "Milă",
+      "definition": "Compasiunea și bunătatea manifestate față de cei aflați în nevoie. Dumnezeu este bogat în milă.",
+      "references": ["Efeseni 2:4", "Luca 6:36"]
+    },
+    {
+      "term": "Nădejde",
+      "definition": "Așteptarea plină de încredere în promisiunile lui Dumnezeu și în împlinirea lor.",
+      "references": ["Romani 15:13", "Evrei 6:19"]
+    },
+    {
+      "term": "Păcat",
+      "definition": "Orice gând, atitudine sau faptă care se împotrivește voii și poruncilor lui Dumnezeu.",
+      "references": ["Romani 3:23", "1 Ioan 3:4"]
+    },
+    {
+      "term": "Pace",
+      "definition": "Împăcarea cu Dumnezeu și liniștea pe care El o oferă celor care se încred în Hristos.",
+      "references": ["Ioan 14:27", "Romani 5:1"]
+    },
+    {
+      "term": "Pocăință",
+      "definition": "Schimbarea minții și întoarcerea sinceră de la păcat către Dumnezeu, însoțită de o schimbare a vieții.",
+      "references": ["Faptele Apostolilor 3:19", "2 Corinteni 7:10"]
+    },
+    {
+      "term": "Profet",
+      "definition": "Persoană chemată să transmită mesajul lui Dumnezeu. Profeții au chemat poporul la credincioșie și ascultare.",
+      "references": ["Deuteronomul 18:18", "Ieremia 1:5"]
+    },
+    {
+      "term": "Rugăciune",
+      "definition": "Comunicarea omului cu Dumnezeu prin laudă, mulțumire, mărturisire și cerere.",
+      "references": ["Matei 6:9-13", "Filipeni 4:6"]
+    },
+    {
+      "term": "Sfințenie",
+      "definition": "Consacrarea pentru Dumnezeu și separarea de păcat. Credincioșii sunt chemați să trăiască în sfințenie.",
+      "references": ["1 Petru 1:15-16", "Evrei 12:14"]
+    },
+    {
+      "term": "Smerenie",
+      "definition": "Atitudine de modestie, dependență de Dumnezeu și lipsă de mândrie. Hristos este exemplul suprem de smerenie.",
+      "references": ["Iacov 4:6", "Filipeni 2:3-8"]
+    },
+    {
+      "term": "Viață veșnică",
+      "definition": "Viața oferită prin credința în Isus Hristos, caracterizată prin cunoașterea și comuniunea cu Dumnezeu.",
+      "references": ["Ioan 3:16", "Ioan 17:3"]
+    }
+  ]
+}
