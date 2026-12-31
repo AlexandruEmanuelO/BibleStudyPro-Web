@@ -10,7 +10,7 @@
 <title>BibleStudyPro</title>
 
 <style>
-:root {
+:root{
  --bg:#f3f5f8;--panel:#fff;--text:#202b3b;
  --muted:#758196;--accent:#bd9146;--navy:#172b46;
  --border:#e4e8ee;
@@ -180,49 +180,65 @@ nav button.active{color:var(--accent);font-weight:bold}
 </nav>
 
 <script>
+"use strict";
+
 let bible={};
 let currentBook="";
 let currentChapter="1";
 let dictionaryEntries=[];
-let notes=JSON.parse(localStorage.getItem("bsp_notes")||"[]");
-let bookmarks=JSON.parse(localStorage.getItem("bsp_bookmarks")||"[]");
+
+function readStorage(key,fallback){
+ try{
+  const value=JSON.parse(localStorage.getItem(key)||"null");
+  return value===null?fallback:value;
+ }catch(error){
+  return fallback;
+ }
+}
+
+let notes=readStorage("bsp_notes",[]);
+let bookmarks=readStorage("bsp_bookmarks",[]);
 
 const names={
-Genesis:"Geneza",Exodus:"Exodul",Leviticus:"Leviticul",
-Numbers:"Numeri",Deuteronomy:"Deuteronomul",Joshua:"Iosua",
-Judges:"Judecători",Ruth:"Rut","1 Samuel":"1 Samuel",
-"2 Samuel":"2 Samuel","1 Kings":"1 Împărați","2 Kings":"2 Împărați",
-"1 Chronicles":"1 Cronici","2 Chronicles":"2 Cronici",
-Ezra:"Ezra",Nehemiah:"Neemia",Esther:"Estera",Job:"Iov",
-Psalms:"Psalmii",Proverbs:"Proverbele",Ecclesiastes:"Eclesiastul",
-"Song of Solomon":"Cântarea cântărilor",Isaiah:"Isaia",
-Jeremiah:"Ieremia",Lamentations:"Plângerile",Ezekiel:"Ezechiel",
-Daniel:"Daniel",Hosea:"Osea",Joel:"Ioel",Amos:"Amos",
-Obadiah:"Obadia",Jonah:"Iona",Micah:"Mica",Nahum:"Naum",
-Habakkuk:"Habacuc",Zephaniah:"Țefania",Haggai:"Hagai",
-Zechariah:"Zaharia",Malachi:"Maleahi",Matthew:"Matei",
-Mark:"Marcu",Luke:"Luca",John:"Ioan",Acts:"Faptele Apostolilor",
-Romans:"Romani","1 Corinthians":"1 Corinteni",
-"2 Corinthians":"2 Corinteni",Galatians:"Galateni",
-Ephesians:"Efeseni",Philippians:"Filipeni",Colossians:"Coloseni",
-"1 Thessalonians":"1 Tesaloniceni","2 Thessalonians":"2 Tesaloniceni",
-"1 Timothy":"1 Timotei","2 Timothy":"2 Timotei",Titus:"Tit",
-Philemon:"Filimon",Hebrews:"Evrei",James:"Iacov",
-"1 Peter":"1 Petru","2 Peter":"2 Petru","1 John":"1 Ioan",
-"2 John":"2 Ioan","3 John":"3 Ioan",Jude:"Iuda",Revelation:"Apocalipsa"
+ Genesis:"Geneza",Exodus:"Exodul",Leviticus:"Leviticul",
+ Numbers:"Numeri",Deuteronomy:"Deuteronomul",Joshua:"Iosua",
+ Judges:"Judecători",Ruth:"Rut","1 Samuel":"1 Samuel",
+ "2 Samuel":"2 Samuel","1 Kings":"1 Împărați","2 Kings":"2 Împărați",
+ "1 Chronicles":"1 Cronici","2 Chronicles":"2 Cronici",
+ Ezra:"Ezra",Nehemiah:"Neemia",Esther:"Estera",Job:"Iov",
+ Psalms:"Psalmii",Proverbs:"Proverbele",Ecclesiastes:"Eclesiastul",
+ "Song of Solomon":"Cântarea cântărilor",Isaiah:"Isaia",
+ Jeremiah:"Ieremia",Lamentations:"Plângerile",Ezekiel:"Ezechiel",
+ Daniel:"Daniel",Hosea:"Osea",Joel:"Ioel",Amos:"Amos",
+ Obadiah:"Obadia",Jonah:"Iona",Micah:"Mica",Nahum:"Naum",
+ Habakkuk:"Habacuc",Zephaniah:"Țefania",Haggai:"Hagai",
+ Zechariah:"Zaharia",Malachi:"Maleahi",Matthew:"Matei",
+ Mark:"Marcu",Luke:"Luca",John:"Ioan",Acts:"Faptele Apostolilor",
+ Romans:"Romani","1 Corinthians":"1 Corinteni",
+ "2 Corinthians":"2 Corinteni",Galatians:"Galateni",
+ Ephesians:"Efeseni",Philippians:"Filipeni",Colossians:"Coloseni",
+ "1 Thessalonians":"1 Tesaloniceni","2 Thessalonians":"2 Tesaloniceni",
+ "1 Timothy":"1 Timotei","2 Timothy":"2 Timotei",Titus:"Tit",
+ Philemon:"Filimon",Hebrews:"Evrei",James:"Iacov",
+ "1 Peter":"1 Petru","2 Peter":"2 Petru","1 John":"1 Ioan",
+ "2 John":"2 Ioan","3 John":"3 Ioan",Jude:"Iuda",Revelation:"Apocalipsa"
 };
 
-function normalize(s){
- return String(s||"").toLowerCase().normalize("NFD")
- .replace(/[\u0300-\u036f]/g,"").trim();
+function normalize(value){
+ return String(value||"").toLowerCase().normalize("NFD")
+  .replace(/[\u0300-\u036f]/g,"").trim();
 }
 
 function showPage(id){
- document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
- document.getElementById(id).classList.remove("hidden");
- document.querySelectorAll("nav button").forEach(b=>{
-  b.classList.toggle("active",b.dataset.page===id);
+ document.querySelectorAll("main section").forEach(section=>section.classList.add("hidden"));
+ const page=document.getElementById(id);
+ if(!page)return;
+ page.classList.remove("hidden");
+
+ document.querySelectorAll("nav button").forEach(button=>{
+  button.classList.toggle("active",button.dataset.page===id);
  });
+
  if(id==="notes")renderNotes();
  if(id==="bookmarks")renderBookmarks();
  if(id==="dictionary")showDictionaryList();
@@ -230,13 +246,19 @@ function showPage(id){
 }
 
 async function loadBible(){
+ const output=document.getElementById("verses");
  try{
-  const response=await fetch("./RON_WP_bible.json");
-  if(!response.ok)throw new Error("Bible file not found");
+  const response=await fetch("./RON_WP_bible.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+
   bible=await response.json();
+  if(!bible||typeof bible!=="object"||!Object.keys(bible).length){
+   throw new Error("Fișierul Bibliei este gol sau invalid.");
+  }
 
   const select=document.getElementById("book");
   select.innerHTML="";
+
   Object.keys(bible).forEach(key=>{
    const option=document.createElement("option");
    option.value=key;
@@ -246,14 +268,16 @@ async function loadBible(){
 
   currentBook=Object.keys(bible)[0];
   select.value=currentBook;
+
   select.onchange=()=>{
    currentBook=select.value;
    fillChapters();
   };
+
   fillChapters();
- }catch(e){
-  document.getElementById("verses").textContent=
-  "Nu am putut încărca Biblia. Verifică RON_WP_bible.json.";
+ }catch(error){
+  console.error("Eroare Biblie:",error);
+  output.textContent="Nu am putut încărca Biblia. Verifică RON_WP_bible.json. "+error.message;
  }
 }
 
@@ -261,12 +285,14 @@ function fillChapters(){
  const chapters=Object.keys(bible[currentBook]||{});
  const select=document.getElementById("chapter");
  select.innerHTML="";
- chapters.forEach(ch=>{
+
+ chapters.forEach(chapter=>{
   const option=document.createElement("option");
-  option.value=ch;
-  option.textContent="Capitolul "+ch;
+  option.value=chapter;
+  option.textContent="Capitolul "+chapter;
   select.appendChild(option);
  });
+
  currentChapter=chapters[0]||"1";
  select.value=currentChapter;
  select.onchange=()=>{
@@ -285,13 +311,13 @@ function displayVerses(){
   const row=document.createElement("div");
   row.className="verse";
 
-  const n=document.createElement("span");
-  n.className="verse-number";
-  n.textContent=number+".";
+  const verseNumber=document.createElement("span");
+  verseNumber.className="verse-number";
+  verseNumber.textContent=number+".";
 
-  const t=document.createElement("span");
-  t.className="verse-text";
-  t.textContent=text;
+  const verseText=document.createElement("span");
+  verseText.className="verse-text";
+  verseText.textContent=text;
 
   const actions=document.createElement("span");
   actions.className="verse-actions";
@@ -302,9 +328,12 @@ function displayVerses(){
   mark.onclick=()=>addBookmark(currentBook,currentChapter,number,text);
 
   actions.appendChild(mark);
-  row.append(n,t,actions);
+  row.append(verseNumber,verseText,actions);
   container.appendChild(row);
  });
+
+ const fontSize=localStorage.getItem("bsp_font")||"17";
+ container.querySelectorAll(".verse").forEach(v=>v.style.fontSize=fontSize+"px");
 }
 
 function changeChapter(delta){
@@ -318,7 +347,7 @@ function changeChapter(delta){
 
 function addBookmark(book,chapter,verse,text){
  const id=[book,chapter,verse].join("-");
- if(bookmarks.some(b=>b.id===id)){
+ if(bookmarks.some(item=>item.id===id)){
   alert("Versetul este deja marcat.");
   return;
  }
@@ -330,23 +359,29 @@ function addBookmark(book,chapter,verse,text){
 function renderBookmarks(){
  const box=document.getElementById("bookmarkList");
  box.innerHTML="";
+
  if(!bookmarks.length){
   box.textContent="Nu ai încă versete marcate.";
   return;
  }
- bookmarks.forEach((b,i)=>{
+
+ bookmarks.forEach((bookmark,index)=>{
   const card=document.createElement("div");
   card.className="result";
+
   const content=document.createElement("div");
-  content.textContent=(names[b.book]||b.book)+" "+b.chapter+":"+b.verse+" – "+b.text;
+  content.textContent=(names[bookmark.book]||bookmark.book)+" "+
+   bookmark.chapter+":"+bookmark.verse+" – "+bookmark.text;
+
   const del=document.createElement("button");
   del.className="secondary";
   del.textContent="Șterge";
   del.onclick=()=>{
-   bookmarks.splice(i,1);
+   bookmarks.splice(index,1);
    localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));
    renderBookmarks();
   };
+
   card.append(content,del);
   box.appendChild(card);
  });
@@ -355,9 +390,15 @@ function renderBookmarks(){
 function saveNote(){
  const title=document.getElementById("noteTitle").value.trim();
  const text=document.getElementById("noteText").value.trim();
- if(!title&&!text){alert("Scrie ceva mai întâi.");return;}
+
+ if(!title&&!text){
+  alert("Scrie ceva mai întâi.");
+  return;
+ }
+
  notes.push({title,text,date:new Date().toLocaleString("ro-RO")});
  localStorage.setItem("bsp_notes",JSON.stringify(notes));
+
  document.getElementById("noteTitle").value="";
  document.getElementById("noteText").value="";
  renderNotes();
@@ -366,25 +407,35 @@ function saveNote(){
 function renderNotes(){
  const box=document.getElementById("notesList");
  box.innerHTML="";
- if(!notes.length){box.textContent="Nu ai încă notițe.";return;}
- notes.forEach((n,i)=>{
+
+ if(!notes.length){
+  box.textContent="Nu ai încă notițe.";
+  return;
+ }
+
+ notes.forEach((note,index)=>{
   const card=document.createElement("div");
   card.className="card";
+
   const title=document.createElement("h3");
-  title.textContent=n.title||"Notiță";
+  title.textContent=note.title||"Notiță";
+
   const body=document.createElement("p");
-  body.textContent=n.text;
+  body.textContent=note.text;
+
   const date=document.createElement("small");
   date.className="muted";
-  date.textContent=n.date;
+  date.textContent=note.date||"";
+
   const del=document.createElement("button");
   del.className="secondary";
   del.textContent="Șterge";
   del.onclick=()=>{
-   notes.splice(i,1);
+   notes.splice(index,1);
    localStorage.setItem("bsp_notes",JSON.stringify(notes));
    renderNotes();
   };
+
   card.append(title,body,date,del);
   box.appendChild(card);
  });
@@ -393,16 +444,20 @@ function renderNotes(){
 function addResult(box,book,chapter,verse,text){
  const div=document.createElement("div");
  div.className="result";
- const ref=document.createElement("strong");
- ref.textContent=(names[book]||book)+" "+chapter+":"+verse+" – ";
+
+ const reference=document.createElement("strong");
+ reference.textContent=(names[book]||book)+" "+chapter+":"+verse+" – ";
+
  const content=document.createElement("span");
  content.textContent=text;
- div.append(ref,content);
+
+ div.append(reference,content);
  box.appendChild(div);
 }
 
 function searchAll(query,box,limit){
  let count=0;
+
  for(const [book,chapters] of Object.entries(bible)){
   for(const [chapter,verses] of Object.entries(chapters)){
    for(const [verse,text] of Object.entries(verses)){
@@ -421,30 +476,71 @@ function searchBible(){
  const query=normalize(document.getElementById("searchInput").value);
  const box=document.getElementById("searchResults");
  box.innerHTML="";
- if(query.length<2){box.textContent="Introdu cel puțin două litere.";return;}
+
+ if(query.length<2){
+  box.textContent="Introdu cel puțin două litere.";
+  return;
+ }
+
  const count=searchAll(query,box,200);
- if(!count)box.textContent="Nu am găsit rezultate.";
- else{
+
+ if(!count){
+  box.textContent="Nu am găsit rezultate.";
+ }else{
   const info=document.createElement("p");
   info.className="muted";
-  info.textContent="Rezultate afișate: "+count+(count===200?" (limită de afișare)":"");
+  info.textContent="Rezultate afișate: "+count+
+   (count===200?" (limită de afișare)":"");
   box.prepend(info);
  }
 }
 
-/* DICȚIONAR EXTERN */
+/* DICȚIONAR TEOLOGIC */
 async function loadDictionary(){
  const status=document.getElementById("dictionaryStatus");
+ const list=document.getElementById("dictionaryList");
+
+ status.textContent="Se încarcă dicționarul...";
+ list.innerHTML="";
+
  try{
-  const response=await fetch("./dictionary.json");
-  if(!response.ok)throw new Error("dictionary.json nu a fost găsit.");
+  const response=await fetch("./dictionary.json?v=6",{
+   cache:"no-store"
+  });
+
+  if(!response.ok){
+   throw new Error("Serverul a răspuns cu HTTP "+response.status);
+  }
+
   const data=await response.json();
-  if(!Array.isArray(data.entries))throw new Error("Format JSON incorect.");
-  dictionaryEntries=data.entries;
-  status.textContent="Dicționar încărcat: "+dictionaryEntries.length+" termeni.";
+
+  let entries=[];
+  if(Array.isArray(data)){
+   entries=data;
+  }else if(data&&Array.isArray(data.entries)){
+   entries=data.entries;
+  }else{
+   throw new Error("Format JSON incorect. Este necesară o listă de termeni.");
+  }
+
+  dictionaryEntries=entries.filter(item=>
+   item&&typeof item.term==="string"&&item.term.trim().length>0
+  );
+
+  if(!dictionaryEntries.length){
+   throw new Error("Fișierul nu conține termeni valizi.");
+  }
+
+  dictionaryEntries.sort((a,b)=>a.term.localeCompare(b.term,"ro"));
+
+  status.textContent="Dicționar încărcat: "+
+   dictionaryEntries.length+" termeni.";
+
   showDictionaryList();
+
  }catch(error){
-  status.textContent="Nu am putut încărca dictionary.json. Verifică dacă fișierul este în rădăcina repository-ului.";
+  console.error("Eroare dicționar:",error);
+  status.textContent="Nu am putut încărca dicționarul: "+error.message;
  }
 }
 
@@ -452,7 +548,16 @@ function dictionarySearch(){
  const query=normalize(document.getElementById("dictionaryInput").value);
  const box=document.getElementById("dictionaryResult");
  box.innerHTML="";
- if(!query){box.textContent="Introdu un termen.";return;}
+
+ if(!query){
+  box.textContent="Introdu un termen.";
+  return;
+ }
+
+ if(!dictionaryEntries.length){
+  box.textContent="Dicționarul nu este încărcat.";
+  return;
+ }
 
  const matches=dictionaryEntries.filter(item=>
   normalize(item.term).includes(query)||
@@ -480,72 +585,89 @@ function dictionarySearch(){
   card.append(title,definition);
 
   if(item.hebrew){
-   const h=document.createElement("p");
-   h.textContent="Ebraică: "+item.hebrew;
-   card.appendChild(h);
+   const hebrew=document.createElement("p");
+   hebrew.textContent="Ebraică: "+item.hebrew;
+   card.appendChild(hebrew);
   }
+
   if(item.greek){
-   const g=document.createElement("p");
-   g.textContent="Greacă: "+item.greek;
-   card.appendChild(g);
+   const greek=document.createElement("p");
+   greek.textContent="Greacă: "+item.greek;
+   card.appendChild(greek);
   }
+
   if(item.strong){
-   const s=document.createElement("p");
-   s.textContent="Strong: "+item.strong;
-   card.appendChild(s);
+   const strong=document.createElement("p");
+   strong.textContent="Strong: "+item.strong;
+   card.appendChild(strong);
   }
+
   if(Array.isArray(item.references)&&item.references.length){
-   const refs=document.createElement("p");
-   refs.className="muted";
-   refs.textContent="Referințe biblice: "+item.references.join("; ");
-   card.appendChild(refs);
+   const references=document.createElement("p");
+   references.className="muted";
+   references.textContent="Referințe biblice: "+item.references.join("; ");
+   card.appendChild(references);
   }
+
   box.appendChild(card);
  });
 }
 
 function showDictionaryList(){
  const box=document.getElementById("dictionaryList");
+ if(!box)return;
+
  box.innerHTML="";
+
  if(!dictionaryEntries.length)return;
 
- dictionaryEntries.slice().sort((a,b)=>
-  a.term.localeCompare(b.term,"ro")
- ).forEach(item=>{
+ dictionaryEntries.forEach(item=>{
   const button=document.createElement("button");
   button.className="secondary";
   button.style.margin="4px";
   button.textContent=item.term;
+
   button.onclick=()=>{
    document.getElementById("dictionaryInput").value=item.term;
    dictionarySearch();
    window.scrollTo(0,0);
   };
+
   box.appendChild(button);
  });
 }
 
-/* CONCORDANȚĂ */
+/* CONCORDANȚĂ BIBLICĂ */
 function searchConcordance(){
  const query=normalize(document.getElementById("concordanceInput").value);
  const box=document.getElementById("concordanceResults");
  const countBox=document.getElementById("concordanceCount");
+
  box.innerHTML="";
  countBox.textContent="";
- if(query.length<2){countBox.textContent="Introdu cel puțin două litere.";return;}
+
+ if(query.length<2){
+  countBox.textContent="Introdu cel puțin două litere.";
+  return;
+ }
+
  const count=searchAll(query,box,500);
+
  countBox.textContent=count
-  ? "Versete găsite: "+count+(count===500?" (limită de afișare)":"")
-  : "Nu am găsit acest termen în Biblie.";
+  ?"Versete găsite: "+count+(count===500?" (limită de afișare)":"")
+  :"Nu am găsit acest termen în Biblie.";
 }
 
 function changeFont(size){
- document.querySelectorAll(".verse").forEach(v=>v.style.fontSize=size+"px");
+ document.querySelectorAll(".verse").forEach(verse=>{
+  verse.style.fontSize=size+"px";
+ });
  localStorage.setItem("bsp_font",size);
 }
 
 function changeTheme(theme){
  const root=document.documentElement;
+
  if(theme==="dark"){
   root.style.setProperty("--bg","#151b24");
   root.style.setProperty("--panel","#222c39");
@@ -562,12 +684,14 @@ function changeTheme(theme){
   root.style.setProperty("--text","#202b3b");
   root.style.setProperty("--border","#e4e8ee");
  }
+
  localStorage.setItem("bsp_theme",theme);
 }
 
 function restoreSettings(){
  const font=localStorage.getItem("bsp_font")||"17";
  const theme=localStorage.getItem("bsp_theme")||"light";
+
  document.getElementById("fontSize").value=font;
  document.getElementById("theme").value=theme;
  changeTheme(theme);
@@ -575,7 +699,9 @@ function restoreSettings(){
 
 if("serviceWorker" in navigator){
  window.addEventListener("load",()=>{
-  navigator.serviceWorker.register("./sw.js").catch(()=>{});
+  navigator.serviceWorker.register("./sw.js").catch(error=>{
+   console.error("Service worker:",error);
+  });
  });
 }
 
