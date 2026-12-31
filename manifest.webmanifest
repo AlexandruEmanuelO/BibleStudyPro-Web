@@ -1,0 +1,13 @@
+
+{
+  "name": "Bible Study Pro",
+  "short_name": "Bible Study",
+  "description": "Biblie și studiu biblic în limba română",
+  "lang": "ro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#172554",
+  "background_color": "#ffffff"
+}
