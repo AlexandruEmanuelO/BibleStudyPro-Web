@@ -1,157 +1,168 @@
-
-{
-  "version": "1.0",
-  "language": "ro",
-  "entries": [
-    {
-      "term": "Adevăr",
-      "definition": "Adevărul reprezintă ceea ce este real și conform caracterului și descoperirii lui Dumnezeu. Isus Hristos Se prezintă ca Adevărul.",
-      "references": ["Ioan 14:6", "Ioan 17:17"]
-    },
-    {
-      "term": "Amin",
-      "definition": "Expresie care înseamnă «așa să fie» sau «cu adevărat». Este folosită pentru confirmarea unui adevăr sau a unei rugăciuni.",
-      "references": ["Numeri 5:22", "Apocalipsa 22:20"]
-    },
-    {
-      "term": "Apostol",
-      "definition": "Persoană trimisă cu o însărcinare. Apostolii lui Isus au fost martori ai învierii și vestitori ai Evangheliei.",
-      "references": ["Luca 6:13", "Faptele Apostolilor 1:21-22"]
-    },
-    {
-      "term": "Biserică",
-      "definition": "Adunarea credincioșilor în Isus Hristos. În Noul Testament, Biserica este descrisă și ca trupul lui Hristos.",
-      "references": ["Matei 16:18", "Efeseni 1:22-23"]
-    },
-    {
-      "term": "Binecuvântare",
-      "definition": "Darul, favoarea sau ajutorul oferit de Dumnezeu. Binecuvântarea poate avea dimensiuni spirituale și materiale.",
-      "references": ["Geneza 12:2", "Efeseni 1:3"]
-    },
-    {
-      "term": "Cădere",
-      "definition": "Neascultarea primilor oameni față de porunca lui Dumnezeu, prin care păcatul a intrat în experiența omenirii.",
-      "references": ["Geneza 3:1-24", "Romani 5:12"]
-    },
-    {
-      "term": "Credință",
-      "definition": "Încrederea în Dumnezeu, în caracterul Său și în promisiunile Sale. Credința adevărată se manifestă prin ascultare.",
-      "references": ["Evrei 11:1", "Romani 10:17"]
-    },
-    {
-      "term": "Cruce",
-      "definition": "Instrumentul răstignirii lui Isus Hristos și simbolul jertfei Sale pentru păcatul omenirii.",
-      "references": ["1 Corinteni 1:18", "Galateni 6:14"]
-    },
-    {
-      "term": "Duhul Sfânt",
-      "definition": "Persoana divină care lucrează în lume și în credincioși, convingând de păcat, călăuzind și mângâind.",
-      "references": ["Ioan 14:26", "Faptele Apostolilor 1:8"]
-    },
-    {
-      "term": "Evanghelie",
-      "definition": "Vestea bună despre Isus Hristos, moartea și învierea Lui și mântuirea oferită prin credință.",
-      "references": ["Marcu 1:1", "1 Corinteni 15:1-4"]
-    },
-    {
-      "term": "Har",
-      "definition": "Favoarea nemeritată a lui Dumnezeu, prin care omul primește mântuirea, nu ca răsplată pentru propriile fapte.",
-      "references": ["Efeseni 2:8-9", "Romani 3:24"]
-    },
-    {
-      "term": "Iertare",
-      "definition": "Eliberarea de vinovăția păcatului prin mila lui Dumnezeu. Credinciosul este chemat să-i ierte și pe ceilalți.",
-      "references": ["1 Ioan 1:9", "Efeseni 4:32"]
-    },
-    {
-      "term": "Împărăția lui Dumnezeu",
-      "definition": "Domnia și stăpânirea lui Dumnezeu. Isus a vestit apropierea Împărăției și a chemat oamenii la pocăință.",
-      "references": ["Matei 6:33", "Marcu 1:15"]
-    },
-    {
-      "term": "Închinare",
-      "definition": "Adorarea și cinstirea lui Dumnezeu prin rugăciune, laudă, ascultare și dedicarea întregii vieți.",
-      "references": ["Ioan 4:23-24", "Romani 12:1"]
-    },
-    {
-      "term": "Înviere",
-      "definition": "Ridicarea din morți. Învierea lui Isus Hristos reprezintă temelia speranței și a credinței creștine.",
-      "references": ["1 Corinteni 15:3-8", "1 Corinteni 15:20"]
-    },
-    {
-      "term": "Isus Hristos",
-      "definition": "Fiul lui Dumnezeu, Mesia cel promis și Mântuitorul lumii. Creștinismul mărturisește moartea și învierea Sa.",
-      "references": ["Ioan 1:1-14", "Ioan 14:6"]
-    },
-    {
-      "term": "Jertfă",
-      "definition": "Of randă adusă lui Dumnezeu. În Noul Testament, moartea lui Hristos este prezentată ca jertfa deplină pentru păcat.",
-      "references": ["Evrei 10:10-14", "Romani 12:1"]
-    },
-    {
-      "term": "Legământ",
-      "definition": "Angajament solemn stabilit de Dumnezeu. Noul Legământ este inaugurat prin sângele lui Isus Hristos.",
-      "references": ["Geneza 9:8-17", "Luca 22:20"]
-    },
-    {
-      "term": "Mântuire",
-      "definition": "Eliberarea omului din păcat și împăcarea cu Dumnezeu prin lucrarea lui Isus Hristos.",
-      "references": ["Efeseni 2:8", "Romani 10:9"]
-    },
-    {
-      "term": "Mesia",
-      "definition": "Unsul lui Dumnezeu, Cel promis în Scripturile Vechiului Testament. Creștinii Îl identifică pe Isus ca Mesia.",
-      "references": ["Ioan 1:41", "Ioan 4:25-26"]
-    },
-    {
-      "term": "Milă",
-      "definition": "Compasiunea și bunătatea manifestate față de cei aflați în nevoie. Dumnezeu este bogat în milă.",
-      "references": ["Efeseni 2:4", "Luca 6:36"]
-    },
-    {
-      "term": "Nădejde",
-      "definition": "Așteptarea plină de încredere în promisiunile lui Dumnezeu și în împlinirea lor.",
-      "references": ["Romani 15:13", "Evrei 6:19"]
-    },
-    {
-      "term": "Păcat",
-      "definition": "Orice gând, atitudine sau faptă care se împotrivește voii și poruncilor lui Dumnezeu.",
-      "references": ["Romani 3:23", "1 Ioan 3:4"]
-    },
-    {
-      "term": "Pace",
-      "definition": "Împăcarea cu Dumnezeu și liniștea pe care El o oferă celor care se încred în Hristos.",
-      "references": ["Ioan 14:27", "Romani 5:1"]
-    },
-    {
-      "term": "Pocăință",
-      "definition": "Schimbarea minții și întoarcerea sinceră de la păcat către Dumnezeu, însoțită de o schimbare a vieții.",
-      "references": ["Faptele Apostolilor 3:19", "2 Corinteni 7:10"]
-    },
-    {
-      "term": "Profet",
-      "definition": "Persoană chemată să transmită mesajul lui Dumnezeu. Profeții au chemat poporul la credincioșie și ascultare.",
-      "references": ["Deuteronomul 18:18", "Ieremia 1:5"]
-    },
-    {
-      "term": "Rugăciune",
-      "definition": "Comunicarea omului cu Dumnezeu prin laudă, mulțumire, mărturisire și cerere.",
-      "references": ["Matei 6:9-13", "Filipeni 4:6"]
-    },
-    {
-      "term": "Sfințenie",
-      "definition": "Consacrarea pentru Dumnezeu și separarea de păcat. Credincioșii sunt chemați să trăiască în sfințenie.",
-      "references": ["1 Petru 1:15-16", "Evrei 12:14"]
-    },
-    {
-      "term": "Smerenie",
-      "definition": "Atitudine de modestie, dependență de Dumnezeu și lipsă de mândrie. Hristos este exemplul suprem de smerenie.",
-      "references": ["Iacov 4:6", "Filipeni 2:3-8"]
-    },
-    {
-      "term": "Viață veșnică",
-      "definition": "Viața oferită prin credința în Isus Hristos, caracterizată prin cunoașterea și comuniunea cu Dumnezeu.",
-      "references": ["Ioan 3:16", "Ioan 17:3"]
-    }
-  ]
-}
+[
+  {"term":"Adevăr","definition":"Realitatea conformă cu caracterul și revelația lui Dumnezeu. Isus Se prezintă drept Adevărul, iar Scriptura mărturisește adevărul divin.","references":["Ioan 14:6","Ioan 17:17","Psalmul 119:160"]},
+  {"term":"Adopție","definition":"Lucrarea prin care Dumnezeu îi primește pe cei credincioși ca fii și fiice ale Sale, oferindu-le o nouă relație cu El.","references":["Romani 8:15-17","Galateni 4:4-7","Efeseni 1:5"]},
+  {"term":"Adunare","definition":"Strângerea laolaltă a credincioșilor pentru închinare, rugăciune, învățătură și părtășie.","references":["Faptele Apostolilor 2:42","Evrei 10:25","1 Corinteni 14:26"]},
+  {"term":"Alegere","definition":"Hotărârea suverană a lui Dumnezeu de a chema și a-Și forma un popor potrivit planului Său.","references":["Efeseni 1:4-5","Romani 8:29-30","1 Petru 1:2"]},
+  {"term":"Altar","definition":"Loc consacrat aducerii jertfelor și închinării înaintea lui Dumnezeu în cadrul practicilor biblice.","references":["Geneza 12:7","Exodul 27:1-8","Evrei 13:10"]},
+  {"term":"Amin","definition":"Expresie de confirmare care înseamnă «așa să fie» sau «cu adevărat». Exprimă acordul și încrederea în Dumnezeu.","references":["Numeri 5:22","1 Corinteni 14:16","Apocalipsa 22:20"]},
+  {"term":"Anghel","definition":"Ființă spirituală creată de Dumnezeu, care Îl slujește și împlinește însărcinările Sale.","references":["Psalmul 103:20","Evrei 1:14","Luca 1:26-28"]},
+  {"term":"Anticrist","definition":"Termen folosit pentru împotrivitorul lui Hristos și pentru cei care neagă adevărul despre El.","references":["1 Ioan 2:18","1 Ioan 2:22","2 Ioan 1:7"]},
+  {"term":"Apostol","definition":"Persoană trimisă cu autoritate și însărcinare. În Noul Testament îi desemnează în special pe trimișii lui Isus.","references":["Luca 6:13","Faptele Apostolilor 1:26","Efeseni 2:20"]},
+  {"term":"Arătare","definition":"Manifestarea sau descoperirea unei realități divine, uneori printr-o vedenie ori o intervenție supranaturală.","references":["Geneza 12:7","Exodul 3:2","Tit 2:13"]},
+  {"term":"Ascultare","definition":"Răspunsul credinciosului la voia și poruncile lui Dumnezeu, izvorât din credință și dragoste.","references":["1 Samuel 15:22","Ioan 14:15","Romani 6:16"]},
+  {"term":"Babilon","definition":"Nume al unui imperiu și al unei cetăți istorice; în anumite texte biblice devine simbol al mândriei și al răzvrătirii împotriva lui Dumnezeu.","references":["Geneza 11:1-9","Daniel 1:1-2","Apocalipsa 17:5"]},
+  {"term":"Binecuvântare","definition":"Favoare, dar sau lucrare bună venită de la Dumnezeu. Poate desemna și rostirea unei urări de bine în Numele Domnului.","references":["Geneza 12:2","Numeri 6:24-26","Efeseni 1:3"]},
+  {"term":"Biserică","definition":"Comunitatea celor care cred în Isus Hristos și Îl mărturisesc ca Domn. Este numită trupul lui Hristos.","references":["Matei 16:18","1 Corinteni 12:27","Efeseni 5:25"]},
+  {"term":"Bunătate","definition":"Calitatea de a manifesta bine, generozitate și îndurare, reflectând caracterul lui Dumnezeu.","references":["Psalmul 23:6","Romani 2:4","Galateni 5:22"]},
+  {"term":"Cădere","definition":"Îndepărtarea omului de ascultarea față de Dumnezeu prin păcat; poate desemna și slăbirea spirituală.","references":["Geneza 3:6","Romani 5:12","1 Corinteni 10:12"]},
+  {"term":"Călăuzire","definition":"Îndrumarea oferită de Dumnezeu prin Cuvântul Său și prin lucrarea Duhului Sfânt.","references":["Psalmul 32:8","Ioan 16:13","Romani 8:14"]},
+  {"term":"Căință","definition":"Durerea sinceră pentru păcat și recunoașterea răului făcut înaintea lui Dumnezeu.","references":["Psalmul 51:17","2 Corinteni 7:10","Iacov 4:8-10"]},
+  {"term":"Chemare","definition":"Inițiativa lui Dumnezeu prin care oamenii sunt invitați să vină la El și să împlinească voia Sa.","references":["Romani 8:30","1 Corinteni 1:9","2 Timotei 1:9"]},
+  {"term":"Cer","definition":"Locuința și sfera prezenței divine, asociată cu domnia lui Dumnezeu și speranța vieții veșnice.","references":["Matei 6:9","2 Corinteni 5:1","Apocalipsa 21:1"]},
+  {"term":"Cina Domnului","definition":"Rânduială instituită de Isus prin pâine și pahar, care amintește de moartea Sa și proclamă jertfa Lui.","references":["Matei 26:26-29","1 Corinteni 11:23-26"]},
+  {"term":"Cinstire","definition":"Atitudine de respect și onoare față de Dumnezeu și față de cei cărora Scriptura le cere să le arătăm respect.","references":["1 Petru 2:17","Romani 12:10","Apocalipsa 4:11"]},
+  {"term":"Comuniune","definition":"Părtășia credincioșilor cu Dumnezeu și unii cu alții prin Isus Hristos.","references":["1 Ioan 1:3","1 Corinteni 10:16-17","Faptele Apostolilor 2:42"]},
+  {"term":"Conștiință","definition":"Facultatea interioară prin care omul își evaluează faptele și gândurile în raport cu binele și răul.","references":["Romani 2:15","1 Timotei 1:5","Evrei 9:14"]},
+  {"term":"Convertire","definition":"Întoarcerea omului de la păcat și de la vechiul mod de viață către Dumnezeu, prin credință.","references":["Faptele Apostolilor 3:19","1 Tesaloniceni 1:9","Iacov 5:19-20"]},
+  {"term":"Credință","definition":"Încrederea în Dumnezeu și în promisiunile Sale, bazată pe caracterul și Cuvântul Său.","references":["Evrei 11:1","Romani 10:17","Efeseni 2:8"]},
+  {"term":"Cruce","definition":"Instrumentul răstignirii lui Isus; simbol al jertfei Sale, al împăcării cu Dumnezeu și al chemării la ucenicie.","references":["Matei 27:32-50","Galateni 6:14","Luca 9:23"]},
+  {"term":"Curăție","definition":"Stare de integritate morală și spirituală, caracterizată prin îndepărtarea de păcat și căutarea voii lui Dumnezeu.","references":["Matei 5:8","1 Timotei 4:12","1 Ioan 3:3"]},
+  {"term":"Dar spiritual","definition":"Capacitate oferită de Duhul Sfânt pentru zidirea comunității și slujirea altora.","references":["Romani 12:6-8","1 Corinteni 12:4-11","1 Petru 4:10"]},
+  {"term":"David","definition":"Rege al Israelului, ales de Dumnezeu și strămoș al lui Isus potrivit genealogiei biblice.","references":["1 Samuel 16:13","2 Samuel 7:12-16","Matei 1:1"]},
+  {"term":"Dedicare","definition":"Consacrarea vieții și a resurselor lui Dumnezeu, cu dorința de a-I sluji cu credincioșie.","references":["Romani 12:1","Coloseni 3:23","2 Corinteni 8:5"]},
+  {"term":"Descoperire","definition":"Acțiunea prin care Dumnezeu face cunoscute adevăruri și planuri care nu ar putea fi cunoscute pe deplin doar prin efort omenesc.","references":["Deuteronomul 29:29","Galateni 1:12","Apocalipsa 1:1"]},
+  {"term":"Diavol","definition":"Potrivnicul spiritual al lui Dumnezeu și al oamenilor, prezentat în Scriptură ca ispititor și înșelător.","references":["Matei 4:1-11","Ioan 8:44","1 Petru 5:8"]},
+  {"term":"Discipol","definition":"Ucenic care învață de la un învățător și îi urmează învățătura și exemplul.","references":["Matei 28:19","Luca 14:27","Ioan 8:31"]},
+  {"term":"Dreptate","definition":"Conformitatea cu ceea ce este drept înaintea lui Dumnezeu; include judecata dreaptă și viața trăită în ascultare.","references":["Psalmul 89:14","Mica 6:8","Romani 3:22"]},
+  {"term":"Duh","definition":"Termen care poate desemna spiritul omului sau o realitate spirituală; sensul exact depinde de contextul biblic.","references":["Ioan 4:24","Romani 8:16","1 Corinteni 2:11"]},
+  {"term":"Duhul Sfânt","definition":"Persoana divină care învață, mângâie, călăuzește și împuternicește credincioșii pentru viața și slujirea creștină.","references":["Ioan 14:26","Ioan 16:13","Faptele Apostolilor 1:8"]},
+  {"term":"Eden","definition":"Grădina în care Dumnezeu i-a așezat pe Adam și Eva; locul începutului relatării biblice despre omenire.","references":["Geneza 2:8-15","Geneza 3:23-24"]},
+  {"term":"Evanghelie","definition":"Vestea bună despre mântuirea oferită de Dumnezeu prin moartea și învierea lui Isus Hristos.","references":["Marcu 1:1","Romani 1:16","1 Corinteni 15:1-4"]},
+  {"term":"Evlavie","definition":"Respect profund față de Dumnezeu, exprimat prin credință, ascultare și o viață consacrată Lui.","references":["1 Timotei 4:7-8","2 Petru 1:6-7"]},
+  {"term":"Făgăduință","definition":"Promisiune făcută de Dumnezeu, pe care El o împlinește potrivit caracterului și planului Său.","references":["Geneza 12:2-3","2 Corinteni 1:20","Evrei 10:23"]},
+  {"term":"Facere","definition":"Cartea întâi a Bibliei, care relatează creația, începuturile omenirii și istoria patriarhilor.","references":["Geneza 1:1","Geneza 12:1-3","Geneza 50:24"]},
+  {"term":"Faptele Apostolilor","definition":"Cartea Noului Testament care relatează răspândirea Evangheliei și lucrarea apostolilor prin puterea Duhului Sfânt.","references":["Faptele Apostolilor 1:8","Faptele Apostolilor 2:1-4"]},
+  {"term":"Fiu al lui Dumnezeu","definition":"Titlu atribuit lui Isus, care exprimă relația Sa unică cu Tatăl și identitatea Sa divină.","references":["Matei 16:16","Ioan 1:34","Ioan 20:31"]},
+  {"term":"Frângerea pâinii","definition":"Expresie folosită pentru masa creștină și părtășia comunității, asociată cu amintirea lui Hristos.","references":["Faptele Apostolilor 2:42","Faptele Apostolilor 20:7","1 Corinteni 10:16"]},
+  {"term":"Generozitate","definition":"Dărnicie manifestată prin oferirea cu bucurie a resurselor pentru binele altora și lucrarea lui Dumnezeu.","references":["2 Corinteni 9:6-8","Proverbele 11:25","Faptele Apostolilor 20:35"]},
+  {"term":"Glorie","definition":"Măreția și splendoarea lui Dumnezeu, care merită cinste, laudă și închinare.","references":["Psalmul 19:1","Ioan 1:14","Romani 11:36"]},
+  {"term":"Golgotă","definition":"Locul din apropierea Ierusalimului unde a fost răstignit Isus Hristos.","references":["Matei 27:33","Marcu 15:22","Ioan 19:17"]},
+  {"term":"Har","definition":"Favoarea nemeritată a lui Dumnezeu oferită omului. Mântuirea este darul Său, primit prin credință.","references":["Romani 3:24","Efeseni 2:8-9","Tit 2:11"]},
+  {"term":"Hristos","definition":"Titlu care înseamnă Unsul și corespunde termenului Mesia. Îl identifică pe Isus drept Cel promis de Dumnezeu.","references":["Ioan 1:41","Faptele Apostolilor 2:36","Matei 16:16"]},
+  {"term":"Iad","definition":"Termen folosit în limbajul teologic pentru judecata finală și pedeapsa celor care se împotrivesc lui Dumnezeu; imaginile biblice sunt solemne și simbolice în anumite pasaje.","references":["Matei 25:46","Apocalipsa 20:14-15","Marcu 9:43-48"]},
+  {"term":"Iertare","definition":"Înlăturarea vinei și a datoriei păcatului. Dumnezeu iartă pe cel care se întoarce la El prin credință.","references":["Psalmul 103:12","Efeseni 1:7","1 Ioan 1:9"]},
+  {"term":"Ierusalim","definition":"Cetate centrală în istoria biblică, loc al templului și al multor evenimente din viața și lucrarea lui Isus.","references":["2 Samuel 5:6-9","Psalmul 122:1-3","Luca 19:41-44"]},
+  {"term":"Iisus Hristos","definition":"Numele Mântuitorului, Fiul lui Dumnezeu și Mesia, prin care este oferită împăcarea omului cu Dumnezeu.","references":["Ioan 1:1-14","Romani 5:8-11","Filipeni 2:9-11"]},
+  {"term":"Iluminare","definition":"Lucrarea prin care Duhul Sfânt ajută omul să înțeleagă și să primească adevărul Scripturii.","references":["Luca 24:45","1 Corinteni 2:12-14","Efeseni 1:17-18"]},
+  {"term":"Împăcare","definition":"Restabilirea relației dintre Dumnezeu și om prin lucrarea lui Isus Hristos.","references":["Romani 5:10-11","2 Corinteni 5:18-19","Coloseni 1:20"]},
+  {"term":"Împărăție","definition":"Domnia și stăpânirea lui Dumnezeu asupra creației și asupra celor care Îl recunosc drept Domn.","references":["Matei 6:33","Luca 17:20-21","Romani 14:17"]},
+  {"term":"Împărăția lui Dumnezeu","definition":"Domnia lui Dumnezeu, manifestată prin dreptate, pace și bucurie în Duhul Sfânt și împlinită pe deplin în planul Său final.","references":["Matei 6:10","Matei 6:33","Romani 14:17"]},
+  {"term":"Închinare","definition":"Cinstirea și adorarea lui Dumnezeu prin rugăciune, laudă, ascultare și dăruirea întregii vieți.","references":["Ioan 4:23-24","Romani 12:1","Psalmul 95:6"]},
+  {"term":"Înviere","definition":"Ridicarea din morți. Învierea lui Isus este temelia speranței creștine și garanția învierii celor credincioși.","references":["Matei 28:6","1 Corinteni 15:20-22","Ioan 11:25"]},
+  {"term":"Ispășire","definition":"Lucrarea prin care păcatul este tratat și relația omului cu Dumnezeu poate fi restabilită prin jertfa lui Hristos.","references":["Romani 3:25","Evrei 2:17","1 Ioan 2:2"]},
+  {"term":"Ispită","definition":"Încercare sau atracție spre păcat. Dumnezeu nu ispitește pe nimeni, dar oferă ajutor pentru a rezista.","references":["Matei 4:1-11","Iacov 1:13-14","1 Corinteni 10:13"]},
+  {"term":"Jertfă","definition":"Dar oferit lui Dumnezeu. Jertfa lui Isus Hristos este unică și suficientă pentru ispășirea păcatelor.","references":["Evrei 9:26-28","Evrei 10:10-14","Efeseni 5:2"]},
+  {"term":"Judecată","definition":"Actul prin care Dumnezeu evaluează drept faptele și viața oamenilor și stabilește verdictul Său.","references":["Eclesiastul 12:14","Romani 14:10-12","Apocalipsa 20:11-12"]},
+  {"term":"Judecător","definition":"Persoană care pronunță hotărâri; în sens suprem, Dumnezeu este Judecătorul drept al întregii lumi.","references":["Geneza 18:25","Psalmul 7:11","Iacov 4:12"]},
+  {"term":"Legământ","definition":"Angajament solemn sau relație stabilită prin promisiune. Biblia vorbește despre legămintele lui Dumnezeu cu oamenii.","references":["Geneza 9:12-16","Ieremia 31:31-34","Luca 22:20"]},
+  {"term":"Lege","definition":"Învățătura și poruncile date de Dumnezeu, în special prin Moise, care descoperă voia Sa și arată păcatul.","references":["Exodul 20:1-17","Psalmul 19:7","Romani 7:7"]},
+  {"term":"Lumină","definition":"Imagine biblică a adevărului, vieții, curăției și prezenței lui Dumnezeu; Isus este numit Lumina lumii.","references":["Ioan 1:4-5","Ioan 8:12","1 Ioan 1:5"]},
+  {"term":"Mărturisire","definition":"Recunoașterea sinceră a păcatului înaintea lui Dumnezeu sau proclamarea publică a credinței în Hristos.","references":["1 Ioan 1:9","Romani 10:9-10","Matei 10:32"]},
+  {"term":"Mângâiere","definition":"Ajutorul și încurajarea oferite de Dumnezeu celor aflați în suferință, prin prezența și promisiunile Sale.","references":["2 Corinteni 1:3-4","Psalmul 23:4","Ioan 14:16-18"]},
+  {"term":"Mântuire","definition":"Eliberarea omului de păcat și de consecințele lui, prin lucrarea lui Isus Hristos. Este darul lui Dumnezeu primit prin credință.","references":["Ioan 3:16-17","Faptele Apostolilor 4:12","Efeseni 2:8-9"]},
+  {"term":"Mântuitor","definition":"Cel care izbăvește și salvează. În Noul Testament, Isus este numit Mântuitorul lumii.","references":["Luca 2:11","Ioan 4:42","Tit 2:13"]},
+  {"term":"Mesia","definition":"Titlu care înseamnă Unsul. Este Cel promis de Dumnezeu și împlinit în Isus Hristos.","references":["Daniel 9:25-26","Ioan 1:41","Ioan 4:25-26"]},
+  {"term":"Milă","definition":"Compasiunea și bunătatea arătate față de cel aflat în nevoie. Dumnezeu este bogat în milă.","references":["Psalmul 103:8","Matei 5:7","Efeseni 2:4"]},
+  {"term":"Minune","definition":"Lucrare extraordinară prin care Dumnezeu Își manifestă puterea și își confirmă mesajul sau mila.","references":["Exodul 14:21-31","Ioan 2:11","Faptele Apostolilor 2:22"]},
+  {"term":"Naștere din nou","definition":"Lucrarea spirituală prin care omul primește o viață nouă de la Dumnezeu prin Duhul Sfânt.","references":["Ioan 3:3-8","Tit 3:5","1 Petru 1:23"]},
+  {"term":"Nădejde","definition":"Așteptare încrezătoare în promisiunile lui Dumnezeu. Nădejdea creștină este întemeiată pe Hristos.","references":["Romani 5:5","Romani 15:13","Evrei 6:19"]},
+  {"term":"Neprihănire","definition":"Stare de dreptate înaintea lui Dumnezeu, primită prin credință în Hristos și manifestată printr-o viață transformată.","references":["Romani 3:22","Romani 5:1","Filipeni 3:9"]},
+  {"term":"Neprihănit","definition":"Persoană considerată dreaptă înaintea lui Dumnezeu; în Noul Testament, dreptatea este legată de credința în Hristos.","references":["Habacuc 2:4","Romani 1:17","Romani 4:5"]},
+  {"term":"Noua creație","definition":"Realitatea unei vieți transformate prin Hristos, în care vechiul mod de existență este înlocuit de unul nou.","references":["2 Corinteni 5:17","Galateni 6:15","Efeseni 4:24"]},
+  {"term":"Noul legământ","definition":"Legământul anunțat de profeți și inaugurat prin Isus Hristos, prin care iertarea și relația cu Dumnezeu sunt oferite prin El.","references":["Ieremia 31:31-34","Luca 22:20","Evrei 8:6-13"]},
+  {"term":"Obediență","definition":"Ascultarea de Dumnezeu și de poruncile Sale; termenul este echivalent cu ascultare.","references":["1 Samuel 15:22","Romani 5:19","Evrei 5:8"]},
+  {"term":"Om nou","definition":"Persoana transformată prin Hristos, chemată să trăiască în dreptate și sfințenie.","references":["Efeseni 4:22-24","Coloseni 3:9-10"]},
+  {"term":"Ospitalitate","definition":"Primirea și îngrijirea cu generozitate a celor care au nevoie de ajutor sau găzduire.","references":["Romani 12:13","Evrei 13:2","1 Petru 4:9"]},
+  {"term":"Pace","definition":"Liniște și împăcare cu Dumnezeu. Pacea lui Hristos poate rămâne în inima credinciosului în încercări.","references":["Ioan 14:27","Romani 5:1","Filipeni 4:7"]},
+  {"term":"Păcat","definition":"Orice gând, cuvânt sau faptă care se împotrivește voii lui Dumnezeu. Păcatul îl desparte pe om de Dumnezeu.","references":["Romani 3:23","Romani 6:23","1 Ioan 3:4"]},
+  {"term":"Părtășie","definition":"Relația de comuniune cu Dumnezeu și cu ceilalți credincioși, bazată pe adevărul Evangheliei.","references":["Faptele Apostolilor 2:42","1 Ioan 1:3","Filipeni 2:1"]},
+  {"term":"Păstor","definition":"Persoană care îngrijește și conduce spiritual comunitatea; imagine folosită și pentru Dumnezeu și Hristos.","references":["Psalmul 23:1","Ioan 10:11","1 Petru 5:2-4"]},
+  {"term":"Pildă","definition":"Povestire sau comparație prin care Isus transmite adevăruri spirituale și morale.","references":["Matei 13:3","Marcu 4:33-34","Luca 15:3-7"]},
+  {"term":"Pocăință","definition":"Schimbarea minții și a direcției vieții, prin întoarcerea sinceră de la păcat către Dumnezeu.","references":["Marcu 1:15","Faptele Apostolilor 3:19","2 Corinteni 7:10"]},
+  {"term":"Post","definition":"Abținerea voluntară de la hrană pentru o vreme, însoțită de căutarea lui Dumnezeu, rugăciune și smerenie.","references":["Matei 6:16-18","Faptele Apostolilor 13:2-3","Isaia 58:6"]},
+  {"term":"Poruncă","definition":"Instrucțiune sau cerință dată de Dumnezeu, care exprimă voia și standardul Său moral.","references":["Exodul 20:1-17","Ioan 14:21","1 Ioan 5:3"]},
+  {"term":"Preoție","definition":"Slujirea de mijlocire și închinare. Noul Testament Îl prezintă pe Hristos ca Mare Preot și credincioșii ca preoție sfântă.","references":["Evrei 4:14-16","Evrei 7:24-27","1 Petru 2:5"]},
+  {"term":"Profet","definition":"Persoană chemată de Dumnezeu să transmită mesajul Său și să cheme poporul la credincioșie.","references":["Deuteronomul 18:18","Ieremia 1:5-9","2 Petru 1:21"]},
+  {"term":"Promisiune","definition":"Cuvânt prin care Dumnezeu garantează o lucrare sau un dar potrivit voii Sale.","references":["2 Petru 1:4","2 Corinteni 1:20","Evrei 10:23"]},
+  {"term":"Proorocie","definition":"Mesaj transmis printr-un profet sub călăuzirea lui Dumnezeu; poate cuprinde avertizare, încurajare sau vestirea unor evenimente.","references":["1 Corinteni 14:3","2 Petru 1:20-21","Amos 3:7"]},
+  {"term":"Răscumpărare","definition":"Eliberarea din robie sau din datorie prin plata unui preț. În teologia creștină, Hristos răscumpără prin jertfa Sa.","references":["Marcu 10:45","Efeseni 1:7","1 Petru 1:18-19"]},
+  {"term":"Răbdare","definition":"Capacitatea de a rămâne statornic în credință și de a suporta încercările fără a renunța la Dumnezeu.","references":["Romani 5:3-4","Iacov 1:3-4","Galateni 5:22"]},
+  {"term":"Regenerare","definition":"Lucrarea lui Dumnezeu prin care omul primește viață spirituală nouă și este înnoit prin Duhul Sfânt.","references":["Ioan 3:5-6","Tit 3:5","1 Petru 1:3"]},
+  {"term":"Regat","definition":"Teritoriu sau comunitate aflată sub conducerea unui rege; în Biblie, regatele omenești sunt adesea comparate cu domnia lui Dumnezeu.","references":["1 Samuel 8:5","Daniel 2:44","Apocalipsa 11:15"]},
+  {"term":"Revelație","definition":"Descoperirea de către Dumnezeu a adevărului despre Sine, despre planul Său și despre mântuire.","references":["Romani 16:25-26","Galateni 1:12","Apocalipsa 1:1"]},
+  {"term":"Răsplată","definition":"Recompensă sau consecință acordată de Dumnezeu potrivit dreptății Sale și credincioșiei oamenilor.","references":["Matei 5:12","1 Corinteni 3:8","Apocalipsa 22:12"]},
+  {"term":"Rugăciune","definition":"Comunicarea omului cu Dumnezeu prin laudă, mulțumire, mărturisire și cerere.","references":["Matei 6:9-13","Filipeni 4:6","1 Tesaloniceni 5:17"]},
+  {"term":"Sabat","definition":"Ziua a șaptea, pusă deoparte în tradiția biblică drept zi de odihnă și consacrare lui Dumnezeu.","references":["Geneza 2:2-3","Exodul 20:8-11","Marcu 2:27"]},
+  {"term":"Sacrificiu","definition":"Actul de a renunța la ceva de valoare sau de a aduce o jertfă; în viața creștină include dăruirea de sine lui Dumnezeu.","references":["Romani 12:1","Evrei 13:15-16","Filipeni 2:17"]},
+  {"term":"Samaritean","definition":"Persoană din comunitatea samariteană, prezentă în mai multe relatări ale Noului Testament.","references":["Luca 10:30-37","Ioan 4:7-9","Faptele Apostolilor 8:5"]},
+  {"term":"Sânge","definition":"În limbajul biblic, sângele reprezintă viața; sângele lui Hristos este asociat cu jertfa și răscumpărarea.","references":["Leviticul 17:11","Matei 26:28","Evrei 9:22"]},
+  {"term":"Sfințenie","definition":"Stare de apartenență și consacrare lui Dumnezeu. Credincioșii sunt chemați să trăiască în curăție și ascultare.","references":["Leviticul 19:2","1 Petru 1:15-16","Evrei 12:14"]},
+  {"term":"Sfințire","definition":"Lucrarea prin care Dumnezeu îl pune deoparte pe credincios pentru Sine și îl transformă treptat în asemănarea lui Hristos.","references":["Ioan 17:17","1 Tesaloniceni 4:3","Evrei 10:10"]},
+  {"term":"Slujire","definition":"Lucrarea făcută pentru Dumnezeu și pentru aproapele, cu dragoste și smerenie.","references":["Marcu 10:45","Galateni 5:13","1 Petru 4:10"]},
+  {"term":"Slujitor","definition":"Persoană care își pune viața și darurile în slujba lui Dumnezeu și a semenilor.","references":["Matei 20:26-28","Romani 12:11","Coloseni 3:23-24"]},
+  {"term":"Slavă","definition":"Măreția, onoarea și strălucirea lui Dumnezeu. Omul este chemat să Îl glorifice prin viața sa.","references":["Psalmul 19:1","Ioan 1:14","1 Corinteni 10:31"]},
+  {"term":"Smerenie","definition":"Atitudine de modestie și dependență de Dumnezeu, fără mândrie sau înălțare de sine.","references":["Mica 6:8","Filipeni 2:3-8","Iacov 4:6"]},
+  {"term":"Speranță","definition":"Așteptare încrezătoare în împlinirea promisiunilor lui Dumnezeu; în Noul Testament este legată de Hristos și înviere.","references":["Romani 8:24-25","1 Petru 1:3","Evrei 6:19"]},
+  {"term":"Statornicie","definition":"Perseverența în credință și ascultare, chiar în fața încercărilor și opoziției.","references":["1 Corinteni 15:58","Coloseni 1:23","Iacov 1:12"]},
+  {"term":"Suveranitate","definition":"Autoritatea supremă a lui Dumnezeu asupra creației, istoriei și împlinirii planului Său.","references":["Psalmul 103:19","Daniel 4:35","Efeseni 1:11"]},
+  {"term":"Temere de Dumnezeu","definition":"Respect profund, reverență și supunere față de Dumnezeu, izvorâte din recunoașterea sfințeniei Sale.","references":["Proverbele 1:7","Eclesiastul 12:13","Faptele Apostolilor 9:31"]},
+  {"term":"Templu","definition":"Loc consacrat închinării și prezenței lui Dumnezeu în istoria lui Israel; Noul Testament folosește imaginea și pentru comunitatea credincioșilor.","references":["1 Împărați 8:10-11","Ioan 2:19-21","1 Corinteni 3:16"]},
+  {"term":"Tată","definition":"Denumire pentru Dumnezeu care exprimă relația Sa cu Fiul și relația de familie pe care o oferă credincioșilor.","references":["Matei 6:9","Ioan 5:19-23","Romani 8:15"]},
+  {"term":"Trinitate","definition":"Învățătura creștină despre un singur Dumnezeu în trei Persoane: Tatăl, Fiul și Duhul Sfânt.","references":["Matei 28:19","2 Corinteni 13:14","1 Petru 1:2"]},
+  {"term":"Trupul lui Hristos","definition":"Imagine biblică pentru Biserică, în care credincioșii sunt mădulare diferite unite într-un singur trup.","references":["Romani 12:4-5","1 Corinteni 12:12-27","Efeseni 4:12"]},
+  {"term":"Ucenic","definition":"Persoană care Îl urmează pe Isus, învață de la El și caută să trăiască potrivit învățăturii Sale.","references":["Matei 4:19","Ioan 8:31","Luca 14:27"]},
+  {"term":"Unitate","definition":"Legătura spirituală dintre credincioși, întemeiată pe credința comună în Hristos și lucrarea Duhului Sfânt.","references":["Ioan 17:21","Efeseni 4:3-6","1 Corinteni 12:12-13"]},
+  {"term":"Uns","definition":"Persoană consacrată pentru o însărcinare prin ungere; titlul Unsul este asociat în mod special cu Mesia.","references":["1 Samuel 16:13","Psalmul 2:2","Luca 4:18"]},
+  {"term":"Ungere","definition":"Rit sau imagine biblică a consacrării pentru o lucrare; în Noul Testament este asociată și cu lucrarea Duhului Sfânt.","references":["Exodul 30:25-30","1 Samuel 16:13","1 Ioan 2:20"]},
+  {"term":"Vedenie","definition":"Experiență prin care Dumnezeu comunică un mesaj sau o descoperire unei persoane.","references":["Daniel 7:1","Faptele Apostolilor 10:9-16","Faptele Apostolilor 16:9"]},
+  {"term":"Viață veșnică","definition":"Viața fără sfârșit oferită de Dumnezeu prin Isus Hristos; înseamnă și cunoașterea și părtășia cu Dumnezeu.","references":["Ioan 3:16","Ioan 17:3","1 Ioan 5:11-12"]},
+  {"term":"Vină","definition":"Răspunderea morală a omului pentru păcatul săvârșit înaintea lui Dumnezeu.","references":["Psalmul 32:5","Romani 3:19","Iacov 2:10"]},
+  {"term":"Viță","definition":"Imagine folosită de Isus pentru a descrie relația vitală dintre El și ucenicii Săi, asemenea mlădițelor care depind de viță.","references":["Ioan 15:1-8"]},
+  {"term":"Voința lui Dumnezeu","definition":"Planul, dorința și hotărârea lui Dumnezeu, pe care credincioșii sunt chemați să le caute și să le împlinească.","references":["Matei 6:10","Romani 12:2","1 Tesaloniceni 5:18"]},
+  {"term":"Zel","definition":"Râvnă și dedicare intensă în slujirea lui Dumnezeu, care trebuie călăuzite de cunoașterea adevărului.","references":["Romani 10:2","Tit 2:14","Galateni 4:18"]},
+  {"term":"Zidire","definition":"Procesul de creștere și întărire spirituală a credincioșilor prin învățătură, dragoste și slujire.","references":["Efeseni 4:12-16","1 Corinteni 14:26","1 Tesaloniceni 5:11"]},
+  {"term":"Zorobabel","definition":"Conducător al poporului întors din exilul babilonian, implicat în reconstruirea templului din Ierusalim.","references":["Ezra 3:2","Hagai 1:1","Zaharia 4:6-10"]},
+  {"term":"Apostazie","definition":"Îndepărtarea sau lepădarea credinței și a adevărului primit.","references":["2 Tesaloniceni 2:3","1 Timotei 4:1","Evrei 3:12"]},
+  {"term":"Balaam","definition":"Personaj biblic cunoscut pentru episodul în care a fost chemat să blesteme Israelul, dar a rostit binecuvântări; este folosit și ca avertisment împotriva rătăcirii.","references":["Numeri 22-24","2 Petru 2:15","Apocalipsa 2:14"]},
+  {"term":"Betel","definition":"Loc biblic al întâlnirii lui Iacov cu Dumnezeu; numele înseamnă «casa lui Dumnezeu».","references":["Geneza 28:10-19","Geneza 35:1-7"]},
+  {"term":"Cana","definition":"Localitate din Galileea unde Isus a făcut primul semn relatat în Evanghelia după Ioan, transformând apa în vin.","references":["Ioan 2:1-11","Ioan 4:46"]},
+  {"term":"Capernaum","definition":"Localitate din Galileea care a devenit un centru important al lucrării publice a lui Isus.","references":["Matei 4:13","Marcu 2:1","Luca 4:31"]},
+  {"term":"Cortul întâlnirii","definition":"Sanctuar mobil folosit de Israel în pustiu, loc al închinării și al manifestării prezenței lui Dumnezeu.","references":["Exodul 25:8-9","Exodul 33:7-11","Evrei 9:2-3"]},
+  {"term":"Creație","definition":"Lucrarea prin care Dumnezeu a adus la existență cerurile, pământul și toate făpturile.","references":["Geneza 1:1","Psalmul 104:24","Coloseni 1:16"]},
+  {"term":"Cununa vieții","definition":"Imagine a răsplătirii promise celor care rămân credincioși lui Dumnezeu în încercări.","references":["Iacov 1:12","Apocalipsa 2:10"]},
+  {"term":"Darul mântuirii","definition":"Mântuirea este oferită de Dumnezeu prin har și nu poate fi câștigată prin meritele omului.","references":["Efeseni 2:8-9","Romani 6:23","Tit 3:5"]},
+  {"term":"Efraim","definition":"Numele unuia dintre fiii lui Iosif și al unui trib al lui Israel; în unele pasaje desemnează regatul de nord.","references":["Geneza 41:52","Geneza 48:13-20","Osea 11:1-8"]},
+  {"term":"Emanuel","definition":"Nume care înseamnă «Dumnezeu este cu noi» și este aplicat lui Isus în Evanghelia după Matei.","references":["Isaia 7:14","Matei 1:22-23"]},
+  {"term":"Exil","definition":"Îndepărtarea poporului Israel din țara sa, în special în urma cuceririlor asiriene și babiloniene.","references":["2 Împărați 17:6","2 Împărați 25:8-11","Psalmul 137:1"]},
+  {"term":"Faraon","definition":"Titlul conducătorilor Egiptului; în relatarea Exodului, faraonul se împotrivește eliberării israeliților.","references":["Exodul 5:1-2","Exodul 12:31-32","Romani 9:17"]},
+  {"term":"Filadelfia","definition":"Una dintre cele șapte biserici cărora li se adresează mesajele din Apocalipsa; este lăudată pentru statornicie.","references":["Apocalipsa 3:7-13"]},
+  {"term":"Ghedeon","definition":"Judecător al Israelului chemat de Dumnezeu să elibereze poporul de madianiți.","references":["Judecători 6:11-16","Judecători 7:1-22","Evrei 11:32"]},
+  {"term":"Iacov","definition":"Patriarh al Israelului, fiul lui Isaac și tatăl celor doisprezece fii care au devenit strămoșii triburilor lui Israel.","references":["Geneza 25:26","Geneza 32:28","Geneza 35:22-26"]},
+  {"term":"Isaac","definition":"Fiul promis lui Avraam și Sarei, purtător al legământului patriarhal.","references":["Geneza 17:19","Geneza 21:1-3","Geneza 26:3-5"]},
+  {"term":"Ierihon","definition":"Cetate cucerită de israeliți în timpul intrării în Canaan, potrivit relatării cărții Iosua.","references":["Iosua 6:1-20","Evrei 11:30"]},
+  {"term":"Iona","definition":"Profet trimis la Ninive, cunoscut pentru episodul cu peștele mare și pentru lecția despre mila lui Dumnezeu.","references":["Iona 1:1-3","Iona 3:1-10","Matei 12:39-41"]},
+  {"term":"Iosif","definition":"Fiul lui Iacov care a ajuns conducător în Egipt și a fost folosit de Dumnezeu pentru salvarea familiei sale în timpul foametei.","references":["Geneza 37:3-28","Geneza 41:39-43","Geneza 50:20"]},
+  {"term":"Ispășitor","definition":"Termen care desemnează lucrarea sau persoana prin care vina păcatului este tratată; în credința creștină, Hristos este jertfa ispășitoare.","references":["Romani 3:25","1 Ioan 2:2","Evrei 9:26"]},
+  {"term":"Levi","definition":"Unul dintre fiii lui Iacov; numele este asociat cu tribul din care proveneau leviții, slujitorii sanctuarului.","references":["Geneza 29:34","Numeri 3:5-10","Deuteronomul 10:8"]},
+  {"term":"Madianiți","definition":"Popor care a asuprit Israelul în perioada judecătorilor și împotriva căruia Ghedeon a fost chemat să lupte.","references":["Judecători 6:1-6","Judecători 7:19-25"]},
+  {"term":"Maranata","definition":"Expresie aramaică folosită în Noul Testament, înțeleasă ca o invocare a venirii Domnului.","references":["1 Corinteni 16:22"]},
+  {"term":"Nazaret","definition":"Localitate din Galileea în care a crescut Isus și de unde era cunoscut în copilărie.","references":["Matei 2:23","Luca 2:39-40","Luca 4:16"]},
+  {"term":"Ninive","definition":"Cetate importantă a Asiriei, către care Dumnezeu l-a trimis pe profetul Iona să vestească pocăința.","references":["Iona 1:2","Iona 3:4-10","Naum 1:1"]},
+  {"term":"Paște","definition":"Sărbătoarea care comemorează eliberarea israeliților din robia Egiptului; în Noul Testament este legată de moartea lui Hristos.","references":["Exodul 12:1-14","Luca 22:7-20","1 Corinteni 5:7"]},
+  {"term":"Pavel","definition":"Apostol al lui Isus Hristos, misionar și autor al mai multor epistole din Noul Testament.","references":["Faptele Apostolilor 9:1-19","Romani 1:1","2 Timotei 4:7"]},
+  {"term":"Pentecost","definition":"Sărbătoare evreiască la cincizeci de zile după Paște; în Faptele Apostolilor este momentul coborârii Duhului Sfânt peste ucenici.","references":["Leviticul 23:15-21","Faptele Apostolilor 2:1-4"]},
+  {"term":"Sion","definition":"Nume asociat cu Ierusalimul și cu locul prezenței și domniei lui Dumnezeu; apare și ca imagine a cetății cerești.","references":["Psalmul 2:6","Psalmul 87:2","Evrei 12:22"]},
+  {"term":"Șabat","definition":"Termen ebraic pentru odihna zilei a șaptea, asociată cu creația și legământul lui Dumnezeu cu Israel.","references":["Geneza 2:2-3","Exodul 20:8-11","Deuteronomul 5:12-15"]},
+  {"term":"Șilo","definition":"Loc din Canaan unde a fost așezat cortul întâlnirii și unde Israel se închina înainte de construirea templului din Ierusalim.","references":["Iosua 18:1","1 Samuel 1:3","Ieremia 7:12"]},
+  {"term":"Țara promisă","definition":"Țara Canaanului promisă de Dumnezeu lui Avraam și urmașilor săi, simbol al credincioșiei divine față de legământ.","references":["Geneza 12:7","Geneza 17:8","Iosua 21:43-45"]}
+]
