@@ -15,6 +15,16 @@
  --muted:#758196;--accent:#bd9146;--navy:#172b46;
  --border:#e4e8ee;
 }
+body.sepia{
+ --bg:#f4ecd8;--panel:#fbf5e6;--text:#3b2f1e;
+ --muted:#7a6a53;--accent:#9e6b24;--navy:#4a3519;
+ --border:#e0d3b8;
+}
+body.dark{
+ --bg:#12161f;--panel:#1b2230;--text:#e6eaf2;
+ --muted:#8f9bb3;--accent:#d4a559;--navy:#0d131d;
+ --border:#2b3548;
+}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,serif}
 header{background:var(--navy);color:white;padding:15px;position:sticky;top:0;z-index:5}
@@ -28,7 +38,7 @@ h2{font-size:21px;margin:0 0 14px}
 h3{margin:0 0 10px}
 button,input,select,textarea{font:inherit}
 button{border:0;border-radius:10px;padding:11px 14px;background:var(--navy);color:white;cursor:pointer}
-button.secondary{background:#e9edf3;color:var(--navy)}
+button.secondary{background:#e9edf3;color:#172b46}
 button.gold{background:var(--accent);color:white}
 input,select,textarea{width:100%;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--panel);color:var(--text);margin:5px 0 12px}
 textarea{min-height:110px;resize:vertical}
@@ -49,22 +59,29 @@ textarea{min-height:110px;resize:vertical}
 .commentary-section{padding:12px 0;border-bottom:1px solid var(--border);line-height:1.7;overflow-wrap:anywhere}
 .commentary-section:last-child{border-bottom:0}
 .commentary-section h3{margin-bottom:7px}
-.commentary-entry{display:block;width:100%;text-align:left;margin:7px 0;background:#e9edf3;color:var(--navy)}
+.commentary-entry{display:block;width:100%;text-align:left;margin:7px 0;background:#e9edf3;color:#172b46}
 .study-card{padding:14px;border:1px solid var(--border);border-radius:12px;margin:10px 0;background:var(--panel)}
 .study-section{padding:13px 0;border-bottom:1px solid var(--border);line-height:1.75;overflow-wrap:anywhere}
 .study-section:last-child{border-bottom:0}
 .study-section h3{color:var(--accent);margin-bottom:8px}
 .study-intro{background:#f5f0e6;border-left:4px solid var(--accent);padding:13px;border-radius:8px;line-height:1.7;margin:12px 0;color:#202b3b}
-.study-reference{padding:10px;background:#f3f5f8;border-radius:8px;margin:7px 0;line-height:1.6}
+.study-reference{padding:10px;background:#f3f5f8;border-radius:8px;margin:7px 0;line-height:1.6;color:#202b3b}
 .study-question{padding:10px 0;border-bottom:1px solid var(--border);line-height:1.6}
-.aux-folder{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:15px;margin:9px 0;background:#e9edf3;color:var(--navy);border:1px solid var(--border);border-radius:12px;font-weight:bold}
+.aux-folder{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:15px;margin:9px 0;background:#e9edf3;color:#172b46;border:1px solid var(--border);border-radius:12px;font-weight:bold}
 .aux-folder span{font-size:24px}
-.aux-folder small{display:block;font-weight:normal;color:var(--muted);margin-top:3px}
+.aux-folder small{display:block;font-weight:normal;color:#758196;margin-top:3px}
 .table-wrap{overflow-x:auto;margin:10px 0;border:1px solid var(--border);border-radius:10px}
 table.aux-table{width:100%;border-collapse:collapse;font-size:15px}
 table.aux-table th,table.aux-table td{padding:10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
 table.aux-table th{background:var(--navy);color:white}
 .aux-img{max-width:100%;border-radius:10px;margin:10px 0;display:block}
+details.aux-item{background:var(--panel);border:1px solid var(--border);border-radius:12px;margin:10px 0;overflow:hidden}
+details.aux-item summary{padding:14px 16px;font-weight:bold;font-size:17px;color:var(--text);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;user-select:none}
+details.aux-item summary::-webkit-details-marker{display:none}
+details.aux-item summary::after{content:'+';font-size:22px;color:var(--accent);font-weight:bold;margin-left:10px}
+details.aux-item[open] summary::after{content:'−'}
+details.aux-item[open] summary{border-bottom:1px solid var(--border);background:rgba(189,145,70,0.12)}
+.aux-item-body{padding:15px}
 nav{position:fixed;bottom:0;left:0;right:0;background:var(--panel);border-top:1px solid var(--border);display:flex;overflow-x:auto;justify-content:flex-start;padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:10}
 nav button{flex:0 0 68px;background:transparent;color:var(--muted);padding:6px 3px;font-size:11px}
 nav button span{display:block;font-size:19px;margin-bottom:3px}
@@ -317,7 +334,7 @@ const names={
 
 function normalize(value){
  return String(value||"").toLowerCase().normalize("NFD")
-  .replace(/[\u0300-\u036f]/g,"").trim();
+  .replace(/[̀-ͯ]/g,"").trim();
 }
 
 function showPage(id){
@@ -364,34 +381,35 @@ async function openAuxFolder(folderKey){
    return;
   }
 
-  items.forEach(item=>{
-   const card=document.createElement("div");
-   card.className="study-card";
+  items.forEach((item,index)=>{
+   const details=document.createElement("details");
+   details.className="aux-item";
 
-   if(item.title){
-    const h3=document.createElement("h3");
-    h3.style.color="var(--accent)";
-    h3.textContent=item.title;
-    card.appendChild(h3);
-   }
+   const summary=document.createElement("summary");
+   summary.textContent=item.title||item.titlu||item.nume||("Material "+(index+1));
+   details.appendChild(summary);
+
+   const body=document.createElement("div");
+   body.className="aux-item-body";
+
    if(item.summary||item.description){
     const p=document.createElement("p");
     p.className="study-intro";
     p.textContent=item.summary||item.description;
-    card.appendChild(p);
+    body.appendChild(p);
    }
    if(item.image){
     const img=document.createElement("img");
     img.src=item.image;
     img.alt=item.title||"Imagine";
     img.className="aux-img";
-    card.appendChild(img);
+    body.appendChild(img);
    }
    if(item.content){
-    const body=document.createElement("p");
-    body.style.lineHeight="1.7";
-    body.textContent=item.content;
-    card.appendChild(body);
+    const contentP=document.createElement("p");
+    contentP.style.lineHeight="1.7";
+    contentP.textContent=item.content;
+    body.appendChild(contentP);
    }
    if(Array.isArray(item.headers)&&Array.isArray(item.rows)){
     const wrap=document.createElement("div");
@@ -420,15 +438,17 @@ async function openAuxFolder(folderKey){
     });
     table.appendChild(tbody);
     wrap.appendChild(table);
-    card.appendChild(wrap);
+    body.appendChild(wrap);
    }
    if(item.references){
     const ref=document.createElement("p");
     ref.className="muted";
     ref.textContent="Referințe: "+item.references;
-    card.appendChild(ref);
+    body.appendChild(ref);
    }
-   box.appendChild(card);
+
+   details.appendChild(body);
+   box.appendChild(details);
   });
  }catch(err){
   box.innerHTML="<p class='muted'>Eroare la încărcare: "+err.message+"</p>";
@@ -818,139 +838,93 @@ function fillStudyChapters(){
 function openCurrentStudy(){
  if(!studyEntries.length){
   showPage("study");
-  document.getElementById("studyDetail").textContent="Studiile nu sunt încărcate.";
   return;
  }
- const match=studyEntries.find(item=>
-  normalize(item.book)===normalize(currentBook)&&String(item.chapter)===String(currentChapter)
- );
  showPage("study");
- if(match){
-  document.getElementById("studyBook").value=String(match.book);
+ const bookSelect=document.getElementById("studyBook");
+ const chapterSelect=document.getElementById("studyChapter");
+ if([...bookSelect.options].some(o=>o.value===currentBook)){
+  bookSelect.value=currentBook;
   fillStudyChapters();
-  document.getElementById("studyChapter").value=String(match.chapter);
-  displayStudy(match);
- }else{
-  document.getElementById("studyDetail").textContent=
-   "Studiul pentru "+(names[currentBook]||currentBook)+" capitolul "+currentChapter+" nu este încă pregătit.";
+  if([...chapterSelect.options].some(o=>o.value===currentChapter)){
+   chapterSelect.value=currentChapter;
+  }
  }
+ searchStudy();
 }
 
 function searchStudy(){
  const book=document.getElementById("studyBook").value;
  const chapter=document.getElementById("studyChapter").value;
- const item=studyEntries.find(entry=>
-  normalize(entry.book)===normalize(book)&&String(entry.chapter)===String(chapter)
- );
- if(!item){
-  document.getElementById("studyDetail").textContent="Nu există încă un studiu pentru acest capitol.";
-  return;
- }
- displayStudy(item);
-}
-
-function studyField(card,label,value){
- if(value===undefined||value===null||value==="")return;
- const section=document.createElement("div");section.className="study-section";
- const heading=document.createElement("h3");heading.textContent=label;
- const content=document.createElement("div");
- if(Array.isArray(value)){
-  value.forEach(entry=>{
-   const line=document.createElement("p");
-   line.textContent=typeof entry==="object"?Object.entries(entry).map(([k,v])=>k+": "+v).join(" — "):String(entry);
-   content.appendChild(line);
-  });
- }else if(typeof value==="object"){
-  Object.entries(value).forEach(([key,val])=>{
-   const line=document.createElement("p");
-   line.textContent=key+": "+(Array.isArray(val)?val.join("; "):String(val));
-   content.appendChild(line);
-  });
- }else content.textContent=String(value);
- section.append(heading,content);card.appendChild(section);
-}
-
-function displayStudy(item){
  const box=document.getElementById("studyDetail");
  box.innerHTML="";
- const card=document.createElement("div");card.className="study-card";
+ const item=studyEntries.find(s=>String(s.book)===book&&String(s.chapter)===chapter);
+ if(!item){
+  box.innerHTML="<p class='muted'>Nu există studiu pentru acest capitol.</p>";
+  return;
+ }
+ const card=document.createElement("div");
+ card.className="study-card";
  const title=document.createElement("h2");
- title.textContent=(names[item.book]||item.book)+" – Capitolul "+item.chapter;
+ title.textContent=(names[book]||book)+" – Capitolul "+chapter+(item.title?": "+item.title:"");
  card.appendChild(title);
 
- const intro=item.introduction||item.introducere;
- if(intro){
-  const introBox=document.createElement("div");introBox.className="study-intro";
-  introBox.textContent=intro;card.appendChild(introBox);
+ if(item.introduction||item.intro||item.summary){
+  const intro=document.createElement("div");
+  intro.className="study-intro";
+  intro.textContent=item.introduction||item.intro||item.summary;
+  card.appendChild(intro);
  }
 
- const fields=[
-  ["Context istoric",["historical_context","context_istoric","context"]],
-  ["Explicarea capitolului",["explanation","explicatie","explanations","explicatii"]],
-  ["Structura capitolului",["structure","structura"]],
-  ["Teme principale",["themes","teme"]],
-  ["Aplicare practică",["application","practical_application","aplicare"]],
-  ["Versete-cheie",["key_verses","verses","versete_cheie"]],
-  ["Întrebări pentru reflecție",["reflection_questions","questions","intrebari"]],
-  ["Rugăciune",["prayer","rugaciune"]]
- ];
+ const skip={book:1,chapter:1,title:1,introduction:1,intro:1,summary:1};
+ Object.entries(item).forEach(([key,val])=>{
+  if(skip[key]||val===undefined||val===null||val==="")return;
+  const sec=document.createElement("div");
+  sec.className="study-section";
+  const h3=document.createElement("h3");
+  h3.textContent=key.replace(/_/g," ").replace(/^./,s=>s.toUpperCase());
+  sec.appendChild(h3);
 
- fields.forEach(([label,keys])=>{
-  for(const key of keys){
-   if(item[key]!==undefined&&item[key]!==null&&item[key]!==""){
-    studyField(card,label,item[key]);break;
-   }
+  if(Array.isArray(val)){
+   val.forEach(entry=>{
+    const p=document.createElement("div");
+    p.className=key.includes("question")||key.includes("intreb")?"study-question":"study-reference";
+    p.textContent=typeof entry==="object"?JSON.stringify(entry):String(entry);
+    sec.appendChild(p);
+   });
+  }else if(typeof val==="object"){
+   const p=document.createElement("p");
+   p.textContent=JSON.stringify(val,null,2);
+   sec.appendChild(p);
+  }else{
+   const p=document.createElement("p");
+   p.textContent=String(val);
+   sec.appendChild(p);
   }
+  card.appendChild(sec);
  });
-
- const known=["book","chapter","introduction","introducere","historical_context","context_istoric","context","explanation","explicatie","explanations","explicatii","structure","structura","themes","teme","application","practical_application","aplicare","key_verses","verses","versete_cheie","reflection_questions","questions","intrebari","prayer","rugaciune"];
- Object.entries(item).forEach(([key,value])=>{
-  if(known.includes(key)||value===undefined||value===null||value==="")return;
-  studyField(card,key.replace(/_/g," ").replace(/^./,s=>s.toUpperCase()),value);
- });
- if(card.children.length===1){
-  studyField(card,"Studiu","Nu au fost găsite secțiuni de studiu în acest capitol.");
- }
  box.appendChild(card);
- window.scrollTo(0,0);
 }
 
-/* SETĂRI */
+/* SETĂRI ȘI INIȚIALIZARE */
 function changeFont(size){
- document.querySelectorAll(".verse").forEach(v=>v.style.fontSize=size+"px");
  localStorage.setItem("bsp_font",size);
+ document.querySelectorAll(".verse").forEach(v=>v.style.fontSize=size+"px");
 }
+
 function changeTheme(theme){
- const root=document.documentElement;
- if(theme==="dark"){
-  root.style.setProperty("--bg","#151b24");root.style.setProperty("--panel","#222c39");
-  root.style.setProperty("--text","#f0f2f5");root.style.setProperty("--border","#394657");
- }else if(theme==="sepia"){
-  root.style.setProperty("--bg","#eee4d0");root.style.setProperty("--panel","#faf2df");
-  root.style.setProperty("--text","#493b2c");root.style.setProperty("--border","#e1d3b9");
- }else{
-  root.style.setProperty("--bg","#f3f5f8");root.style.setProperty("--panel","#ffffff");
-  root.style.setProperty("--text","#202b3b");root.style.setProperty("--border","#e4e8ee");
- }
  localStorage.setItem("bsp_theme",theme);
-}
-function restoreSettings(){
- const font=localStorage.getItem("bsp_font")||"17";
- const theme=localStorage.getItem("bsp_theme")||"light";
- document.getElementById("fontSize").value=font;
- document.getElementById("theme").value=theme;
- changeTheme(theme);
+ document.body.classList.remove("sepia","dark");
+ if(theme==="sepia"||theme==="dark")document.body.classList.add(theme);
 }
 
-if("serviceWorker" in navigator){
- window.addEventListener("load",()=>{
-  navigator.serviceWorker.register("./sw.js").catch(error=>{
-   console.error("Service worker:",error);
-  });
- });
-}
+const savedFont=localStorage.getItem("bsp_font")||"17";
+document.getElementById("fontSize").value=savedFont;
 
-restoreSettings();
+const savedTheme=localStorage.getItem("bsp_theme")||"light";
+document.getElementById("theme").value=savedTheme;
+changeTheme(savedTheme);
+
 loadBible();
 loadDictionary();
 loadCommentaries();
