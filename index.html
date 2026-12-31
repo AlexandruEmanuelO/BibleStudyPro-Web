@@ -54,9 +54,17 @@ textarea{min-height:110px;resize:vertical}
 .study-section{padding:13px 0;border-bottom:1px solid var(--border);line-height:1.75;overflow-wrap:anywhere}
 .study-section:last-child{border-bottom:0}
 .study-section h3{color:var(--accent);margin-bottom:8px}
-.study-intro{background:#f5f0e6;border-left:4px solid var(--accent);padding:13px;border-radius:8px;line-height:1.7;margin:12px 0}
+.study-intro{background:#f5f0e6;border-left:4px solid var(--accent);padding:13px;border-radius:8px;line-height:1.7;margin:12px 0;color:#202b3b}
 .study-reference{padding:10px;background:#f3f5f8;border-radius:8px;margin:7px 0;line-height:1.6}
 .study-question{padding:10px 0;border-bottom:1px solid var(--border);line-height:1.6}
+.aux-folder{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:15px;margin:9px 0;background:#e9edf3;color:var(--navy);border:1px solid var(--border);border-radius:12px;font-weight:bold}
+.aux-folder span{font-size:24px}
+.aux-folder small{display:block;font-weight:normal;color:var(--muted);margin-top:3px}
+.table-wrap{overflow-x:auto;margin:10px 0;border:1px solid var(--border);border-radius:10px}
+table.aux-table{width:100%;border-collapse:collapse;font-size:15px}
+table.aux-table th,table.aux-table td{padding:10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+table.aux-table th{background:var(--navy);color:white}
+.aux-img{max-width:100%;border-radius:10px;margin:10px 0;display:block}
 nav{position:fixed;bottom:0;left:0;right:0;background:var(--panel);border-top:1px solid var(--border);display:flex;overflow-x:auto;justify-content:flex-start;padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:10}
 nav button{flex:0 0 68px;background:transparent;color:var(--muted);padding:6px 3px;font-size:11px}
 nav button span{display:block;font-size:19px;margin-bottom:3px}
@@ -90,18 +98,21 @@ nav button.active{color:var(--accent);font-weight:bold}
    <button onclick="showPage('study')">📖 Studiu pe capitole</button>
   </div>
   <div class="row" style="margin-top:8px">
-   <button onclick="showPage('search')">Căutare</button>
-   <button onclick="showPage('notes')">Notițe</button>
+   <button class="gold" onclick="showPage('auxiliary')">🗂 Materiale Auxiliare</button>
+   <button onclick="showPage('search')">🔎 Căutare</button>
   </div>
   <div class="row" style="margin-top:8px">
-   <button onclick="showPage('bookmarks')">Marcaje</button>
+   <button onclick="showPage('notes')">📝 Notițe</button>
+   <button onclick="showPage('bookmarks')">🔖 Marcaje</button>
+  </div>
+  <div class="row" style="margin-top:8px">
    <button onclick="showPage('settings')">⚙ Setări</button>
   </div>
  </div>
  <div class="card">
   <h3>Despre BibleStudyPro Web</h3>
   <p class="muted">Instrument pentru citirea, căutarea și aprofundarea Scripturii.</p>
-  <p class="muted">Biblie, dicționar teologic, concordanță, comentarii și studii pe capitole.</p>
+  <p class="muted">Biblie, dicționar teologic, concordanță, comentarii, studii pe capitole și materiale auxiliare.</p>
  </div>
 </section>
 
@@ -176,6 +187,43 @@ nav button.active{color:var(--accent);font-weight:bold}
  </div>
 </section>
 
+<section id="auxiliary" class="hidden">
+ <div class="card" id="auxHome">
+  <h2>🗂 Materiale Auxiliare</h2>
+  <p class="muted">Alege o categorie pentru a explora resursele de studiu:</p>
+
+  <button class="aux-folder" onclick="openAuxFolder('popoare')">
+   <span>🌍</span>
+   <div>
+    Popoarele Bibliei
+    <small>Istoria, originea și contextul popoarelor menționate în Scriptură</small>
+   </div>
+  </button>
+
+  <button class="aux-folder" onclick="openAuxFolder('generale')">
+   <span>📁</span>
+   <div>
+    Materiale generale
+    <small>Sinteze, introduceri, cronologii și ghiduri de studiu</small>
+   </div>
+  </button>
+
+  <button class="aux-folder" onclick="openAuxFolder('imagini')">
+   <span>📊</span>
+   <div>
+    Imagini și tabele
+    <small>Tabele comparative, scheme, hărți și ilustrații biblice</small>
+   </div>
+  </button>
+ </div>
+
+ <div class="card hidden" id="auxDetail">
+  <button class="secondary" style="margin-bottom:12px" onclick="closeAuxFolder()">← Înapoi la Materiale Auxiliare</button>
+  <h2 id="auxTitle"></h2>
+  <div id="auxContent"></div>
+ </div>
+</section>
+
 <section id="notes" class="hidden">
  <div class="card">
   <h2>📝 Notițele mele</h2>
@@ -204,7 +252,7 @@ nav button.active{color:var(--accent);font-weight:bold}
    <option value="sepia">Sepia</option>
    <option value="dark">Întunecat</option>
   </select>
-  <p class="muted">BibleStudyPro Web – versiunea 1.4</p>
+  <p class="muted">BibleStudyPro Web – versiunea 1.5</p>
  </div>
 </section>
 </main>
@@ -217,6 +265,7 @@ nav button.active{color:var(--accent);font-weight:bold}
  <button data-page="concordance" onclick="showPage('concordance')"><span>🔍</span>Concordanță</button>
  <button data-page="commentary" onclick="showPage('commentary')"><span>📜</span>Comentarii</button>
  <button data-page="study" onclick="showPage('study')"><span>📖</span>Studiu</button>
+ <button data-page="auxiliary" onclick="showPage('auxiliary')"><span>🗂</span>Auxiliare</button>
  <button data-page="notes" onclick="showPage('notes')"><span>📝</span>Notițe</button>
  <button data-page="bookmarks" onclick="showPage('bookmarks')"><span>🔖</span>Marcaje</button>
  <button data-page="settings" onclick="showPage('settings')"><span>⚙</span>Setări</button>
@@ -284,7 +333,112 @@ function showPage(id){
  if(id==="dictionary")showDictionaryList();
  if(id==="commentary")searchCommentaries();
  if(id==="study")prepareStudySelectors();
+ if(id==="auxiliary")closeAuxFolder();
  window.scrollTo(0,0);
+}
+
+/* MATERIALE AUXILIARE */
+const auxConfig={
+ popoare:{title:"🌍 Popoarele Bibliei",file:"./popoare.json"},
+ generale:{title:"📁 Materiale generale",file:"./materiale_generale.json"},
+ imagini:{title:"📊 Imagini și tabele",file:"./imagini_tabele.json"}
+};
+
+async function openAuxFolder(folderKey){
+ const config=auxConfig[folderKey];
+ if(!config)return;
+ document.getElementById("auxHome").classList.add("hidden");
+ document.getElementById("auxDetail").classList.remove("hidden");
+ document.getElementById("auxTitle").textContent=config.title;
+ const box=document.getElementById("auxContent");
+ box.innerHTML="<p class='muted'>Se încarcă materialele...</p>";
+
+ try{
+  const res=await fetch(config.file+"?v="+Date.now(),{cache:"no-store"});
+  if(!res.ok)throw new Error("Fișierul "+config.file+" nu a fost găsit (HTTP "+res.status+").");
+  const items=await res.json();
+  box.innerHTML="";
+
+  if(!Array.isArray(items)||!items.length){
+   box.innerHTML="<p class='muted'>Nu există încă materiale în acest folder.</p>";
+   return;
+  }
+
+  items.forEach(item=>{
+   const card=document.createElement("div");
+   card.className="study-card";
+
+   if(item.title){
+    const h3=document.createElement("h3");
+    h3.style.color="var(--accent)";
+    h3.textContent=item.title;
+    card.appendChild(h3);
+   }
+   if(item.summary||item.description){
+    const p=document.createElement("p");
+    p.className="study-intro";
+    p.textContent=item.summary||item.description;
+    card.appendChild(p);
+   }
+   if(item.image){
+    const img=document.createElement("img");
+    img.src=item.image;
+    img.alt=item.title||"Imagine";
+    img.className="aux-img";
+    card.appendChild(img);
+   }
+   if(item.content){
+    const body=document.createElement("p");
+    body.style.lineHeight="1.7";
+    body.textContent=item.content;
+    card.appendChild(body);
+   }
+   if(Array.isArray(item.headers)&&Array.isArray(item.rows)){
+    const wrap=document.createElement("div");
+    wrap.className="table-wrap";
+    const table=document.createElement("table");
+    table.className="aux-table";
+    const thead=document.createElement("thead");
+    const trHead=document.createElement("tr");
+    item.headers.forEach(h=>{
+     const th=document.createElement("th");
+     th.textContent=h;
+     trHead.appendChild(th);
+    });
+    thead.appendChild(trHead);
+    table.appendChild(thead);
+
+    const tbody=document.createElement("tbody");
+    item.rows.forEach(row=>{
+     const tr=document.createElement("tr");
+     row.forEach(cell=>{
+      const td=document.createElement("td");
+      td.textContent=cell;
+      tr.appendChild(td);
+     });
+     tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    wrap.appendChild(table);
+    card.appendChild(wrap);
+   }
+   if(item.references){
+    const ref=document.createElement("p");
+    ref.className="muted";
+    ref.textContent="Referințe: "+item.references;
+    card.appendChild(ref);
+   }
+   box.appendChild(card);
+  });
+ }catch(err){
+  box.innerHTML="<p class='muted'>Eroare la încărcare: "+err.message+"</p>";
+ }
+ window.scrollTo(0,0);
+}
+
+function closeAuxFolder(){
+ document.getElementById("auxDetail").classList.add("hidden");
+ document.getElementById("auxHome").classList.remove("hidden");
 }
 
 async function loadBible(){
