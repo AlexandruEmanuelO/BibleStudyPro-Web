@@ -1,1 +1,663 @@
 
+[
+  {
+    "book":"Geneza",
+    "author":"Moise, potrivit tradiției biblice.",
+    "period":"Evenimentele descrise încep cu creația și ajung până la perioada patriarhilor.",
+    "purpose":"Prezintă începuturile lumii, ale omenirii, ale păcatului și ale planului lui Dumnezeu de mântuire.",
+    "structure":"Creația și căderea; potopul; Babel; Avraam; Isaac; Iacov; Iosif.",
+    "themes":"Creația, păcatul, credința, legământul, promisiunea și providența divină.",
+    "application":"Dumnezeu este Creatorul tuturor lucrurilor și Își păstrează promisiunile chiar și atunci când oamenii trec prin încercări.",
+    "references":"Geneza 1:1; 12:1-3; 50:20"
+  },
+  {
+    "book":"Exodul",
+    "author":"Moise, potrivit tradiției biblice.",
+    "period":"Perioada eliberării israeliților din robia Egiptului și a călătoriei spre Sinai.",
+    "purpose":"Arată cum Dumnezeu Își eliberează poporul și încheie un legământ cu acesta.",
+    "structure":"Robia în Egipt; chemarea lui Moise; plăgile; Paștele; trecerea Mării Roșii; Sinai și Cortul întâlnirii.",
+    "themes":"Eliberarea, răscumpărarea, ascultarea, legea și prezența lui Dumnezeu.",
+    "application":"Dumnezeu aude strigătul celor aflați în suferință și poate deschide drum acolo unde omul nu vede nicio ieșire.",
+    "references":"Exodul 3:7-8; 12:13; 14:13-14; 20:1-17"
+  },
+  {
+    "book":"Leviticul",
+    "author":"Moise, potrivit tradiției biblice.",
+    "period":"Perioada petrecută de Israel la muntele Sinai.",
+    "purpose":"Explică regulile închinării, ale jertfelor și ale vieții sfinte înaintea lui Dumnezeu.",
+    "structure":"Jertfele; preoția; curăția; Ziua Ispășirii; sărbătorile; poruncile pentru viața sfântă.",
+    "themes":"Sfințenia, ispășirea, curățirea, preoția și apropierea de Dumnezeu.",
+    "application":"Închinarea adevărată trebuie să fie însoțită de sfințenie, respect și ascultare.",
+    "references":"Leviticul 17:11; 19:2; 20:26"
+  },
+  {
+    "book":"Numeri",
+    "author":"Moise, potrivit tradiției biblice.",
+    "period":"Călătoria Israelului prin pustiu, înainte de intrarea în Canaan.",
+    "purpose":"Prezintă încercările poporului și consecințele necredinței, dar și fidelitatea lui Dumnezeu.",
+    "structure":"Numărătoarea poporului; organizarea taberei; răzvrătirea; călătoria prin pustiu; pregătirea pentru Canaan.",
+    "themes":"Credința, răbdarea, disciplina, conducerea și promisiunile lui Dumnezeu.",
+    "application":"Necredința și nemulțumirea pot împiedica omul să înainteze, dar Dumnezeu rămâne credincios.",
+    "references":"Numeri 6:24-26; 14:18-24; 23:19"
+  },
+  {
+    "book":"Deuteronomul",
+    "author":"Moise, potrivit tradiției biblice.",
+    "period":"Discursurile lui Moise înainte de intrarea Israelului în Canaan.",
+    "purpose":"Reamintește legea și cheamă poporul la iubire și ascultare față de Dumnezeu.",
+    "structure":"Privire asupra călătoriei; repetarea legii; binecuvântări și avertismente; ultimele cuvinte ale lui Moise.",
+    "themes":"Legământul, iubirea de Dumnezeu, ascultarea și alegerea dintre viață și moarte.",
+    "application":"Credința trebuie transmisă generațiilor următoare și trăită în fiecare zi.",
+    "references":"Deuteronomul 6:4-9; 10:12; 30:19-20"
+  },
+  {
+    "book":"Iosua",
+    "author":"Tradițional asociată cu Iosua.",
+    "period":"Cucerirea și împărțirea țării Canaanului.",
+    "purpose":"Arată împlinirea promisiunilor lui Dumnezeu făcute patriarhilor.",
+    "structure":"Pregătirea intrării; trecerea Iordanului; cucerirea cetăților; împărțirea țării; ultimele îndemnuri.",
+    "themes":"Curajul, credincioșia, ascultarea și împlinirea promisiunilor.",
+    "application":"Adevăratul curaj se întemeiază pe prezența și călăuzirea lui Dumnezeu.",
+    "references":"Iosua 1:8-9; 21:45; 24:15"
+  },
+  {
+    "book":"Judecători",
+    "author":"Autor necunoscut; tradiția îl asociază uneori cu Samuel.",
+    "period":"Perioada dintre cucerirea Canaanului și instituirea monarhiei.",
+    "purpose":"Arată ciclul repetat al neascultării, suferinței și eliberării Israelului.",
+    "structure":"Declinul spiritual; ciclurile judecătorilor; ultimele relatări despre dezordinea din Israel.",
+    "themes":"Păcatul, pocăința, mila, eliberarea și nevoia de conducere dreaptă.",
+    "application":"Îndepărtarea de Dumnezeu produce dezordine, însă pocăința deschide calea restaurării.",
+    "references":"Judecători 2:16-19; 21:25"
+  },
+  {
+    "book":"Rut",
+    "author":"Autor necunoscut.",
+    "period":"Perioada judecătorilor.",
+    "purpose":"Prezintă credincioșia, bunătatea și lucrarea providenței lui Dumnezeu într-o familie.",
+    "structure":"Pierderea familiei; întoarcerea la Betleem; întâlnirea cu Boaz; răscumpărarea și genealogia.",
+    "themes":"Credincioșia, bunătatea, răscumpărarea și providența.",
+    "application":"Dumnezeu poate lucra prin gesturi simple de dragoste și loialitate pentru a împlini un plan mai mare.",
+    "references":"Rut 1:16-17; 2:12; 4:13-17"
+  },
+  {
+    "book":"1 Samuel",
+    "author":"Autor necunoscut; tradiția îl asociază parțial cu Samuel.",
+    "period":"Tranziția Israelului de la judecători la monarhie.",
+    "purpose":"Prezintă chemarea lui Samuel, domnia lui Saul și ridicarea lui David.",
+    "structure":"Nașterea și chemarea lui Samuel; domnia lui Saul; ungerea lui David; conflictul dintre Saul și David.",
+    "themes":"Ascultarea, conducerea, smerenia și alegerea lui Dumnezeu.",
+    "application":"Dumnezeu privește la inimă, nu doar la înfățișarea sau poziția unui om.",
+    "references":"1 Samuel 3:10; 15:22; 16:7"
+  },
+  {
+    "book":"2 Samuel",
+    "author":"Autor necunoscut.",
+    "period":"Domnia regelui David.",
+    "purpose":"Prezintă consolidarea regatului lui David, legământul divin și consecințele păcatului.",
+    "structure":"David devine rege; Ierusalimul; legământul cu David; păcatul cu Bat-Șeba; conflictele familiei.",
+    "themes":"Legământul, dreptatea, păcatul, pocăința și harul.",
+    "application":"Chiar și oamenii credincioși pot cădea, dar pocăința sinceră este esențială.",
+    "references":"2 Samuel 7:12-16; 12:13; 22:2-4"
+  },
+  {
+    "book":"1 Împărați",
+    "author":"Autor necunoscut.",
+    "period":"De la domnia lui Solomon până la perioada regilor din Israel și Iuda.",
+    "purpose":"Arată ascensiunea și declinul regatului, în legătură cu fidelitatea față de Dumnezeu.",
+    "structure":"Solomon; construirea Templului; împărțirea regatului; Ilie și confruntarea cu idolatria.",
+    "themes":"Înțelepciunea, idolatria, conducerea și credincioșia.",
+    "application":"Succesul exterior nu înlocuiește ascultarea și devotamentul față de Dumnezeu.",
+    "references":"1 Împărați 3:9; 8:23; 18:21"
+  },
+  {
+    "book":"2 Împărați",
+    "author":"Autor necunoscut.",
+    "period":"Continuarea istoriei regatelor până la căderea Samariei și Ierusalimului.",
+    "purpose":"Explică declinul spiritual și consecințele neascultării poporului.",
+    "structure":"Lucrarea lui Elisei; regii Israelului și Iudei; căderea Samariei; reforma lui Iosia; exilul.",
+    "themes":"Judecata, profeția, pocăința și consecințele idolatriei.",
+    "application":"Ignorarea repetată a avertismentelor lui Dumnezeu conduce la consecințe grave.",
+    "references":"2 Împărați 17:13-14; 22:19; 23:25"
+  },
+  {
+    "book":"1 Cronici",
+    "author":"Tradițional asociată cu Ezra.",
+    "period":"Istoria Israelului, cu accent pe David și pregătirea Templului.",
+    "purpose":"Reamintește identitatea poporului și importanța închinării.",
+    "structure":"Genealogii; domnia lui David; aducerea chivotului; pregătirile pentru Templu.",
+    "themes":"Identitatea, legământul, închinarea și continuitatea promisiunilor.",
+    "application":"Memoria lucrărilor lui Dumnezeu întărește credința generațiilor următoare.",
+    "references":"1 Cronici 16:8-11; 17:11-14; 29:11"
+  },
+  {
+    "book":"2 Cronici",
+    "author":"Tradițional asociată cu Ezra.",
+    "period":"De la Solomon până la exilul babilonian și decretul lui Cirus.",
+    "purpose":"Subliniază importanța credincioșiei, a rugăciunii și a închinării.",
+    "structure":"Domnia lui Solomon; Templul; regii lui Iuda; reformele spirituale; exilul și întoarcerea.",
+    "themes":"Rugăciunea, pocăința, reforma și credincioșia.",
+    "application":"Dumnezeu primește pe cel care se smerește, se roagă și se întoarce la El.",
+    "references":"2 Cronici 7:14; 15:2; 20:12"
+  },
+  {
+    "book":"Ezra",
+    "author":"Tradițional asociată cu Ezra.",
+    "period":"Întoarcerea evreilor din exilul babilonian.",
+    "purpose":"Descrie restaurarea Templului și reînnoirea vieții spirituale.",
+    "structure":"Primul grup de întoarceri; reconstruirea Templului; lucrarea lui Ezra și reforma.",
+    "themes":"Restaurarea, Cuvântul lui Dumnezeu, pocăința și închinarea.",
+    "application":"Reînnoirea spirituală începe prin întoarcerea sinceră la Cuvântul lui Dumnezeu.",
+    "references":"Ezra 3:11; 7:10; 9:6"
+  },
+  {
+    "book":"Neemia",
+    "author":"Neemia, potrivit relatării cărții.",
+    "period":"Perioada reconstruirii Ierusalimului după exil.",
+    "purpose":"Prezintă reconstruirea zidurilor și restaurarea comunității.",
+    "structure":"Rugăciunea lui Neemia; reconstruirea zidurilor; opoziția; citirea legii; reformele.",
+    "themes":"Rugăciunea, curajul, unitatea, perseverența și reforma.",
+    "application":"Lucrarea făcută cu rugăciune, organizare și perseverență poate depăși obstacole mari.",
+    "references":"Neemia 1:4-11; 4:14; 8:10"
+  },
+  {
+    "book":"Estera",
+    "author":"Autor necunoscut.",
+    "period":"Perioada evreilor rămași în Imperiul Persan.",
+    "purpose":"Arată providența lui Dumnezeu în salvarea poporului evreu.",
+    "structure":"Estera devine regină; complotul lui Haman; intervenția Esterei; eliberarea poporului; Purim.",
+    "themes":"Providența, curajul, identitatea și salvarea.",
+    "application":"Curajul și înțelepciunea pot fi folosite pentru apărarea altora în momente decisive.",
+    "references":"Estera 4:14; 7:3; 9:22"
+  },
+  {
+    "book":"Iov",
+    "author":"Autor necunoscut.",
+    "period":"Nu poate fi stabilită cu certitudine.",
+    "purpose":"Explorează suferința celui drept și limitele înțelegerii omenești.",
+    "structure":"Încercările lui Iov; dialogurile cu prietenii; intervenția lui Dumnezeu; restaurarea.",
+    "themes":"Suferința, credința, dreptatea, înțelepciunea și suveranitatea lui Dumnezeu.",
+    "application":"Nu orice suferință este pedeapsă pentru un păcat personal. Omul poate rămâne credincios chiar fără să înțeleagă totul.",
+    "references":"Iov 1:21; 19:25; 42:5-6"
+  },
+  {
+    "book":"Psalmii",
+    "author":"Mai mulți autori, între care David, Asaf și fiii lui Core.",
+    "period":"Compoziții din perioade diferite ale istoriei Israelului.",
+    "purpose":"Oferă rugăciuni, cântări și meditații pentru închinare și viața credinței.",
+    "structure":"Cinci colecții de psalmi: laudă, lamentație, mulțumire, înțelepciune și psalmi regali.",
+    "themes":"Lauda, rugăciunea, pocăința, încrederea și speranța.",
+    "application":"Putem veni înaintea lui Dumnezeu cu bucurie, teamă, durere, mulțumire și pocăință.",
+    "references":"Psalmul 23:1; 46:1; 51:10; 119:105"
+  },
+  {
+    "book":"Proverbele",
+    "author":"În principal Solomon, împreună cu alți înțelepți.",
+    "period":"Colecții formate în perioada monarhiei și transmise ulterior.",
+    "purpose":"Învață înțelepciunea practică pentru o viață dreaptă.",
+    "structure":"Chemarea înțelepciunii; proverbe despre familie, muncă, vorbire, dreptate și caracter.",
+    "themes":"Înțelepciunea, disciplina, cumpătarea, munca și frica de Dumnezeu.",
+    "application":"Înțelepciunea biblică trebuie aplicată în vorbire, relații, muncă și decizii.",
+    "references":"Proverbele 1:7; 3:5-6; 15:1; 16:3"
+  },
+  {
+    "book":"Eclesiastul",
+    "author":"Tradițional asociată cu Solomon; identitatea autorului este discutată.",
+    "period":"Nu poate fi stabilită cu certitudine.",
+    "purpose":"Analizează limitele vieții omenești și caută sensul existenței.",
+    "structure":"Cercetarea plăcerilor și muncii; limitele înțelepciunii; timpul; concluzia despre frica de Dumnezeu.",
+    "themes":"Sensul vieții, trecerea timpului, moartea, înțelepciunea și responsabilitatea.",
+    "application":"Lucrurile trecătoare nu pot înlocui relația cu Dumnezeu și trăirea responsabilă.",
+    "references":"Eclesiastul 3:1; 5:18-20; 12:13-14"
+  },
+  {
+    "book":"Cântarea cântărilor",
+    "author":"Asociată tradițional cu Solomon.",
+    "period":"Nu poate fi stabilită cu certitudine.",
+    "purpose":"Celebrează dragostea și frumusețea relației dintre soț și soție.",
+    "structure":"Dialoguri poetice între cei doi îndrăgostiți și reflecții asupra iubirii.",
+    "themes":"Dragostea, fidelitatea, frumusețea, dorul și legământul conjugal.",
+    "application":"Dragostea conjugală merită respect, fidelitate, tandrețe și grijă reciprocă.",
+    "references":"Cântarea cântărilor 2:16; 8:6-7"
+  },
+  {
+    "book":"Isaia",
+    "author":"Isaia, fiul lui Amoț.",
+    "period":"Secolul al VIII-lea î.Hr., cu oracole despre vremuri ulterioare.",
+    "purpose":"Cheamă poporul la pocăință și vestește judecata, mângâierea și speranța mesianică.",
+    "structure":"Mustrarea lui Iuda; profeții despre națiuni; speranța restaurării; slujitorul Domnului; ceruri noi și pământ nou.",
+    "themes":"Sfințenia, dreptatea, mântuirea, Mesia și speranța.",
+    "application":"Dumnezeu este sfânt și drept, dar oferă iertare și speranță celor care se întorc la El.",
+    "references":"Isaia 6:3; 7:14; 9:6; 53:5; 40:31"
+  },
+  {
+    "book":"Ieremia",
+    "author":"Ieremia, cu ajutorul lui Baruc.",
+    "period":"Ultimele decenii ale regatului Iuda și începutul exilului.",
+    "purpose":"Avertizează asupra judecății și anunță speranța unui legământ nou.",
+    "structure":"Chemarea profetului; avertismente; suferințele lui Ieremia; căderea Ierusalimului; promisiunea restaurării.",
+    "themes":"Pocăința, judecata, credincioșia și legământul nou.",
+    "application":"Dumnezeu dorește o inimă schimbată, nu doar o religiozitate exterioară.",
+    "references":"Ieremia 1:5; 17:9-10; 29:11; 31:31-34"
+  },
+  {
+    "book":"Plângerile lui Ieremia",
+    "author":"Tradițional asociată cu Ieremia.",
+    "period":"După distrugerea Ierusalimului în anul 586 î.Hr.",
+    "purpose":"Exprimă durerea pentru distrugerea Ierusalimului și păstrează speranța în mila lui Dumnezeu.",
+    "structure":"Cinci poeme de lamentație asupra cetății și suferinței poporului.",
+    "themes":"Durerea, pocăința, judecata, mila și speranța.",
+    "application":"Chiar în mijlocul durerii, credinciosul poate găsi speranță în îndurările lui Dumnezeu.",
+    "references":"Plângerile 3:22-23; 3:25; 3:31-33"
+  },
+  {
+    "book":"Ezechiel",
+    "author":"Ezechiel, preot și profet.",
+    "period":"Exilul babilonian, în secolul al VI-lea î.Hr.",
+    "purpose":"Explică judecata asupra Ierusalimului și vestește restaurarea poporului.",
+    "structure":"Viziunile slavei divine; judecata Ierusalimului; profeții împotriva națiunilor; restaurarea și Templul.",
+    "themes":"Slava lui Dumnezeu, responsabilitatea personală, judecata și înnoirea.",
+    "application":"Dumnezeu poate da o inimă nouă și un duh nou chiar după perioade de cădere.",
+    "references":"Ezechiel 11:19; 18:30-32; 36:26-27; 37:1-14"
+  },
+  {
+    "book":"Daniel",
+    "author":"Daniel, potrivit mărturiei cărții.",
+    "period":"Exilul babilonian și perioada persană timpurie.",
+    "purpose":"Încurajează credincioșia față de Dumnezeu și prezintă suveranitatea Sa asupra împărățiilor.",
+    "structure":"Credincioșia lui Daniel; cuptorul de foc; visurile regilor; groapa cu lei; viziunile profetice.",
+    "themes":"Credincioșia, curajul, rugăciunea și împărăția veșnică a lui Dumnezeu.",
+    "application":"Credinciosul poate rămâne statornic chiar într-o societate care îi contestă valorile.",
+    "references":"Daniel 2:20-22; 3:17-18; 6:10; 7:13-14"
+  },
+  {
+    "book":"Osea",
+    "author":"Osea.",
+    "period":"Secolul al VIII-lea î.Hr.",
+    "purpose":"Folosește imaginea unei căsătorii dureroase pentru a arăta dragostea lui Dumnezeu față de Israel.",
+    "structure":"Căsătoria profetului; infidelitatea Israelului; mustrarea și promisiunea restaurării.",
+    "themes":"Dragostea, infidelitatea, judecata, mila și întoarcerea la Dumnezeu.",
+    "application":"Dumnezeu cheamă omul la întoarcere și dorește cunoaștere și dragoste, nu ritualuri goale.",
+    "references":"Osea 2:19-20; 6:6; 14:4"
+  },
+  {
+    "book":"Ioel",
+    "author":"Ioel, fiul lui Petuel.",
+    "period":"Datarea exactă este discutată.",
+    "purpose":"Interpretează o calamitate națională ca apel la pocăință și vestește ziua Domnului.",
+    "structure":"Invazia lăcustelor; chemarea la pocăință; ziua Domnului; promisiunea Duhului.",
+    "themes":"Pocăința, judecata, restaurarea și Duhul Sfânt.",
+    "application":"Întoarcerea sinceră la Dumnezeu este mai importantă decât manifestările exterioare.",
+    "references":"Ioel 2:12-13; 2:28-29; 2:32"
+  },
+  {
+    "book":"Amos",
+    "author":"Amos, păstor din Tecoa.",
+    "period":"Secolul al VIII-lea î.Hr.",
+    "purpose":"Denunță nedreptatea socială și religiozitatea fără ascultare.",
+    "structure":"Judecata națiunilor; mustrarea Israelului; viziuni profetice; promisiunea restaurării.",
+    "themes":"Dreptatea, responsabilitatea, închinarea sinceră și judecata.",
+    "application":"Dumnezeu dorește dreptate și milă, nu doar ceremonii religioase.",
+    "references":"Amos 3:7; 5:14-15; 5:24"
+  },
+  {
+    "book":"Obadia",
+    "author":"Obadia.",
+    "period":"Datarea este discutată, probabil în legătură cu atacurile asupra Ierusalimului.",
+    "purpose":"Anunță judecata asupra Edomului pentru mândrie și ostilitatea față de Iuda.",
+    "structure":"Pedepsirea Edomului; ziua Domnului; restaurarea Sionului.",
+    "themes":"Mândria, dreptatea, responsabilitatea și domnia lui Dumnezeu.",
+    "application":"Mândria și bucuria față de suferința altora sunt condamnate de Dumnezeu.",
+    "references":"Obadia 1:3-4; 1:15; 1:17"
+  },
+  {
+    "book":"Iona",
+    "author":"Tradițional asociată cu profetul Iona.",
+    "period":"În perioada regatului Israel, în secolul al VIII-lea î.Hr.",
+    "purpose":"Arată mila lui Dumnezeu față de națiuni și confruntă prejudecățile profetului.",
+    "structure":"Fuga lui Iona; peștele cel mare; predicarea la Ninive; lecția plantei.",
+    "themes":"Mila, pocăința, ascultarea și compasiunea universală a lui Dumnezeu.",
+    "application":"Dumnezeu poate avea milă de oameni pe care noi îi considerăm nevrednici.",
+    "references":"Iona 2:9; 3:10; 4:2"
+  },
+  {
+    "book":"Mica",
+    "author":"Mica din Moreșet.",
+    "period":"Secolul al VIII-lea î.Hr.",
+    "purpose":"Mustra nedreptatea și vestește speranța unui conducător care va veni din Betleem.",
+    "structure":"Judecata asupra Samariei și Ierusalimului; mustrarea conducătorilor; speranța restaurării.",
+    "themes":"Dreptatea, mila, smerenia, judecata și speranța mesianică.",
+    "application":"Dumnezeu cere o viață caracterizată de dreptate, milă și smerenie.",
+    "references":"Mica 5:2; 6:8; 7:18-19"
+  },
+  {
+    "book":"Naum",
+    "author":"Naum din Elcoș.",
+    "period":"Înainte de căderea cetății Ninive în anul 612 î.Hr.",
+    "purpose":"Vestește că Dumnezeu va judeca cruzimea și violența imperiului asirian.",
+    "structure":"Caracterul lui Dumnezeu; căderea Ninivei; descrierea judecății.",
+    "themes":"Dreptatea, judecata, puterea și refugiul în Dumnezeu.",
+    "application":"Nicio putere nedreaptă nu poate rămâne pentru totdeauna deasupra judecății lui Dumnezeu.",
+    "references":"Naum 1:3; 1:7; 1:15"
+  },
+  {
+    "book":"Habacuc",
+    "author":"Habacuc.",
+    "period":"Sfârșitul secolului al VII-lea î.Hr.",
+    "purpose":"Prezintă dialogul profetului cu Dumnezeu despre rău și dreptate.",
+    "structure":"Întrebările profetului; răspunsul divin; rugăciunea și cântarea finală.",
+    "themes":"Credința, dreptatea, răbdarea și suveranitatea lui Dumnezeu.",
+    "application":"Credința poate rămâne puternică chiar atunci când împrejurările nu se schimbă.",
+    "references":"Habacuc 2:4; 3:17-19"
+  },
+  {
+    "book":"Țefania",
+    "author":"Țefania.",
+    "period":"În timpul domniei regelui Iosia, în secolul al VII-lea î.Hr.",
+    "purpose":"Avertizează asupra zilei Domnului și promite restaurarea celor smeriți.",
+    "structure":"Ziua judecății; chemarea națiunilor; promisiunea bucuriei și restaurării.",
+    "themes":"Judecata, smerenia, pocăința și speranța.",
+    "application":"Dumnezeu cheamă oamenii să-L caute cu smerenie și să se îndepărteze de rău.",
+    "references":"Țefania 2:3; 3:17"
+  },
+  {
+    "book":"Hagai",
+    "author":"Hagai.",
+    "period":"Anul 520 î.Hr., după întoarcerea din exil.",
+    "purpose":"Încurajează poporul să reia reconstruirea Templului.",
+    "structure":"Mustrarea nepăsării; promisiunea slavei; încurajarea lui Zorobabel.",
+    "themes":"Prioritățile spirituale, ascultarea, curajul și prezența lui Dumnezeu.",
+    "application":"Lucrarea lui Dumnezeu nu trebuie lăsată mereu pe ultimul loc.",
+    "references":"Hagai 1:5-8; 2:4-9"
+  },
+  {
+    "book":"Zaharia",
+    "author":"Zaharia, fiul lui Berechia.",
+    "period":"După întoarcerea din exil, începând în anul 520 î.Hr.",
+    "purpose":"Încurajează reconstruirea Templului și vestește speranța restaurării și a Împăratului viitor.",
+    "structure":"Viziuni nocturne; încurajări pentru Templu; profeții despre Împărat și ziua Domnului.",
+    "themes":"Restaurarea, Duhul lui Dumnezeu, Împăratul mesianic și speranța.",
+    "application":"Lucrarea spirituală se împlinește prin Duhul lui Dumnezeu, nu doar prin puterea omului.",
+    "references":"Zaharia 4:6; 9:9; 12:10"
+  },
+  {
+    "book":"Maleahi",
+    "author":"Maleahi.",
+    "period":"Perioada de după întoarcerea din exil.",
+    "purpose":"Mustra necredincioșia religioasă și morală și anunță venirea mesagerului Domnului.",
+    "structure":"Mustrarea preoților; fidelitatea în familie; dreptatea; ziua Domnului.",
+    "themes":"Fidelitatea, închinarea, dreptatea și pregătirea pentru venirea Domnului.",
+    "application":"Dumnezeu merită o închinare sinceră și o viață caracterizată de integritate.",
+    "references":"Maleahi 1:6; 3:1; 3:6; 4:2"
+  },
+  {
+    "book":"Matei",
+    "author":"Matei, apostolul, potrivit tradiției creștine.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Prezintă pe Isus ca Mesia și Împăratul promis în Scripturile Vechiului Testament.",
+    "structure":"Nașterea și începutul lucrării; Predica de pe munte; minunile și pildele; suferința, moartea și învierea.",
+    "themes":"Împărăția cerurilor, împlinirea profețiilor, ucenicia și autoritatea lui Isus.",
+    "application":"Ucenicul lui Isus trebuie să trăiască după valorile Împărăției lui Dumnezeu.",
+    "references":"Matei 5:3-12; 6:33; 16:16; 28:18-20"
+  },
+  {
+    "book":"Marcu",
+    "author":"Ioan Marcu, potrivit tradiției creștine.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Prezintă pe Isus ca Fiul lui Dumnezeu și slujitorul care Își dă viața pentru mulți.",
+    "structure":"Începutul lucrării; minunile și învățăturile; drumul spre Ierusalim; crucea și învierea.",
+    "themes":"Autoritatea lui Isus, slujirea, credința și jertfa.",
+    "application":"A-L urma pe Isus înseamnă să slujești cu smerenie și să accepți costul uceniciei.",
+    "references":"Marcu 1:15; 8:34-35; 10:45; 16:6"
+  },
+  {
+    "book":"Luca",
+    "author":"Luca, potrivit tradiției creștine.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Prezintă o relatare ordonată despre viața și lucrarea lui Isus.",
+    "structure":"Nașterea; începutul lucrării; călătoria spre Ierusalim; moartea și învierea.",
+    "themes":"Mântuirea, compasiunea, rugăciunea, Duhul Sfânt și grija față de cei marginalizați.",
+    "application":"Evanghelia este o veste bună pentru toți oamenii, iar mila trebuie să se vadă în viața credinciosului.",
+    "references":"Luca 4:18-19; 15:11-32; 19:10; 24:6-7"
+  },
+  {
+    "book":"Ioan",
+    "author":"Tradițional asociată cu apostolul Ioan.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Arată că Isus este Fiul lui Dumnezeu și cheamă oamenii la credință și viață veșnică.",
+    "structure":"Cuvântul întrupat; semnele lui Isus; discursurile; crucea; învierea.",
+    "themes":"Identitatea lui Isus, credința, dragostea, viața veșnică și adevărul.",
+    "application":"Viața veșnică începe prin cunoașterea lui Dumnezeu și credința în Isus Hristos.",
+    "references":"Ioan 1:1-14; 3:16; 14:6; 15:5; 20:31"
+  },
+  {
+    "book":"Faptele Apostolilor",
+    "author":"Luca, potrivit tradiției creștine.",
+    "period":"Primul secol d.Hr., de la învierea lui Isus până la perioada apostolică timpurie.",
+    "purpose":"Descrie nașterea și extinderea Bisericii prin lucrarea Duhului Sfânt.",
+    "structure":"Rusaliile; mărturia în Ierusalim; lucrarea lui Petru; convertirea lui Pavel; misiunea până la Roma.",
+    "themes":"Duhul Sfânt, misiunea, rugăciunea, unitatea și mărturia creștină.",
+    "application":"Biserica este chemată să vestească Evanghelia și să depindă de puterea Duhului Sfânt.",
+    "references":"Faptele Apostolilor 1:8; 2:1-4; 4:12; 16:31"
+  },
+  {
+    "book":"Romani",
+    "author":"Apostolul Pavel.",
+    "period":"Mijlocul primului secol d.Hr.",
+    "purpose":"Explică Evanghelia, păcatul, justificarea prin credință și viața nouă în Hristos.",
+    "structure":"Păcatul universal; justificarea; viața în Duhul; Israel; viața creștină practică.",
+    "themes":"Harul, credința, neprihănirea, mântuirea și sfințirea.",
+    "application":"Omul este mântuit prin har, prin credință, iar credința adevărată produce o viață schimbată.",
+    "references":"Romani 1:16-17; 3:23-24; 5:1; 8:1; 12:1-2"
+  },
+  {
+    "book":"1 Corinteni",
+    "author":"Apostolul Pavel.",
+    "period":"Mijlocul primului secol d.Hr.",
+    "purpose":"Corectează problemele doctrinare și practice ale bisericii din Corint.",
+    "structure":"Diviziunile; moralitatea; căsătoria; libertatea creștină; darurile spirituale; învierea.",
+    "themes":"Unitatea, dragostea, sfințenia, darurile și învierea.",
+    "application":"Darurile și cunoașterea nu au valoare fără dragoste și slujire sinceră.",
+    "references":"1 Corinteni 1:10; 6:19-20; 13:4-7; 15:20-22"
+  },
+  {
+    "book":"2 Corinteni",
+    "author":"Apostolul Pavel.",
+    "period":"Mijlocul primului secol d.Hr.",
+    "purpose":"Apără slujirea apostolică și explică puterea lui Dumnezeu în slăbiciunea omenească.",
+    "structure":"Mângâierea; slujirea noului legământ; dărnicia; apărarea apostolatului.",
+    "themes":"Mângâierea, împăcarea, generozitatea și puterea în slăbiciune.",
+    "application":"Dumnezeu poate lucra prin slăbiciunile noastre și ne cheamă să fim slujitori ai împăcării.",
+    "references":"2 Corinteni 1:3-4; 5:17-20; 9:7-8; 12:9"
+  },
+  {
+    "book":"Galateni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Apără Evanghelia harului și libertatea credincioșilor în Hristos.",
+    "structure":"Apărarea apostolatului; justificarea prin credință; libertatea; roada Duhului.",
+    "themes":"Harul, credința, libertatea, identitatea în Hristos și Duhul Sfânt.",
+    "application":"Mântuirea nu se câștigă prin faptele legii; credința adevărată se exprimă prin dragoste.",
+    "references":"Galateni 2:16; 5:1; 5:22-23; 6:7-9"
+  },
+  {
+    "book":"Efeseni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Explică identitatea Bisericii în Hristos și chemarea credincioșilor la unitate și maturitate.",
+    "structure":"Binecuvântările spirituale; mântuirea prin har; unitatea; viața nouă; armura lui Dumnezeu.",
+    "themes":"Harul, Biserica, unitatea, sfințenia și lupta spirituală.",
+    "application":"Credinciosul trebuie să trăiască în acord cu identitatea primită în Hristos.",
+    "references":"Efeseni 2:8-10; 4:1-6; 5:1-2; 6:10-18"
+  },
+  {
+    "book":"Filipeni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr., în timpul unei întemnițări a lui Pavel.",
+    "purpose":"Încurajează bucuria, unitatea și statornicia în Hristos.",
+    "structure":"Mulțumirea; smerenia lui Hristos; exemplul slujitorilor; chemarea la bucurie și mulțumire.",
+    "themes":"Bucuria, smerenia, perseverența și mulțumirea.",
+    "application":"Bucuria creștină se întemeiază pe Hristos și nu depinde exclusiv de împrejurări.",
+    "references":"Filipeni 1:6; 2:5-11; 4:4-7; 4:13"
+  },
+  {
+    "book":"Coloseni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Subliniază supremația și suficiența lui Hristos împotriva învățăturilor înșelătoare.",
+    "structure":"Persoana lui Hristos; plinătatea în El; viața nouă; relațiile creștine.",
+    "themes":"Supremația lui Hristos, credința, maturitatea și viața nouă.",
+    "application":"Hristos este suficient pentru mântuire și pentru creșterea spirituală.",
+    "references":"Coloseni 1:15-20; 2:9-10; 3:12-17"
+  },
+  {
+    "book":"1 Tesaloniceni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Încurajează o biserică tânără să rămână statornică și să aștepte revenirea lui Hristos.",
+    "structure":"Credința tesalonicenilor; slujirea apostolică; sfințirea; venirea Domnului.",
+    "themes":"Speranța, sfințenia, dragostea și revenirea lui Hristos.",
+    "application":"Așteptarea revenirii lui Isus trebuie să încurajeze o viață curată și plină de dragoste.",
+    "references":"1 Tesaloniceni 1:9-10; 4:3; 4:16-18; 5:16-18"
+  },
+  {
+    "book":"2 Tesaloniceni",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Clarifică învățătura despre ziua Domnului și încurajează perseverența.",
+    "structure":"Mângâiere în persecuție; ziua Domnului; îndemnuri la muncă și responsabilitate.",
+    "themes":"Perseverența, discernământul, speranța și responsabilitatea.",
+    "application":"Credinciosul trebuie să rămână statornic și să-și împlinească responsabilitățile.",
+    "references":"2 Tesaloniceni 1:3-5; 2:15; 3:10-13"
+  },
+  {
+    "book":"1 Timotei",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Oferă îndrumări despre conducerea bisericii, învățătura sănătoasă și viața spirituală.",
+    "structure":"Învățătura sănătoasă; rugăciunea; conducătorii bisericii; grija pastorală; avertismente.",
+    "themes":"Credința, caracterul, conducerea, disciplina și învățătura.",
+    "application":"Slujirea creștină cere caracter integru, dragoste și fidelitate față de adevăr.",
+    "references":"1 Timotei 1:5; 3:1-13; 4:12; 6:10-12"
+  },
+  {
+    "book":"2 Timotei",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr., spre sfârșitul vieții lui Pavel.",
+    "purpose":"Îl încurajează pe Timotei să păstreze Evanghelia și să continue lucrarea.",
+    "structure":"Curajul în slujire; fidelitatea față de Scriptură; perseverența; ultimele îndemnuri.",
+    "themes":"Statornicia, Scriptura, suferința și transmiterea credinței.",
+    "application":"Cuvântul lui Dumnezeu trebuie cunoscut, păstrat și transmis cu credincioșie.",
+    "references":"2 Timotei 1:7; 2:2; 3:16-17; 4:7-8"
+  },
+  {
+    "book":"Tit",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Oferă îndrumări pentru organizarea bisericilor și promovarea unei vieți evlavioase.",
+    "structure":"Conducătorii bisericii; învățătura sănătoasă; harul și faptele bune.",
+    "themes":"Harul, caracterul, disciplina și faptele bune.",
+    "application":"Harul lui Dumnezeu nu încurajează nepăsarea, ci transformă viața omului.",
+    "references":"Tit 2:11-14; 3:4-8"
+  },
+  {
+    "book":"Filimon",
+    "author":"Apostolul Pavel.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Cere primirea lui Onisim ca frate în Hristos și ilustrează puterea împăcării.",
+    "structure":"Salutarea; mijlocirea lui Pavel; chemarea la primire și iertare.",
+    "themes":"Iertarea, împăcarea, fraternitatea și dragostea creștină.",
+    "application":"Evanghelia schimbă felul în care privim și tratăm oamenii.",
+    "references":"Filimon 1:10-18"
+  },
+  {
+    "book":"Evrei",
+    "author":"Autor necunoscut.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Arată superioritatea și suficiența lui Isus Hristos față de sistemul vechiului legământ.",
+    "structure":"Hristos superior îngerilor; preoția Lui; jertfa desăvârșită; exemple de credință; perseverența.",
+    "themes":"Preoția lui Hristos, jertfa, credința și perseverența.",
+    "application":"Credinciosul este chemat să se apropie de Dumnezeu cu încredere și să rămână statornic.",
+    "references":"Evrei 4:14-16; 10:19-25; 11:1; 12:1-2"
+  },
+  {
+    "book":"Iacov",
+    "author":"Iacov, slujitor al lui Dumnezeu și al Domnului Isus Hristos.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Arată cum credința autentică se manifestă prin fapte și caracter.",
+    "structure":"Încercările; înțelepciunea; vorbirea; favoritismul; credința și faptele; rugăciunea.",
+    "themes":"Credința practică, înțelepciunea, stăpânirea limbii și dreptatea.",
+    "application":"Credința vie se vede în felul în care vorbim, iubim și ne purtăm cu ceilalți.",
+    "references":"Iacov 1:5; 1:22; 2:17; 3:5-10; 5:16"
+  },
+  {
+    "book":"1 Petru",
+    "author":"Apostolul Petru.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Încurajează credincioșii care trec prin suferință să rămână credincioși.",
+    "structure":"Identitatea credincioșilor; sfințenia; relațiile; suferința; îndemnuri pastorale.",
+    "themes":"Speranța, sfințenia, suferința și mărturia creștină.",
+    "application":"Suferința nu anulează speranța; credinciosul este chemat să răspundă cu bine și credincioșie.",
+    "references":"1 Petru 1:3-5; 1:15-16; 2:9; 5:7"
+  },
+  {
+    "book":"2 Petru",
+    "author":"Apostolul Petru, potrivit mărturiei cărții.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Avertizează împotriva învățătorilor falși și îndeamnă la creștere spirituală.",
+    "structure":"Creșterea în credință; mărturia apostolică; avertismentul împotriva învățătorilor falși; ziua Domnului.",
+    "themes":"Adevărul, discernământul, creșterea spirituală și speranța.",
+    "application":"Credinciosul trebuie să crească în cunoașterea lui Hristos și să verifice învățăturile.",
+    "references":"2 Petru 1:3-8; 1:20-21; 3:9; 3:18"
+  },
+  {
+    "book":"1 Ioan",
+    "author":"Tradițional asociată cu apostolul Ioan.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Oferă criterii pentru recunoașterea credinței autentice și încurajează siguranța mântuirii.",
+    "structure":"Lumina și întunericul; dragostea frățească; adevărul despre Hristos; siguranța vieții veșnice.",
+    "themes":"Dragostea, adevărul, ascultarea, părtășia și viața veșnică.",
+    "application":"Credința autentică se manifestă prin dragoste, ascultare și mărturisirea adevărului despre Isus.",
+    "references":"1 Ioan 1:9; 3:16-18; 4:7-12; 5:11-13"
+  },
+  {
+    "book":"2 Ioan",
+    "author":"Tradițional asociată cu apostolul Ioan.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Îndeamnă la păstrarea adevărului și la discernământ față de învățătorii falși.",
+    "structure":"Salutarea; chemarea la dragoste și ascultare; avertismentul doctrinar.",
+    "themes":"Adevărul, dragostea, ascultarea și discernământul.",
+    "application":"Dragostea creștină trebuie să rămână unită cu adevărul biblic.",
+    "references":"2 Ioan 1:6-9"
+  },
+  {
+    "book":"3 Ioan",
+    "author":"Tradițional asociată cu apostolul Ioan.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Laudă ospitalitatea și condamnă comportamentul autoritar din comunitate.",
+    "structure":"Salutarea lui Gaiu; exemplul lui Diotref; recomandarea lui Dimitrie.",
+    "themes":"Ospitalitatea, adevărul, slujirea și caracterul.",
+    "application":"Credința se vede și prin felul în care îi primim și îi sprijinim pe cei care slujesc adevărul.",
+    "references":"3 Ioan 1:5-8; 1:11"
+  },
+  {
+    "book":"Iuda",
+    "author":"Iuda, fratele lui Iacov.",
+    "period":"Primul secol d.Hr.",
+    "purpose":"Îndeamnă biserica să apere credința împotriva învățăturilor și comportamentelor corupte.",
+    "structure":"Avertismentul despre învățătorii falși; exemple de judecată; chemarea la statornicie.",
+    "themes":"Adevărul, discernământul, judecata și perseverența.",
+    "application":"Credincioșii trebuie să păstreze credința și să-i ajute cu înțelepciune pe cei care se îndoiesc.",
+    "references":"Iuda 1:3; 1:20-23; 1:24-25"
+  },
+  {
+    "book":"Apocalipsa",
+    "author":"Ioan, potrivit mărturiei cărții.",
+    "period":"Primul secol d.Hr., în perioada persecuțiilor romane.",
+    "purpose":"Descoperă biruința finală a lui Hristos și încurajează Biserica să rămână credincioasă.",
+    "structure":"Viziunile lui Ioan; mesajele către cele șapte biserici; tronul ceresc; judecățile; biruința finală; cerul nou și pământul nou.",
+    "themes":"Domnia lui Hristos, perseverența, judecata, închinarea și speranța finală.",
+    "application":"Credincioșii sunt chemați să rămână statornici, deoarece Dumnezeu va învinge răul și va restaura toate lucrurile.",
+    "references":"Apocalipsa 1:8; 3:20; 21:1-4; 22:12-13"
+  }
+]
