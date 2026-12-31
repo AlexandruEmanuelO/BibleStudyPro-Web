@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172b46">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BibleStudyPro">
+<title>BibleStudyPro</title>
+
+<style>
+:root {
+  --bg:#f3f5f8;
+  --panel:#ffffff;
+  --text:#202b3b;
+  --muted:#758196;
+  --accent:#bd9146;
+  --navy:#172b46;
+  --border:#e4e8ee;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Georgia,serif;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 16px;
+  position:sticky;
+  top:0;
+  z-index:5;
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.logo {
+  width:43px;height:43px;
+  border-radius:12px;
+  background:#fff;
+  color:var(--navy);
+  display:grid;
+  place-items:center;
+  font-size:26px;
+}
+.brand h1 {font-size:20px;margin:0}
+.brand small {color:#d5c39e}
+main {padding:16px;max-width:850px;margin:auto;padding-bottom:100px}
+.card {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:16px;
+  margin-bottom:15px;
+}
+h2 {font-size:21px;margin:0 0 14px}
+h3 {margin:0 0 10px}
+button,select,input,textarea {
+  font:inherit;
+}
+button {
+  border:0;
+  border-radius:10px;
+  padding:11px 14px;
+  background:var(--navy);
+  color:white;
+  cursor:pointer;
+}
+button.secondary {background:#e9edf3;color:var(--navy)}
+button.gold {background:var(--accent);color:white}
+button:disabled {opacity:.4}
+select,input,textarea {
+  width:100%;
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:white;
+  color:var(--text);
+  margin:5px 0 12px;
+}
+textarea {min-height:110px;resize:vertical}
+.row {display:flex;gap:8px;align-items:center}
+.row > * {flex:1;min-width:0}
+.verse {
+  display:flex;
+  gap:10px;
+  padding:12px 4px;
+  border-bottom:1px solid var(--border);
+  line-height:1.75;
+  font-size:17px;
+}
+.verse-number {color:var(--accent);font-weight:bold;min-width:22px}
+.verse-text {flex:1}
+.verse-actions button {
+  padding:5px 8px;
+  font-size:13px;
+}
+.active {background:var(--accent)!important;color:white!important}
+nav {
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:white;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:space-around;
+  padding:9px 3px calc(9px + env(safe-area-inset-bottom));
+  z-index:10;
+}
+nav button {
+  background:transparent;
+  color:var(--muted);
+  padding:7px 5px;
+  font-size:12px;
+}
+nav button span {display:block;font-size:20px;margin-bottom:3px}
+nav button.active {background:transparent!important;color:var(--accent)!important;font-weight:bold}
+.hidden {display:none!important}
+.muted {color:var(--muted);font-size:14px}
+.center {text-align:center}
+#message {padding:12px;color:var(--muted);text-align:center}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">✝</div>
+    <div>
+      <h1>BibleStudyPro</h1>
+      <small>Studiul Cuvântului lui Dumnezeu</small>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="home">
+  <div class="card center">
+    <div style="font-size:40px">📖</div>
+    <h2>Bine ai venit!</h2>
+    <p class="muted">Biblia ta. Studiul tău. Cuvântul lui Dumnezeu.</p>
+    <button class="gold" onclick="showPage('bible')">Deschide Biblia</button>
+  </div>
+  <div class="card">
+    <h3>Acces rapid</h3>
+    <div class="row">
+      <button onclick="showPage('search')">🔎 Căutare</button>
+      <button onclick="showPage('notes')">📝 Notițe</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button onclick="showPage('bookmarks')">🔖 Marcaje</button>
+      <button onclick="showPage('settings')">⚙ Setări</button>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Despre aplicație</h3>
+    <p class="muted">BibleStudyPro este un instrument personal pentru citirea și aprofundarea Scripturii.</p>
+  </div>
+</section>
+
+<section id="bible" class="hidden">
+  <div class="card">
+    <h2>Biblia</h2>
+    <label for="book">Cartea biblică</label>
+    <select id="book"></select>
+    <div class="row">
+      <button class="secondary" onclick="changeChapter(-1)">← Anterior</button>
+      <select id="chapter" aria-label="Capitol"></select>
+      <button class="secondary" onclick="changeChapter(1)">Următor →</button>
+    </div>
+    <div id="verses"><p id="message">Se încarcă Biblia...</p></div>
+  </div>
+</section>
+
+<section id="search" class="hidden">
+  <div class="card">
+    <h2>Căutare biblică</h2>
+    <input id="searchInput" placeholder="Caută un cuvânt sau o expresie...">
+    <button onclick="searchBible()">Caută</button>
+    <div id="searchResults"></div>
+  </div>
+</section>
+
+<section id="notes" class="hidden">
+  <div class="card">
+    <h2>Notițele mele</h2>
+    <input id="noteTitle" placeholder="Titlul notiței">
+    <textarea id="noteText" placeholder="Scrie aici observațiile tale..."></textarea>
+    <button onclick="saveNote()">Salvează notița</button>
+    <div id="notesList"></div>
+  </div>
+</section>
+
+<section id="bookmarks" class="hidden">
+  <div class="card">
+    <h2>Versete marcate</h2>
+    <div id="bookmarkList"></div>
+  </div>
+</section>
+
+<section id="dictionary" class="hidden">
+  <div class="card">
+    <h2>Dicționar biblic</h2>
+    <input id="dictionaryInput" placeholder="Caută un termen biblic">
+    <button onclick="dictionarySearch()">Caută termen</button>
+    <div id="dictionaryResult" class="muted"></div>
+    <p class="muted">Dicționarul complet va fi adăugat într-o etapă următoare.</p>
+  </div>
+</section>
+
+<section id="settings" class="hidden">
+  <div class="card">
+    <h2>Setări</h2>
+    <label>Mărimea textului</label>
+    <input type="range" min="14" max="26" value="17" id="fontSize" oninput="changeFont(this.value)">
+    <label>Aspect</label>
+    <select id="theme" onchange="changeTheme(this.value)">
+      <option value="light">Luminos</option>
+      <option value="sepia">Sepia</option>
+      <option value="dark">Întunecat</option>
+    </select>
+    <p class="muted">BibleStudyPro Web – versiunea 1.0</p>
+  </div>
+</section>
+
+</main>
+
+<nav>
+  <button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Acasă</button>
+  <button data-page="bible" onclick="showPage('bible')"><span>📖</span>Biblia</button>
+  <button data-page="search" onclick="showPage('search')"><span>🔎</span>Căutare</button>
+  <button data-page="notes" onclick="showPage('notes')"><span>📝</span>Note</button>
+  <button data-page="settings" onclick="showPage('settings')"><span>⚙</span>Setări</button>
+</nav>
+
+<script>
+let bible = {};
+let currentBook = "";
+let currentChapter = "1";
+let notes = JSON.parse(localStorage.getItem("bsp_notes") || "[]");
+let bookmarks = JSON.parse(localStorage.getItem("bsp_bookmarks") || "[]");
+
+const names = {
+Genesis:"Geneza",Exodus:"Exodul",Leviticus:"Leviticul",
+Numbers:"Numeri",Deuteronomy:"Deuteronomul",Joshua:"Iosua",
+Judges:"Judecători",Ruth:"Rut", "1 Samuel":"1 Samuel",
+"2 Samuel":"2 Samuel","1 Kings":"1 Împărați","2 Kings":"2 Împărați",
+"1 Chronicles":"1 Cronici","2 Chronicles":"2 Cronici",
+Ezra:"Ezra",Nehemiah:"Neemia",Esther:"Estera",Job:"Iov",
+Psalms:"Psalmii",Proverbs:"Proverbele",Ecclesiastes:"Eclesiastul",
+"Song of Solomon":"Cântarea cântărilor",Isaiah:"Isaia",
+Jeremiah:"Ieremia",Lamentations:"Plângerile",Ezekiel:"Ezechiel",
+Daniel:"Daniel",Hosea:"Osea",Joel:"Ioel",Amos:"Amos",
+Obadiah:"Obadia",Jonah:"Iona",Micah:"Mica",Nahum:"Naum",
+Habakkuk:"Habacuc",Zephaniah:"Țefania",Haggai:"Hagai",
+Zechariah:"Zaharia",Malachi:"Maleahi",Matthew:"Matei",
+Mark:"Marcu",Luke:"Luca",John:"Ioan",Acts:"Faptele Apostolilor",
+Romans:"Romani","1 Corinthians":"1 Corinteni",
+"2 Corinthians":"2 Corinteni",Galatians:"Galateni",
+Ephesians:"Efeseni",Philippians:"Filipeni",Colossians:"Coloseni",
+"1 Thessalonians":"1 Tesaloniceni",
+"2 Thessalonians":"2 Tesaloniceni","1 Timothy":"1 Timotei",
+"2 Timothy":"2 Timotei",Titus:"Tit",Philemon:"Filimon",
+Hebrews:"Evrei",James:"Iacov","1 Peter":"1 Petru",
+"2 Peter":"2 Petru","1 John":"1 Ioan","2 John":"2 Ioan",
+"3 John":"3 Ioan",Jude:"Iuda",Revelation:"Apocalipsa"
+};
+
+function showPage(id) {
+  document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+  if(id==="notes") renderNotes();
+  if(id==="bookmarks") renderBookmarks();
+  window.scrollTo(0,0);
+}
+
+async function loadBible() {
+  try {
+    const response = await fetch("RON_WP_bible.json");
+    if(!response.ok) throw new Error("Fișierul Bibliei nu a fost găsit.");
+    bible = await response.json();
+    const select = document.getElementById("book");
+    select.innerHTML = "";
+    Object.keys(bible).forEach(key=>{
+      const option=document.createElement("option");
+      option.value=key;
+      option.textContent=names[key] || key;
+      select.appendChild(option);
+    });
+    currentBook=Object.keys(bible)[0];
+    select.value=currentBook;
+    select.onchange=()=>{currentBook=select.value;fillChapters();};
+    fillChapters();
+  } catch(e) {
+    document.getElementById("message").textContent =
+      "Biblia nu este încă instalată. Vom conecta fișierul RON_WP_bible.json în pasul următor.";
+  }
+}
+
+function fillChapters() {
+  const chapters=Object.keys(bible[currentBook] || {});
+  const select=document.getElementById("chapter");
+  select.innerHTML="";
+  chapters.forEach(ch=>{
+    const option=document.createElement("option");
+    option.value=ch;option.textContent="Capitolul "+ch;
+    select.appendChild(option);
+  });
+  currentChapter=chapters[0] || "1";
+  select.value=currentChapter;
+  select.onchange=()=>{currentChapter=select.value;displayVerses();};
+  displayVerses();
+}
+
+function displayVerses() {
+  const container=document.getElementById("verses");
+  container.innerHTML="";
+  const verses=(bible[currentBook] || {})[currentChapter] || {};
+  Object.entries(verses).forEach(([number,text])=>{
+    const row=document.createElement("div");
+    row.className="verse";
+    const n=document.createElement("span");
+    n.className="verse-number";n.textContent=number+".";
+    const t=document.createElement("span");
+    t.className="verse-text";t.textContent=text;
+    const actions=document.createElement("span");
+    actions.className="verse-actions";
+    const mark=document.createElement("button");
+    mark.className="secondary";mark.textContent="🔖";
+    mark.onclick=()=>addBookmark(currentBook,currentChapter,number,text);
+    actions.appendChild(mark);
+    row.append(n,t,actions);
+    container.appendChild(row);
+  });
+}
+
+function changeChapter(delta) {
+  const chapters=Object.keys(bible[currentBook] || {});
+  let index=chapters.indexOf(currentChapter)+delta;
+  if(index<0 || index>=chapters.length)return;
+  currentChapter=chapters[index];
+  document.getElementById("chapter").value=currentChapter;
+  displayVerses();
+}
+
+function addBookmark(book,chapter,verse,text) {
+  const id=[book,chapter,verse].join("-");
+  if(bookmarks.some(b=>b.id===id)) {
+    alert("Versetul este deja marcat.");return;
+  }
+  bookmarks.push({id,book,chapter,verse,text});
+  localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));
+  alert("Verset salvat!");
+}
+
+function renderBookmarks() {
+  const box=document.getElementById("bookmarkList");
+  box.innerHTML="";
+  if(!bookmarks.length){box.textContent="Nu ai încă versete marcate.";return;}
+  bookmarks.forEach((b,i)=>{
+    const card=document.createElement("div");
+    card.className="verse";
+    const content=document.createElement("div");
+    content.className="verse-text";
+    content.textContent=(names[b.book]||b.book)+" "+b.chapter+":"+b.verse+" – "+b.text;
+    const del=document.createElement("button");
+    del.className="secondary";del.textContent="Șterge";
+    del.onclick=()=>{
+      bookmarks.splice(i,1);
+      localStorage.setItem("bsp_bookmarks",JSON.stringify(bookmarks));
+      renderBookmarks();
+    };
+    card.append(content,del);box.appendChild(card);
+  });
+}
+
+function saveNote() {
+  const title=document.getElementById("noteTitle").value.trim();
+  const text=document.getElementById("noteText").value.trim();
+  if(!title && !text){alert("Scrie ceva mai întâi.");return;}
+  notes.push({title,text,date:new Date().toLocaleString("ro-RO")});
+  localStorage.setItem("bsp_notes",JSON.stringify(notes));
+  document.getElementById("noteTitle").value="";
+  document.getElementById("noteText").value="";
+  renderNotes();
+}
+
+function renderNotes() {
+  const box=document.getElementById("notesList");
+  box.innerHTML="";
+  notes.forEach((n,i)=>{
+    const card=document.createElement("div");
+    card.className="card";
+    const title=document.createElement("h3");title.textContent=n.title||"Notiță";
+    const body=document.createElement("p");body.textContent=n.text;
+    const date=document.createElement("small");date.className="muted";date.textContent=n.date;
+    const del=document.createElement("button");del.className="secondary";del.textContent="Șterge";
+    del.onclick=()=>{
+      notes.splice(i,1);
+      localStorage.setItem("bsp_notes",JSON.stringify(notes));
+      renderNotes();
+    };
+    card.append(title,body,date,del);box.appendChild(card);
+  });
+}
+
+function normalize(s) {
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+}
+
+function searchBible() {
+  const query=normalize(document.getElementById("searchInput").value.trim());
+  const box=document.getElementById("searchResults");
+  box.innerHTML="";
+  if(query.length<2){box.textContent="Introdu cel puțin două litere.";return;}
+  let count=0;
+  for(const [book,chapters] of Object.entries(bible)) {
+    for(const [chapter,verses] of Object.entries(chapters)) {
+      for(const [verse,text] of Object.entries(verses)) {
+        if(normalize(String(text)).includes(query)) {
+          const p=document.createElement("p");
+          p.textContent=(names[book]||book)+" "+chapter+":"+verse+" – "+text;
+          box.appendChild(p);
+          if(++count>=100) return;
+        }
+      }
+    }
+  }
+  if(!count)box.textContent="Nu am găsit rezultate.";
+}
+
+function dictionarySearch() {
+  const term=document.getElementById("dictionaryInput").value.trim();
+  document.getElementById("dictionaryResult").textContent =
+    term ? "Dicționarul complet va fi conectat în etapa următoare. Termen căutat: "+term : "Introdu un termen.";
+}
+
+function changeFont(size) {
+  document.querySelectorAll(".verse").forEach(v=>v.style.fontSize=size+"px");
+}
+
+function changeTheme(theme) {
+  if(theme==="dark") {
+    document.documentElement.style.setProperty("--bg","#151b24");
+    document.documentElement.style.setProperty("--panel","#222c39");
+    document.documentElement.style.setProperty("--text","#f0f2f5");
+    document.documentElement.style.setProperty("--border","#394657");
+  } else if(theme==="sepia") {
+    document.documentElement.style.setProperty("--bg","#eee4d0");
+    document.documentElement.style.setProperty("--panel","#faf2df");
+    document.documentElement.style.setProperty("--text","#493b2c");
+    document.documentElement.style.setProperty("--border","#e1d3b9");
+  } else {
+    document.documentElement.style.setProperty("--bg","#f3f5f8");
+    document.documentElement.style.setProperty("--panel","#ffffff");
+    document.documentElement.style.setProperty("--text","#202b3b");
+    document.documentElement.style.setProperty("--border","#e4e8ee");
+  }
+}
+
+loadBible();
+</script>
+</body>
+</html>
